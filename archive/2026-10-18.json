@@ -1,0 +1,674 @@
+{
+ "date": "2026-10-18",
+ "subjects": [
+  {
+   "id": "ai",
+   "name": "AI",
+   "style": "Futurism",
+   "slot": "06:00",
+   "image": "archive/2026-10-18/ai-06Z.webp",
+   "headlines": [
+    "Meta Releases Muse Frontier AI Models",
+    "Microsoft AI Framework Improves Weather Forecasts",
+    "Japan Actors Union Establishes AI Voice Rules",
+    "AI Chatbot Pilot Trains Residents in Medical Talks"
+   ]
+  },
+  {
+   "id": "ai",
+   "name": "AI",
+   "style": "Futurism",
+   "slot": "18:00",
+   "image": "archive/2026-10-18/ai-18Z.webp",
+   "headlines": [
+    "Anthropic Proposes Federal AI Safety Rules",
+    "Saudi Judicial Council Adopts AI Technologies",
+    "House Bill Regulates AI Agent Transactions",
+    "China Restricts AI Export Controls",
+    "NVIDIA Launches RTX Spark AI Laptops"
+   ]
+  },
+  {
+   "id": "health",
+   "name": "Health science",
+   "style": "Haeckel",
+   "slot": "18:00",
+   "image": "archive/2026-10-18/health-18Z.webp",
+   "headlines": [
+    "Retatrutide Trial Shows Significant Weight Loss",
+    "Late-Night Eating Linked to Liver Disease Risk",
+    "Compound Protects Brain From Excess Salt",
+    "Breastfeeding Linked to Fewer ADHD Symptoms",
+    "Structured Screening Catches Lung Cancer Earlier"
+   ]
+  }
+ ],
+ "cities": [
+  {
+   "id": "london",
+   "name": "London",
+   "style": "Turner",
+   "paintings": [
+    {
+     "slot": "00:00",
+     "window_start": "2026-10-17T18:00:00Z",
+     "window_end": "2026-10-18T00:00:00Z",
+     "image": "archive/2026-10-18/london-00Z.webp",
+     "headlines": [
+      "Airport expansion race for future growth",
+      "Global prayers counter rising Islamophobia",
+      "UK inflation pressures central bank rates",
+      "BBC licence fee extended with new tax",
+      "Nightclubs seek relief after mass closures"
+     ]
+    },
+    {
+     "slot": "06:00",
+     "window_start": "2026-10-18T00:00:00Z",
+     "window_end": "2026-10-18T06:00:00Z",
+     "image": "archive/2026-10-18/london-06Z.webp",
+     "headlines": [
+      "£140m allocated for urgent care",
+      "Dubois retains title in London",
+      "West End Gallery Walks begin",
+      "Trump sanctions waiver announced"
+     ]
+    },
+    {
+     "slot": "12:00",
+     "window_start": "2026-10-18T06:00:00Z",
+     "window_end": "2026-10-18T12:00:00Z",
+     "image": "archive/2026-10-18/london-12Z.webp",
+     "headlines": [
+      "London rallies against voter list changes",
+      "UK demands sanctions for Sudan",
+      "Heat pumps cut costs in old homes",
+      "Mandatory menopause plans for employers",
+      "Storms forecast as temperatures plunge"
+     ]
+    },
+    {
+     "slot": "18:00",
+     "window_start": "2026-10-18T12:00:00Z",
+     "window_end": "2026-10-18T18:00:00Z",
+     "image": "archive/2026-10-18/london-18Z.webp",
+     "headlines": [
+      "London Film Festival crowns award winners",
+      "TfL plans bus cuts in South East London",
+      "Microsoft exits UK data center deal",
+      "Government proposes 'do no harm' budget"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "new-york",
+   "name": "New York",
+   "style": "Hopper",
+   "paintings": [
+    {
+     "slot": "00:00",
+     "window_start": "2026-10-17T18:00:00Z",
+     "window_end": "2026-10-18T00:00:00Z",
+     "image": "archive/2026-10-18/new-york-00Z.webp",
+     "headlines": [
+      "Volunteer First Responder Tax Credits Expanded",
+      "Dogs Participate in Halloween Parade",
+      "No Kings Rallies Urge Early Voting",
+      "US Pauses Russia Sanctions"
+     ]
+    },
+    {
+     "slot": "06:00",
+     "window_start": "2026-10-18T00:00:00Z",
+     "window_end": "2026-10-18T06:00:00Z",
+     "image": "archive/2026-10-18/new-york-06Z.webp",
+     "headlines": [
+      "Subway shooting halts Midtown transit",
+      "No Kings rallies surge across city",
+      "Tax credits boost volunteer firefighters",
+      "Russia sanctions waiver sparks outrage",
+      "Snap funding uncertainty hits millions"
+     ]
+    },
+    {
+     "slot": "12:00",
+     "window_start": "2026-10-18T06:00:00Z",
+     "window_end": "2026-10-18T12:00:00Z",
+     "image": "archive/2026-10-18/new-york-12Z.webp",
+     "headlines": [
+      "Millions receive energy rebate checks",
+      "Governor signs firefighter tax credit law",
+      "No Kings rallies draw nationwide crowds",
+      "US revives nuclear plants for demand",
+      "Syria and US discuss reuniting children"
+     ]
+    },
+    {
+     "slot": "18:00",
+     "window_start": "2026-10-18T12:00:00Z",
+     "window_end": "2026-10-18T18:00:00Z",
+     "image": "archive/2026-10-18/new-york-18Z.webp",
+     "headlines": [
+      "New Yorkers Reapply For Food Benefits",
+      "Tax Credits Quadrupled For First Responders",
+      "US Resumes Intelligence Sharing With Ukraine",
+      "Midterm Election Polls Show Tight Senate Races"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "san-francisco",
+   "name": "San Francisco",
+   "style": "Diebenkorn",
+   "paintings": [
+    {
+     "slot": "00:00",
+     "window_start": "2026-10-17T18:00:00Z",
+     "window_end": "2026-10-18T00:00:00Z",
+     "image": "archive/2026-10-18/san-francisco-00Z.webp",
+     "headlines": [
+      "Bay Area Rallies Mobilize Voters",
+      "Valkyries Paint City Purple",
+      "State Blocks Archives Closure",
+      "Nationwide Voter Turnout Push"
+     ]
+    },
+    {
+     "slot": "06:00",
+     "window_start": "2026-10-18T00:00:00Z",
+     "window_end": "2026-10-18T06:00:00Z",
+     "image": "archive/2026-10-18/san-francisco-06Z.webp",
+     "headlines": [
+      "Valkyries win WNBA Finals opener",
+      "Bay Area rallies mobilize voters",
+      "Trump waives Russia sanctions",
+      "San Jose plane crash injures three"
+     ]
+    },
+    {
+     "slot": "12:00",
+     "window_start": "2026-10-18T06:00:00Z",
+     "window_end": "2026-10-18T12:00:00Z",
+     "image": "archive/2026-10-18/san-francisco-12Z.webp",
+     "headlines": [
+      "Valkyries Win WNBA Finals Game One",
+      "Early Voting Pushed by Local Protests",
+      "Ambassador Condemns Attack on Journalist",
+      "Nuclear Plants Revived for Power Demand"
+     ]
+    },
+    {
+     "slot": "18:00",
+     "window_start": "2026-10-18T12:00:00Z",
+     "window_end": "2026-10-18T18:00:00Z",
+     "image": "archive/2026-10-18/san-francisco-18Z.webp",
+     "headlines": [
+      "Berkeley Secures $1 Million for Dispatch Center",
+      "Study Reveals Affordability Crisis in SF Apartments",
+      "US Resumes Intelligence Sharing with Ukraine",
+      "Iran Urges US to Accept Seven-Day Deal",
+      "Bay Area Author Lets Animals Speak in Novel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tokyo",
+   "name": "Tokyo",
+   "style": "ukiyo-e",
+   "paintings": [
+    {
+     "slot": "00:00",
+     "window_start": "2026-10-17T18:00:00Z",
+     "window_end": "2026-10-18T00:00:00Z",
+     "image": "archive/2026-10-18/tokyo-00Z.webp",
+     "headlines": [
+      "Japan Gymnasts Lead World Championships",
+      "Ukrainian Film Festival Opens in Tokyo",
+      "Japan Bans Untraced Gold Exports",
+      "Tokyo Unveils Lightweight Laptop"
+     ]
+    },
+    {
+     "slot": "06:00",
+     "window_start": "2026-10-18T00:00:00Z",
+     "window_end": "2026-10-18T06:00:00Z",
+     "image": "archive/2026-10-18/tokyo-06Z.webp",
+     "headlines": [
+      "Japan launches mission to Mars moon",
+      "Electronic nose tracks river odors",
+      "Ex-arsenal becomes culture center",
+      "Yasukuni visit sparks diplomatic tension",
+      "Japan retracts false earthquake alert"
+     ]
+    },
+    {
+     "slot": "12:00",
+     "window_start": "2026-10-18T06:00:00Z",
+     "window_end": "2026-10-18T12:00:00Z",
+     "image": "archive/2026-10-18/tokyo-12Z.webp",
+     "headlines": [
+      "Japan Launches First Mars Moon Sample Mission",
+      "Ex-Arsenal Transformed Into Tokyo Culture Center",
+      "Kenyan Runners Win Tokyo Half Marathon",
+      "Japan Raises Income Bar for Foreign Workers",
+      "Tokyo Tower Glows Red for Polio Eradication"
+     ]
+    },
+    {
+     "slot": "18:00",
+     "window_start": "2026-10-18T12:00:00Z",
+     "window_end": "2026-10-18T18:00:00Z",
+     "image": "archive/2026-10-18/tokyo-18Z.webp",
+     "headlines": [
+      "Japan Launches Mars Moon Sample Mission",
+      "Kenyan Runners Smash Tokyo Half-Marathon Records",
+      "Prime Minister Takaichi's Support Falls",
+      "Asian Para Games Open in Japan",
+      "Tokyo Rents and Screening Strictness"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "beijing",
+   "name": "Beijing",
+   "style": "shan shui",
+   "paintings": [
+    {
+     "slot": "00:00",
+     "window_start": "2026-10-17T18:00:00Z",
+     "window_end": "2026-10-18T00:00:00Z",
+     "image": "archive/2026-10-18/beijing-00Z.webp",
+     "headlines": [
+      "World Conference on Traditional Medicine",
+      "First Nuclear Clocks Created in Beijing",
+      "China Pledges Support for Central Asian Railway",
+      "New Ant Species Discovered in China"
+     ]
+    },
+    {
+     "slot": "06:00",
+     "window_start": "2026-10-18T00:00:00Z",
+     "window_end": "2026-10-18T06:00:00Z",
+     "image": "archive/2026-10-18/beijing-06Z.webp",
+     "headlines": [
+      "Beijing Marathon Runners Compete",
+      "Traditional Medicine Conference Held",
+      "Summer Palace Restoration Exhibition",
+      "Record Passenger Trips Reported",
+      "Advanced Memory Chip Production"
+     ]
+    },
+    {
+     "slot": "12:00",
+     "window_start": "2026-10-18T06:00:00Z",
+     "window_end": "2026-10-18T12:00:00Z",
+     "image": "archive/2026-10-18/beijing-12Z.webp",
+     "headlines": [
+      "Tola Smashes Beijing Marathon Record",
+      "Beijing Faces Aging Population Challenge",
+      "China Proposes Solar Tech Export Curbs",
+      "Diplomatic Tensions Rise with Philippines",
+      "Global Forum on Traditional Medicine"
+     ]
+    },
+    {
+     "slot": "18:00",
+     "window_start": "2026-10-18T12:00:00Z",
+     "window_end": "2026-10-18T18:00:00Z",
+     "image": "archive/2026-10-18/beijing-18Z.webp",
+     "headlines": [
+      "World Conference on Traditional Medicine Opens",
+      "China-Uzbekistan Strategic Ties Deepen",
+      "China Secures First Triathlon World Cup Win",
+      "Chongyang Festival Celebrated Across China"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paris",
+   "name": "Paris",
+   "style": "Impressionism",
+   "paintings": [
+    {
+     "slot": "00:00",
+     "window_start": "2026-10-17T18:00:00Z",
+     "window_end": "2026-10-18T00:00:00Z",
+     "image": "archive/2026-10-18/paris-00Z.webp",
+     "headlines": [
+      "Half a million protest across France",
+      "Looting and clashes hit Paris streets",
+      "Limoges town hall destroyed by fire",
+      "Student movement expands nationally"
+     ]
+    },
+    {
+     "slot": "06:00",
+     "window_start": "2026-10-18T00:00:00Z",
+     "window_end": "2026-10-18T06:00:00Z",
+     "image": "archive/2026-10-18/paris-06Z.webp",
+     "headlines": [
+      "Mass protests grip Paris streets",
+      "Historic Limoges hall destroyed",
+      "France faces debt crisis fears",
+      "Student movement joins unrest"
+     ]
+    },
+    {
+     "slot": "12:00",
+     "window_start": "2026-10-18T06:00:00Z",
+     "window_end": "2026-10-18T12:00:00Z",
+     "image": "archive/2026-10-18/paris-12Z.webp",
+     "headlines": [
+      "Record 855 Detained in Paris Protests",
+      "Historic Town Hall Spire Collapses",
+      "Nationwide Protests Over Rising Costs",
+      "Student Movement Gains National Momentum"
+     ]
+    },
+    {
+     "slot": "18:00",
+     "window_start": "2026-10-18T12:00:00Z",
+     "window_end": "2026-10-18T18:00:00Z",
+     "image": "archive/2026-10-18/paris-18Z.webp",
+     "headlines": [
+      "Nationwide Cost-of-Living Protests Turn Violent",
+      "Macron Addresses Nation Following Unrest",
+      "Paris Shops Looted During Riots",
+      "Vista Bank Launches French Division"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "berlin",
+   "name": "Berlin",
+   "style": "Expressionism",
+   "paintings": [
+    {
+     "slot": "00:00",
+     "window_start": "2026-10-17T18:00:00Z",
+     "window_end": "2026-10-18T00:00:00Z",
+     "image": "archive/2026-10-18/berlin-00Z.webp",
+     "headlines": [
+      "Berlin leftist parties near government",
+      "Arabic Book Fair opens in Berlin",
+      "Germany forests absorb more methane",
+      "Merz warns against abandoning Ukraine"
+     ]
+    },
+    {
+     "slot": "06:00",
+     "window_start": "2026-10-18T00:00:00Z",
+     "window_end": "2026-10-18T06:00:00Z",
+     "image": "archive/2026-10-18/berlin-06Z.webp",
+     "headlines": [
+      "Festival of Lights illuminates Berlin landmarks",
+      "NVIDIA launches GTC conference in Berlin",
+      "Germany plans social media ban for children",
+      "Forgotten German rescuer's diary resurfaces"
+     ]
+    },
+    {
+     "slot": "12:00",
+     "window_start": "2026-10-18T06:00:00Z",
+     "window_end": "2026-10-18T12:00:00Z",
+     "image": "archive/2026-10-18/berlin-12Z.webp",
+     "headlines": [
+      "Berlin leftist parties near government",
+      "Festival of Lights illuminates Museum Island",
+      "Germany and France back combustion engines",
+      "Leipzig airport fence breach investigated"
+     ]
+    },
+    {
+     "slot": "18:00",
+     "window_start": "2026-10-18T12:00:00Z",
+     "window_end": "2026-10-18T18:00:00Z",
+     "image": "archive/2026-10-18/berlin-18Z.webp",
+     "headlines": [
+      "Berlin Red-Green-Red Coalition Forms",
+      "Festival of Lights Illuminates Landmarks",
+      "Germany France Push 'Made in Europe'",
+      "German Air Defense Capacity Exhausted"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rome",
+   "name": "Rome",
+   "style": "fresco",
+   "paintings": [
+    {
+     "slot": "00:00",
+     "window_start": "2026-10-17T18:00:00Z",
+     "window_end": "2026-10-18T00:00:00Z",
+     "image": "archive/2026-10-18/rome-00Z.webp",
+     "headlines": [
+      "Students Protest Nationwide Amid Discontent",
+      "Pope Leo Discharged After Lung Surgery",
+      "Botanists Map Italy’s Hidden Flora",
+      "Roma Secures Victory Over Genoa"
+     ]
+    },
+    {
+     "slot": "06:00",
+     "window_start": "2026-10-18T00:00:00Z",
+     "window_end": "2026-10-18T06:00:00Z",
+     "image": "archive/2026-10-18/rome-06Z.webp",
+     "headlines": [
+      "Pope Leo discharged after lung surgery",
+      "New flora records redraw Italy’s map",
+      "Meloni condemns violent protest clashes",
+      "Rome conference explores rural history"
+     ]
+    },
+    {
+     "slot": "12:00",
+     "window_start": "2026-10-18T06:00:00Z",
+     "window_end": "2026-10-18T12:00:00Z",
+     "image": "archive/2026-10-18/rome-12Z.webp",
+     "headlines": [
+      "Rome revitalizes inland boroughs",
+      "FAO hosts World Food Forum",
+      "Court rules on climate lawsuit",
+      "Meloni denounces protest clashes",
+      "Pope Leo discharged from hospital"
+     ]
+    },
+    {
+     "slot": "18:00",
+     "window_start": "2026-10-18T12:00:00Z",
+     "window_end": "2026-10-18T18:00:00Z",
+     "image": "archive/2026-10-18/rome-18Z.webp",
+     "headlines": [
+      "Pope Leo XIV returns to public view",
+      "Rome Ostia half marathon records fall",
+      "Milan protests spark national unrest",
+      "Italy and Spain seek Schengen solution",
+      "Rome hosts religious tourism conference"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "toronto",
+   "name": "Toronto",
+   "style": "Group of Seven",
+   "paintings": [
+    {
+     "slot": "06:00",
+     "window_start": "2026-10-18T00:00:00Z",
+     "window_end": "2026-10-18T06:00:00Z",
+     "image": "archive/2026-10-18/toronto-06Z.webp",
+     "headlines": [
+      "Fatal fire strikes Alberta military base",
+      "Bradford pledges more frontline police",
+      "UFC 336 confirmed for Toronto",
+      "Canadians celebrate UFC Edmonton victory",
+      "Toronto's diverse food scene explored"
+     ]
+    },
+    {
+     "slot": "12:00",
+     "window_start": "2026-10-18T06:00:00Z",
+     "window_end": "2026-10-18T12:00:00Z",
+     "image": "archive/2026-10-18/toronto-12Z.webp",
+     "headlines": [
+      "Ontario school trustees vote guide",
+      "Waymo Toronto launch timeline clarified",
+      "Canada ends England rugby streak",
+      "Caregivers central to national strategy"
+     ]
+    },
+    {
+     "slot": "18:00",
+     "window_start": "2026-10-18T12:00:00Z",
+     "window_end": "2026-10-18T18:00:00Z",
+     "image": "archive/2026-10-18/toronto-18Z.webp",
+     "headlines": [
+      "Seven Dead in Military Base Incident",
+      "Police Seek Arson Suspect in Danforth",
+      "Langat Wins Toronto Waterfront Marathon",
+      "Global Gathering Fights Multiple Sclerosis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moscow",
+   "name": "Moscow",
+   "style": "Constructivism",
+   "paintings": [
+    {
+     "slot": "06:00",
+     "window_start": "2026-10-18T00:00:00Z",
+     "window_end": "2026-10-18T06:00:00Z",
+     "image": "archive/2026-10-18/moscow-06Z.webp",
+     "headlines": [
+      "Trump Waives Russia Sanctions",
+      "Moscow Air Defense Downs Drones",
+      "First Russian Oil Tanker Departs",
+      "Kung Fu Legends Festival Held"
+     ]
+    },
+    {
+     "slot": "12:00",
+     "window_start": "2026-10-18T06:00:00Z",
+     "window_end": "2026-10-18T12:00:00Z",
+     "image": "archive/2026-10-18/moscow-12Z.webp",
+     "headlines": [
+      "Moscow Air Travel Disrupted by Drones",
+      "International Wushu Festival Held",
+      "Trump Reviews Russia Sanctions Pause",
+      "First Vostok Oil Tanker Departs"
+     ]
+    },
+    {
+     "slot": "18:00",
+     "window_start": "2026-10-18T12:00:00Z",
+     "window_end": "2026-10-18T18:00:00Z",
+     "image": "archive/2026-10-18/moscow-18Z.webp",
+     "headlines": [
+      "Massive Drone Strikes Hit Moscow",
+      "Moscow Video Game Week Begins",
+      "US-Russia Diesel Deal Announced",
+      "Starlink Sabotage Suspected"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mexico-city",
+   "name": "Mexico City",
+   "style": "muralism",
+   "paintings": [
+    {
+     "slot": "06:00",
+     "window_start": "2026-10-18T00:00:00Z",
+     "window_end": "2026-10-18T06:00:00Z",
+     "image": "archive/2026-10-18/mexico-city-06Z.webp",
+     "headlines": [
+      "Hurricane Trudy Approaches Pacific Coast",
+      "US Lifts Ban on New Flights",
+      "Coyoacán Hosts Náhuatl Music Festival",
+      "Zócalo Prepares Monumental Ofrenda"
+     ]
+    },
+    {
+     "slot": "12:00",
+     "window_start": "2026-10-18T06:00:00Z",
+     "window_end": "2026-10-18T12:00:00Z",
+     "image": "archive/2026-10-18/mexico-city-12Z.webp",
+     "headlines": [
+      "Alebrijes parade through city streets",
+      "Former prosecutor arrested for treason",
+      "Hurricane Trudy approaches Pacific coast",
+      "Televisa acquires AT&T Mexico"
+     ]
+    },
+    {
+     "slot": "18:00",
+     "window_start": "2026-10-18T12:00:00Z",
+     "window_end": "2026-10-18T18:00:00Z",
+     "image": "archive/2026-10-18/mexico-city-18Z.webp",
+     "headlines": [
+      "Hurricane Trudy batters Pacific coast",
+      "Monumental Alebrijes parade in capital",
+      "AI aids search for missing persons",
+      "NBA franchise dream nears reality"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mumbai",
+   "name": "Mumbai",
+   "style": "Mughal miniature",
+   "paintings": [
+    {
+     "slot": "06:00",
+     "window_start": "2026-10-18T00:00:00Z",
+     "window_end": "2026-10-18T06:00:00Z",
+     "image": "archive/2026-10-18/mumbai-06Z.webp",
+     "headlines": [
+      "Actor Challenges Mandatory Exit Order",
+      "US Secretary Meets Industrial Leaders",
+      "Festival Tragedy Claims Nineteen Lives",
+      "Green Spaces Threatened by Construction"
+     ]
+    },
+    {
+     "slot": "12:00",
+     "window_start": "2026-10-18T06:00:00Z",
+     "window_end": "2026-10-18T12:00:00Z",
+     "image": "archive/2026-10-18/mumbai-12Z.webp",
+     "headlines": [
+      "US Secretary Rubio Arrives in Mumbai",
+      "IIT Bombay Students Protest Detention",
+      "New Snake Species Found in Ghats",
+      "Central Bank Reports Strong Growth"
+     ]
+    },
+    {
+     "slot": "18:00",
+     "window_start": "2026-10-18T12:00:00Z",
+     "window_end": "2026-10-18T18:00:00Z",
+     "image": "archive/2026-10-18/mumbai-18Z.webp",
+     "headlines": [
+      "Actor Escapes Attack in Juhu",
+      "Garba Event Promotes Social Harmony",
+      "Police Dismantle Student Protest Site",
+      "India AI Startups Secure Major Funding",
+      "Chacarra Wins India Golf Championship"
+     ]
+    }
+   ]
+  }
+ ]
+}

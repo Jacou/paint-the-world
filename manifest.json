@@ -1,0 +1,1819 @@
+{
+ "updated": "2026-12-12T12:00:00Z",
+ "next_update": "2026-12-12T18:00:00Z",
+ "cities": [
+  {
+   "id": "london",
+   "name": "London",
+   "timezone": "Europe/London",
+   "style": "Turner",
+   "paintings": [
+    {
+     "slot": "2026-12-12T12Z",
+     "window_start": "2026-12-12T06:00:00Z",
+     "window_end": "2026-12-12T12:00:00Z",
+     "image": "images/london/2026-12-12T12Z.webp",
+     "topics": [
+      {
+       "headline": "Anthony Joshua wins 'Battle of Britain'",
+       "summary": "Anthony Joshua defeated Tyson Fury by majority decision in Cardiff in a heavyweight bout dubbed 'The Battle of Britain'.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRnhlb1loNEVVbWlfY2p2aDZWVnM4M0E1R2hXb081Z2JfS1NiUU9iOFNSNUw0azNQMVlMZ1Q3dG9rd1RIS2l4QXhKY2ZpZm14b1BRU0Y1NFNJLTFVY3lvRTltOXZhM2dpeGpRME5OeU4xOHNEdk0wdlRMNlptRWRrSEJBVUhrdmJlTkNLUmF4Rm5KZ29FOFRHekN6MkdyWXpRN3c3dTJ3V3k3M2w4dXcyenFqVEFEZHJBZkFVMEVFcVh5dDA?oc=5"
+      },
+      {
+       "headline": "Ryanair, Jet2 data breach hits 575,000",
+       "summary": "A data breach at Ryanair and Jet2 has exposed personal information of approximately 575,000 passengers.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12alhjY3diVmpNRUZQOWRhdUlaTkdXTEsxaDk1XzNDd19kZmZublBtLW1GMWxjbTB0cXUwWUJZbEhpRzFyYzdvSFE2QmNHbFN4Z2tHZDhQUzFNZGs?oc=5"
+      },
+      {
+       "headline": "Zimbabwe reclaims colonial-era remains from Britain",
+       "summary": "Zimbabwe has reclaimed the remains of twelve ancestors from Britain as part of an ongoing search for anti-colonial freedom fighters executed during Queen Victoria's reign.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaHBGbTRUNzlKVHc0QWhWWEMzODJyZWwyNWdTRUVEZzU5OFU4RVJaWWUxWlNTMURSWXU5X0ZpT0VoQkpEMzQwVWxBaVNtSDZuekwxMnZLZXVxRWVsanlNdGdESHdhcF9KRVlvNXdNUkxVNlpLZlNyZ0QtaXYtUjN2QVBqTm9jckMxQVRyVjV1SnNXTHZ6WmN6R3FrMGN4MVlrSW0wcGpDLW9YRkVXMmZQR290dXJpUTk5RWtCaXNXLTFaZi1DeHlHQ1BzODVRZE5qZW10QUV4V2dzTEU?oc=5"
+      },
+      {
+       "headline": "First Minecraft theme park coming to London",
+       "summary": "The world's first Minecraft theme park and hotel is set to open in London in 2027.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBdUlyZVIwTlhtV3h3UUFobnRTNDROb1pMaVpQN1J4VEhYYnJOQm5ieTNtNzFTZDNtbVVPUldaaXhvUmxkc1U5WlJBeF9OaGZqNVRlWVU2MVgyUEdxZ3BqM1F0cnIydDdRX2J5b2EtOTByY3FBOXBrQUdndFVIVVU?oc=5"
+      },
+      {
+       "headline": "New borough proposal for London considered",
+       "summary": "A proposal to create a brand-new borough for London is under discussion.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FekI0T3JTZ0F1RXpaVHdHaWdqQTJvVFBxNXUtekh2NjJMaW1pdFRuR0FpVXM2YWR3RXE3MGI3cWJObzVzRkg3SEl0MHNqMS1RTkpFS3NhYjBzbDNOd1JiOVM1YXJwUmhrSEM5XzNtZ3l3NFhLS0xVQl95YmlSZw?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-12T06Z",
+     "window_start": "2026-12-12T00:00:00Z",
+     "window_end": "2026-12-12T06:00:00Z",
+     "image": "images/london/2026-12-12T06Z.webp",
+     "topics": [
+      {
+       "headline": "Joshua outpoints Fury in 'Battle of Britain'",
+       "summary": "Anthony Joshua defeated Tyson Fury by points decision to become the new heavyweight world champion in the highly anticipated 'Battle of Britain'.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYU9VLVpibVBoNHc4VlF2MTdnX0JpWWxzN0QxM2EyaC1tRnBPZTFHZVJ5UUtSMGZhbkx1YkNOTjM4WThmVnFIcThYQkwwTW9DUG4xTGJCOGVJWFgwX0s4UDRpV2VJd0ctLW4yZGRZSWtfN0ZJR1loTW9lTFVia2FIelQ1S0dvUXRVZS1SbjF5MWFfUTliMGRzaGdkOUQ3cUc3enNtYXZEMmJKTzFOMlh6ZkRFZUFlNU5iZ3E2QlU0RjJ6UdIBxwFBVV95cUxOcVprRWVnSW14dFpSbnFuX0hJM3IzOGE3S0E0SFdPNHFHMnppMG9GVF96RGVGQ1BQY2VHVzlpX1k4MzhUMHJ5aHlSQ1NJRWwyUGNCX2hRMU9GMkx1Y3piay1WUHg4bW91VW9iZjRyMG5pSnVnV3ZReTlTUlNsOE5QUlZ6LVlVRC1UTmtvNXlEd0Y3WHgtMUFCakctRDctVnBNRVZId0h2eXp4c2l4cUNBM296bTdVS1paalozOFZRYjVXa1JQaFBv?oc=5"
+      },
+      {
+       "headline": "JP Morgan builds £3 billion pyramid headquarters",
+       "summary": "JPMorgan is planning a pyramid-shaped glass tower for its new London office as part of a £3 billion development.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdXgyNXBtSXk3UFJWQ2FRbGwtWkFFTm9ZTExSNnJjY3RqZmZQQ09hTU5ZQ0xPWG0zZ2w4LW1HUXhBZGVrVkZBTll3b3BYYUstdkptRjNHQ2k3c205SWZLU0JrNUE2SVdsLUhDWUNpRnNMb2ZYam9KbkNVRFNnRkQ3bmdnRzZjcE9pQ1JnemRGOWZSajlwQW94Nzl6OHAzVU1t?oc=5"
+      },
+      {
+       "headline": "Unprecedented flu surge hits London hospitals",
+       "summary": "London hospitals are experiencing an unprecedented surge in flu cases, with mapping data showing the impact across the city.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObE9DVE5ua2ZFZThydko3VmE2NVhFNGFMbTdmSEhfbDVYVl9Oc2I5TnVHR0tGeUxkOWQzWFdPNzI0RnZ1ZmgyV295Z3ZSd01JSjNXdm9YTFNFUFQ0RngtS0RJRFJjSGlPRmktc3Y3WkpOWXV4OUJQYmFvLTJkcFpqbWttZ3A4cWl4aWJoYkpJeGxOcGpVQmRLVHVVMjFtQUFy?oc=5"
+      },
+      {
+       "headline": "UK to bar Putin from G20 Summit",
+       "summary": "The UK plans to exclude Putin from the upcoming G20 Summit and deliver 'hard truths' to Moscow.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1VURyWTBqTzhNN09uMWhSQXJCU2VuRzVYRGF3WG9TTVhFZ0JVWk1Sc0QzVk94ODBkcVBCX0ZqSWRWNFUxQURKWk83UQ?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-12T00Z",
+     "window_start": "2026-12-11T18:00:00Z",
+     "window_end": "2026-12-12T00:00:00Z",
+     "image": "images/london/2026-12-12T00Z.webp",
+     "topics": [
+      {
+       "headline": "Man jailed for petrol-bombing migrant hotel",
+       "summary": "A man who petrol-bombed a former migrant hotel in north London has been sentenced to jail.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oSWJsREFoVU1pMVI0RTA1aWwtMkRpemFXZXdZcHM3N29zaEFDLXB5MkFMSUg1N0FfSE0xN19rQTRFaDJhNFlzRzJ0UFhreWNiVUppNFpuTjlPdXhlR3lvTmpVbzVSYkxVRHZSOWNFZXc5VE1PTUh0eUtlajFVdw?oc=5"
+      },
+      {
+       "headline": "Mayor invests £30 million in youth clubs",
+       "summary": "London Mayor Sadiq Khan announced a £30 million investment to fund youth clubs across every borough of the city.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdWhjQWV4THFBb3hiM050X3p1STAxeG1mX2NMSnNoa1I2aVdzQXBOYjBJeEVrYXpsTnJpbzE1aG9oeEVtWmZ6UEZRZzNOd1hIOFpUazktZ1BsNHVjNVR1NHREc3l3Vmh0a2JtaGhMbS1FdVBCWG9NMWNSajhjaThNcEVqRXA4MFpkcWJGVzBHa0dVRl9X?oc=5"
+      },
+      {
+       "headline": "Passport data breach exposes royals, ex-PMs",
+       "summary": "A hacker breach exposed passport data of Prince Harry, Meghan, former prime ministers and millions of others, prompting warnings of a cyber threat to Britain.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwQTFPSjlfXzBpWmFRYW42eS1uc1hrbUtMLVliSURHOW1ycEVGUVE2dXIxYmZqSFc3VHA2SHRkNlNfUkREVWVSbXIwVXlFaE8xUE8tNEdGbXRTUlU?oc=5"
+      },
+      {
+       "headline": "UK signs £3.85 billion Typhoon sustainment deal",
+       "summary": "The UK government signed a £3.85 billion agreement covering fleet sustainment for Typhoon fighter jets, incorporating AI and laser technology for maintenance.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPakk3d0JKSFFUeXVZUVYtVVdRem5NQzV3MHNZbG1FT3R3eThhVTFhODhkSUtELTJ4TTgzZ0x4a3Q4YjcyN1JHNmRTUzN1SzFOMzc2bDBqVUViZFVTX1VGT0VrQUl3MWZFZ0hIQlI2TlpUemNyaGxwN3FVZFJSaUpQdkw0NlMtWkVMOENWMzhUSy1jZjdBTm9IenQ1WkpQVUoyTXBnOFhjLUhUcUdUNTJB?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-11T18Z",
+     "window_start": "2026-12-11T12:00:00Z",
+     "window_end": "2026-12-11T18:00:00Z",
+     "image": "images/london/2026-12-11T18Z.webp",
+     "topics": [
+      {
+       "headline": "London's global brand campaign launched",
+       "summary": "London & Partners unveiled a new global brand platform showcasing the city's sights 'around every corner' to attract visitors and investors worldwide.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPenBneUgyTzdZOTRjUDQ1X1FHdWpjNVdUU3lGS0JCMEJES1NxYlhZM0ZEalNVdzYxSlVBUVF2RDB2eG1laXNlWjFkWGtibWVqTGl1Z3hIWkNDRk1xTDd3V2FkbTNjVFdzc0dudlIzN2g3ZDM4Z1dqV2k2VGticURNQkVfSFJxWEpsUFBIUUxwWkVIMVlOenJIQlBiNTRfNHg1SllaZlBJYzFUeG95SnY5a3Z0YnctYl9vcU5vdU5RUVBnSEIyN25HcDZ4cEhOeTA?oc=5"
+      },
+      {
+       "headline": "BT Tower hotel plans approved",
+       "summary": "Plans to convert the iconic BT Tower into a hotel have been given the go-ahead by planners.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5saG9uTmZKVXF4V1NMM3U0X2JqSFFsLXdSQ3E1S3dfcXZPU0VBckxDaTJsT3dheDVrZ0UzUk9Pc1hZdlVXekRxTHU3M2FDbkoxOXplUnpWVTVCOWpJM0E?oc=5"
+      },
+      {
+       "headline": "Rugby concussion claims thrown out",
+       "summary": "Five hundred and thirty former rugby players lost their legal battle over historic concussion claims when hundreds of head injury cases were dismissed by a UK court.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdnVvc1F1cm1MeXhodkVSVHVTRHU5QkFUVklKZ3RjVlpTVmVfYUU0Mk56ZmYzLXZ5SWlTSktmeUllNGdXS2dNNENDblVLRkkyYWhsWG1HM3dZN2xzN2dVVGtNVDExbGxqVUNuNWlCLXlEWVVJWXdPYm1jNExiWjgxdFNLSFVaTG92b0JMNE83SmM0b2VZdVZ4ZTlaMjM?oc=5"
+      },
+      {
+       "headline": "UK drug approval for lung cancer treatment",
+       "summary": "Taletrectinib received UK marketing authorization for adults with advanced ROS1-positive non-small cell lung cancer, offering new hope to patients.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY3Z4V2dnVDhnYWZMSF9WZXdpenFRT1V2b3Fhci1qbHhLaG4takhnTC1ncnRWeGRTWEM1U3pWd0t0dktGbE84OU9XQmdqV1N5MF9zbDNnV0QzOTBmVzV2N2djR0FCYWdiNlh2QXlxTjVKNWNSZEotcEh5Tm9la2d4QUhENWtPTDRXYVpwdUtFVGFvUGljYkE4NHI0MjliQ3h1c2NzTmFwX2UycHliSTdCQXdJbDREZzFybGRzTC11aUw?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "new-york",
+   "name": "New York",
+   "timezone": "America/New_York",
+   "style": "Hopper",
+   "paintings": [
+    {
+     "slot": "2026-12-12T12Z",
+     "window_start": "2026-12-12T06:00:00Z",
+     "window_end": "2026-12-12T12:00:00Z",
+     "image": "images/new-york/2026-12-12T12Z.webp",
+     "topics": [
+      {
+       "headline": "Hochul makes childcare affordable, signs vetoes",
+       "summary": "New York Governor Hochul unveiled a plan to make childcare affordable while signing and vetoing bills as part of the 2026 legislative session.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWWUtMVFQc055QkJ6OWxnTjZSXzMzMVNwSHBEVlcxYkowbGNXeEtoN0lBd1JPenk2QmRIYzRQOHBJQ2c1elBQdnNCRk5kZmlfbS1OS2R0QTNNZzBmRS1vZndkOHF0UHU3czNOTm40WDQtNWtEVjBpbDVxQ3k0S0FuOVhyMWJjQQ?oc=5"
+      },
+      {
+       "headline": "Unemployment system upgrades leave workers unpaid",
+       "summary": "Upgrades to New York's unemployment insurance system have left many claimants without access to their benefits.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLThycHRvNWp2NmVzdVplaXQxYm9oeDFmNDMwc0l6S2ZRVXNVUEtuUDF1ZnY1WDlHMHl5WkVLZEhUXzZIRk5KU0I2SFJJWkc2VGNyc29YSTFIU09kREVZMFV1UVVHSklQcXBEWmhTNmYyYnp5RERLU2k3dEtIR2pCck50SEEwUTN1ckdhVlpiTWRKLW5uR0tfVWtWYmdaQQ?oc=5"
+      },
+      {
+       "headline": "Abortion rights supporters see post-midterm opportunities",
+       "summary": "Advocates for abortion rights identify new political opportunities following the midterm elections.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVklpdFktaUcxLVhvZGJ4UVlJQTRTX0xweDlXMUJjYXh1SWRoQk11YzFBX3FxRW5NU0FDMFlmNm52aG81d3pxcWhfaXB6aUFSTmlOanVyeGFEdzFUWG5hR1p0dlNUek5xa2NMWEVIWXpsZlJBWDR2amduVFg2dTFLZHVOV1psUVJWOFJF?oc=5"
+      },
+      {
+       "headline": "US teens maintain record-high substance-use abstinence",
+       "summary": "American teenagers continue to show record-high levels of abstinence from substance use, according to new data.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV2tKd1d3MXVrTmV0MlQ3UjNDTlRYMmFpakZxN1VGcjE1NkFQZVQzYnJqenFuNC1sRkNzU2tEN2EtWkJxUTY4TjdZeGZGZkdLVUpVekFPTnNsaXM1MTd0Q21ZWGJKR25jaFZselpqcjYwOVBpOWV3bGdiWkpudDBHM0RWSkRQQmxobHp6TlEtajQ4Ykg4LVZLZHFFN25zaUtqNEVtZk1TaUhlZkpwUlRibEFXX040VjNa?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-12T06Z",
+     "window_start": "2026-12-12T00:00:00Z",
+     "window_end": "2026-12-12T06:00:00Z",
+     "image": "images/new-york/2026-12-12T06Z.webp",
+     "topics": [
+      {
+       "headline": "Senate passes bill averting government shutdown",
+       "summary": "The U.S. Senate passed a stopgap funding bill to keep the government open and avert a shutdown, sending it to President Trump for his signature.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5"
+      },
+      {
+       "headline": "Milwaukee mosque shooting prompts NYC security increase",
+       "summary": "Two people were killed, including the gunman, in a shooting at a Milwaukee Islamic centre, prompting New York City Mayor Mamdani to announce increased security around mosques.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUEIzOFdRUmxNTzk3WXVfd2owN0l6SEktd2RQdlhVR05wV0UtUXNESHE0Q0RHZDFyQXhNZmNTYzlKTGNLNlN3a1dhYUR2MFZKSFdldzRuQnFBbmlZY2lTUlRBTjJTcGNpU3RWUHhfS25GRVAwRzhxWnczSGZCS3hwQ3Y5NUZ3NUY2LVI0S19vRUZZb25zMUUzVl9aeWpJeEl2bUdCRURUdngtZGUz0gGyAUFVX3lxTFBVNnJEWFh2T1daQXEyanYyY0ZWanhBLWVKbndid2k3Zi00eVkyTUxxNGNWWXZvTGxBVUVnSGx4TDVBNEJEWkx6RGw2dG81VE1VMzdleFRQN1ZzcTVGc3Zuc282V0VldGlyLVA0SVZhSzdGUGFDOGp6WkswNEc0TkdsRGVHTmFYNm5oU2JDSHdvR2QwbEFsaFpfZFhNVktCVGRGbWdSTGxGcHpPV3lscU9PM2c?oc=5"
+      },
+      {
+       "headline": "Judge denies halt to Batavia ICE detention facility",
+       "summary": "A federal judge denied New York State's request to block ICE's new 100-bed detention facility in Batavia, rejecting the state's safety concerns.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWGNDQVdPV0cxT0R0eF90c29ucWJsdUNoU1prTHJiQXRuNlBZVWJyLUtFWkJFNmFtT0UtVkpoV0tpdnpoS1M0dlRRd0ltQkJZSWlYWEt1bmc0SDQxc1k1OGhmTTdwanFLQ0o1ZXJLbzZ1eFM5NnhKeC1TVVM1NDNqRlRZdUg1QmFkRFl0WUlyeGxlUHdzckxveDJLcG5VZGZPUVdyVmxaM1M3V05fc1Nj?oc=5"
+      },
+      {
+       "headline": "Saratoga Springs students explore the universe",
+       "summary": "Fifth graders in Saratoga Springs are participating in a program exploring the universe, celebrating curiosity and scientific discovery.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVHFmSFRxWVJibU9GajRHRWV1QUFYVzQxZnowTnBaMXRkMm5wV2RKc29RWWl5aEdoZjY5WWk0dzVpUUJzWjRkRFdPdXBPajFZUmxyMUNYc0FFczQ2VVNmVUdQejhsMm4xbFp3WEJCQzRUSW9iVFBLZldpSnZCWTEtLTJwcVBOeE1HQ1ZuV1Zn?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-12T00Z",
+     "window_start": "2026-12-11T18:00:00Z",
+     "window_end": "2026-12-12T00:00:00Z",
+     "image": "images/new-york/2026-12-12T00Z.webp",
+     "topics": [
+      {
+       "headline": "Supreme Court weighs Trump prosecutor appointments",
+       "summary": "The Supreme Court agreed to review the legality of the Justice Department's workaround allowing the president to keep allied appointees as top federal prosecutors.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZzdpY2dBZ2VaVmFWRWhmWG4zcHV0dm5IU3BNWF92TFI2N3BhRE13ejlWcVVCbzlkTnBiejRKc3VzcVJObXN2WTJlZGtqaU9sMXpQNGFtVDVabVJPUkxVaTB0QmgzQjBSc2wxWkEzQU04YTI2VWt3bjZySW5SUmd6dFFST3BPXzJnM3ZZ?oc=5"
+      },
+      {
+       "headline": "Senators race to avert government shutdown",
+       "summary": "Senators are working against a deadline to pass a funding deal and prevent a government shutdown.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeXhCakotbldTenY0RWlHd1BnQVZTY0ZTb2dtWDk2N0dsUXpGS0g3TVJ1dVVaM0NBUG5kTzg0eXZjcV9NMHNYaFhzSHo0anNnaHZJZ2FtSGhGSUZxeVBHV0k4VGFiLWczRGV0XzZSOFJVRkdnTHdremFFWmxoaTRhY184WDBjMDM5NHc4SVBvcDlWaGVGV0VHdGRGYl_SAaQBQVVfeXFMT3l1bnJIVkE2bGpxeXlHZHRkb1V6TXNyOUtWMlpnOVcyMW1jVFBwS0l1SG5XR3Q2ekV4WFpsT0czSEpVc2JGX3M0YkRhRFVIbEx1WVViVzNBUTI3dE9nbWY5TlNUY3diYjF6dk8xTjR1VFE2MnY4dXZ5cUJpX3ZQRUN0QWNxelAwM0k4cEVmeWRxWlNFS01TSUxYWFRhU1BkS1ZrWUs?oc=5"
+      },
+      {
+       "headline": "Flatbush collapse site could become memorial",
+       "summary": "A memorial honoring the eight lives lost in the Flatbush building collapse is being planned for the collapse site.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR1RGYU8zYl9nN1p3X2VZWVZjem1tcUdwYlNfenFLZ1Q5ejF2cVpmTkFDTTdVSGJkWHdKdEc3eU4wTnBSS0hPSU5IYXVHSTFFWG5pb1RlUS1MU1lCZTBkelk4dkpsRUVDdlF3S0I0SU1nSGJLQkp1elVVbnVsX3puMkdtYnZvcFU5LWlnMkRlZVNad2g2YmlLcktxS2JCUFJZVTh5VFV6bmRJODNSRDBFOUJ3?oc=5"
+      },
+      {
+       "headline": "Health Department launches measles billboard campaign",
+       "summary": "New York State's Health Department launched a billboard campaign to combat a measles outbreak amid rising national cases.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbU1hVlFreWFjTUIxZERaMWdVRTdlMVVqZkUwSFN0Wl9hdmFtZXoycktXUHI2NE9uUzRzWXl6Z1FXZzJFVmFiWWFTaGZ1MFpLY3lUQ3dodXF2cDJUd2g3ajMwMnJaRktKY2lNRUlHb2VjSlRmbGl6dXdHMER1cU1hTF9RcWM2U0IyWlctRTE1LTBNWjZrZHFzN2E5US1tbC1pYWNxcFZ0eU5VTzRSNWtmZmFaclp0LWcwNTVZdDRJWnFGbVAwVWdNeFlYTWlHLVRV?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-11T18Z",
+     "window_start": "2026-12-11T12:00:00Z",
+     "window_end": "2026-12-11T18:00:00Z",
+     "image": "images/new-york/2026-12-11T18Z.webp",
+     "topics": [
+      {
+       "headline": "New York bans AI chatbot toys",
+       "summary": "New York state enacted a five-year ban on AI chatbot toys.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFEtZmpMMUt1SFZyMDVweEczUWt4dG9NM3hYcFE5V1pldmZfVmtQTHQ5ODZORmFrZWdkMXU0U0NhNGdkbHBQNVpldTVHbGNtdGZOR3ppeFdkSm1PZHQyYWdOUHpmazNSMk9wajlqX2pqZHJIak9zcWRqOVU0Y0NBLUY1QVluaUdHNU94alFRNG5xT09pUjZhaS1wMjg5WXN2eTI2NDYxWE1fLXVoR0hJYzZxcUNYdw?oc=5"
+      },
+      {
+       "headline": "Narcan required in private workplaces",
+       "summary": "Private employers in New York must now stock Narcan as part of overdose prevention efforts.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGJsYzB1R0FRTllFSFhtT3dydEZUb3VNN1NkbWNlbHpHVzFJeTk4bV9mT09LaWY0dGNpcEE1U01pSGxZdlBKYm5ZdXU0TEQ4QVJBdTY4QlhmeHV3THFtYk1fNjFzX3hjcVpfMVVoZ3BhblluSms5azIwM2ZmZ0xxNk5KRmkwNHVfakRNSjhINXNyY3M0TkE?oc=5"
+      },
+      {
+       "headline": "US rated obstructed in civic freedoms",
+       "summary": "A new global ratings report rated the United States as \"obstructed\" regarding civic freedoms.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZHRPT01PeHBIQlVuZEF0Vk1kcWNyMm5tcGJvSmlsWWhaemRiSnBqeWZxNjEyVnozUHJES2s2ZnQ5QzNSdm1lcm9jdnJNUGZGa3l3cDE4Q3V6SWFGOVZ6ODNRakNCRTNOdERWSVUtQXlEVEpNcTFaUGdCR0owMjlEamV3QnVnT0NTQ2tqOUhROWhDUkpNYmVMU3M0elRNQ2lXdV9Ib3ROYmhGZjZVRXh0TEtvQkxXZVJNQllMNFdhVi1LTTUtZC15d3FQNnhPdWxqZExyMlJB?oc=5"
+      },
+      {
+       "headline": "US envoy: work remains on Ukraine",
+       "summary": "The US envoy stated that considerable work remains toward resolving the conflict in Ukraine.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVFhPcFlXSjZoSUFGd1lWUjZTRllCWWZoTHFRdjBSMXM0amNlYUQ5aVp4ekg4ME1sLW5DclkzMjBDcDhPekxZMXNORW9fZTdNN2EzUF82UkI2a2RlRW1iMm5uZldmOTVFV1VwUkFod0N1VTJHTU5ISTlBaGVkdktpNjFsRlppcTdxQnpDaXBCdlhmZFE?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "san-francisco",
+   "name": "San Francisco",
+   "timezone": "America/Los_Angeles",
+   "style": "Diebenkorn",
+   "paintings": [
+    {
+     "slot": "2026-12-12T12Z",
+     "window_start": "2026-12-12T06:00:00Z",
+     "window_end": "2026-12-12T12:00:00Z",
+     "image": "images/san-francisco/2026-12-12T12Z.webp",
+     "topics": [
+      {
+       "headline": "Multiple shootings across San Francisco",
+       "summary": "Police investigated multiple shootings in San Francisco, including a fatal road rage incident involving an off-duty federal officer and a separate shooting after a fire in the Upper Haight that left one dead and four injured.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONFpKMlRyZGpENXR1YlNkM3hsVXp0Q3lGU3EzQ1JvRTMwSEVnaGdZX3ZhOEE0Q3I1N0lTdGxWN2U2S2tkUUVyMTEtTkhvcEVqNUN5TGc4eXZHa091VkUxaVQ5T0tNWE9iSzhjclktNFpWSmJQMmsxaXZDVzN1VjVwLTVfYVNnQk9hbUYtTWI1b1l4aHZpc1pPX3puNHM?oc=5"
+      },
+      {
+       "headline": "Faith No More reunite for Bay Area show",
+       "summary": "Faith No More announced a December 18 Bay Area concert, their first show in ten years.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWlY5cVZmVUVyVjg0LVQzOWRaSXlHNnVlSGNMaDZPQW1tQmxGRW45dFVDclozUFhyYzZ2RWYwVTlqR2VFWVZwdG1waG9vU0xqZnZ6a3FVRV9xblQ1Z1dvaEpueHp3X3NpZUc1cGR2X1hWLU5TQWNGaTN5dk1ubWZ3MlQzUzE4T2VEZ3ZuME5WejNzbC1kaHdOaF8zckZNRWpMQXdVOTdKZXgxWUJjbVczQnpuU21GSkxYY05IUzRrOGpxQdIBxwFBVV95cUxNeUxWTmZVNUttS0JidnluSGdpTzNES2J6eHFmbElubXlrQ0FNOVEwQi1fbXFhUTZXV2k1YnZ3RFlyUjhpR2ZNM3Z6ZWRJRGhPeVlOU0xXSktXMk52TGNYYzZsV2xCb2hvYjA0bHJaRW5YSWhPRFVzNGNQdGxKOXQ0d0l0b2VjSjk4VE5LR1UxQ3BNSGxfVGZHc0VBRnE5VkVDVm9QR29zRExHc0c1Z0t5aHJoRnVYTUxKYXFLSWp5VldRN1RhMDNN?oc=5"
+      },
+      {
+       "headline": "Abortion rights supporters see fresh opportunities",
+       "summary": "Abortion rights supporters see new political opportunities after the midterms.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVklpdFktaUcxLVhvZGJ4UVlJQTRTX0xweDlXMUJjYXh1SWRoQk11YzFBX3FxRW5NU0FDMFlmNm52aG81d3pxcWhfaXB6aUFSTmlOanVyeGFEdzFUWG5hR1p0dlNUek5xa2NMWEVIWXpsZlJBWDR2amduVFg2dTFLZHVOV1psUVJWOFJF?oc=5"
+      },
+      {
+       "headline": "US teens maintain record-high substance abstinence",
+       "summary": "US teens maintain record-high levels of abstinence from substance use, according to new data.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV2tKd1d3MXVrTmV0MlQ3UjNDTlRYMmFpakZxN1VGcjE1NkFQZVQzYnJqenFuNC1sRkNzU2tEN2EtWkJxUTY4TjdZeGZGZkdLVUpVekFPTnNsaXM1MTd0Q21ZWGJKR25jaFZselpqcjYwOVBpOWV3bGdiWkpudDBHM0RWSkRQQmxobHp6TlEtajQ4Ykg4LVZLZHFFN25zaUtqNEVtZk1TaUhlZkpwUlRibEFXX040VjNa?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-12T06Z",
+     "window_start": "2026-12-12T00:00:00Z",
+     "window_end": "2026-12-12T06:00:00Z",
+     "image": "images/san-francisco/2026-12-12T06Z.webp",
+     "topics": [
+      {
+       "headline": "Haight fire leaves three critically injured",
+       "summary": "Three people are in critical condition after a fire at a Haight-Ashbury home injured four people in total.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbDVlOVRQZTR3aU11TUdGS0QxLXZSc1A1RC1fQmxIck9sZDNxcTAxdG9fbHg5YVY3UjEyYkhPZHVxcnZPcTVFaVVTYld6Y1JFRFRIRFpGbmU4dS1kaEF6bC01ZWY2VnV6elBfX01yOTFaQ2hYV040NGxJbWNCbTRoZDFhdng1ZmlLdm91TjdtbTA0SEhCUm8xVEFqUTBISnlmYmIwbDhlNA?oc=5"
+      },
+      {
+       "headline": "Schools repair 276 storm-damage orders",
+       "summary": "San Francisco Unified School District is working through 276 repair orders after record rainfall caused widespread storm damage to schools.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMjZhUFFEOU8xYm5uaDFRNjhhN25saXpFdXFadXh0b0R1QkhMaDRWdXpIQXVhLUhJaC1CSm9BeGZYdzdmOXE2MlBXcE0wOGpjeTVsSHRObTBTbm5qYWR2YWc3ZXdIZ0xWTWlFQ040S2JOZGdIZGJ0Y3gzQ1hqM3hmQWFUQ2QzUTIyVWV4MjFsd2RSV3FLMHpHeUhTc19aNmM5c2c?oc=5"
+      },
+      {
+       "headline": "Senate passes bill averting government shutdown",
+       "summary": "The US Senate passed a stopgap funding bill to keep the government open and avert a shutdown, sending it to President Trump for signature.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5"
+      },
+      {
+       "headline": "Judge blocks housing-aid rule for mixed-status families",
+       "summary": "A US judge blocked a Trump administration rule that would have ended housing assistance for families with mixed immigration status.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX1JLemhVanpSb1dnZ1pIdHVPbDV4QWVLS3JlcC1fVWV5N3J5VVdaSWV3Q0ZZX0JtTHVrbjk3eU8yZUstcnRtV0RmZFh6RVhuNWlHOF9oSDU1a2oyN0c5QmU1cnlWb1BWMUYwUnNjWG1nQXRhbjgzRFU0bTZxdlNvbWhMUHhvSXRYRzBzcjVvLUpybjFNaHJYemJueTRTRWJuRHA0SDZtbldKMnpRaGdrR0N4RmZWUEw2RVgzV3lR?oc=5"
+      },
+      {
+       "headline": "Bay Area Hip-Hop Nutcracker turns ten",
+       "summary": "The Bay Area Hip-Hop Nutcracker celebrates its tenth anniversary, blending hip-hop culture with classical ballet.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTGVuVm05REJ2bEFiNmxlWGZxREs4NzFlQjVWcmlXUjNpb2VXY0lXNzdWRllkbXhuekcwMmdZTmM3eldsaHN3UHoySGRQczAzWVdhNDFJcnFUOElxSjAtZTh0eGJNQ0VTR1hUM1VSVEFpZ2pjN3ZyNTlKVFRTQkRheHdicGNjdnVzZGdPbWt2NlVuUUNjWXhlTVF1Yks0MEhqX2J1b3FWMlhkLUk?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-12T00Z",
+     "window_start": "2026-12-11T18:00:00Z",
+     "window_end": "2026-12-12T00:00:00Z",
+     "image": "images/san-francisco/2026-12-12T00Z.webp",
+     "topics": [
+      {
+       "headline": "AI firms pledge $200M for housing",
+       "summary": "Artificial intelligence companies committed $200 million to a San Francisco housing fund aimed at addressing the city's housing crisis.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWHU1dnplSVU2ZElYdDFlajhQSkdkczlPa1ZrTGp2SW40OEtUMnRLOTF2U0hUeUNyV3BpRUh6bFhQUzNkSktZZ3pxbGIySFJ4T0U1SGxOT2Jtbmt5bXpja1o0R3Y5UzRKT3VJLVRFT1pza21RTXdvSkxmYmZKSkt2LXJHRHZXWXpGZUE?oc=5"
+      },
+      {
+       "headline": "Anti-Asian violence wounds reopen in Bay Area",
+       "summary": "The killing of community leader Jacky Liang has reopened deep wounds of anti-Asian violence across the Bay Area.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSk1DTEV0R05TOWFyNG0xcXdJRlZKN0hRM19uUXBZbjVua1dtallTR1NYSl84VUhNVlB0bm5ya2g0YnpWeGZfZnJHWFlZYkUxdWRsa2IyVFJ0SEZ0aWFmTzJHT09xVHppdnZjeUJRZ2VQSnFXdlllOXFqZnltVlZNQ3hXcU85b0tncEZPa2RnSDZlYkFZZm9mUWZaenpTTTI4ejBtZlZMcWtlUzdNT0VZQjFYc2FPbTg?oc=5"
+      },
+      {
+       "headline": "Senators race to avert government shutdown",
+       "summary": "US senators are working against a deadline to pass a funding deal and prevent a government shutdown.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeXhCakotbldTenY0RWlHd1BnQVZTY0ZTb2dtWDk2N0dsUXpGS0g3TVJ1dVVaM0NBUG5kTzg0eXZjcV9NMHNYaFhzSHo0anNnaHZJZ2FtSGhGSUZxeVBHV0k4VGFiLWczRGV0XzZSOFJVRkdnTHdremFFWmxoaTRhY184WDBjMDM5NHc4SVBvcDlWaGVGV0VHdGRGYl_SAaQBQVVfeXFMT3l1bnJIVkE2bGpxeXlHZHRkb1V6TXNyOUtWMlpnOVcyMW1jVFBwS0l1SG5XR3Q2ekV4WFpsT0czSEpVc2JGX3M0YkRhRFVIbEx1WVViVzNBUTI3dE9nbWY5TlNUY3diYjF6dk8xTjR1VFE2MnY4dXZ5cUJpX3ZQRUN0QWNxelAwM0k4cEVmeWRxWlNFS01TSUxYWFRhU1BkS1ZrWUs?oc=5"
+      },
+      {
+       "headline": "Supreme Court hears assault weapons ban case",
+       "summary": "The US Supreme Court heard oral arguments on the constitutionality of state-level assault weapons bans.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdmszX1ZWUWNQVzk5a2VCQVpPczAzN1VIRXp3dHpmeXdJR0hIellBcF82V25NcmFyOHRnNmo2c01CeURiUnRaVDlyR1ozZnVKbHd1dmk2ejJieU9kZGZ6RzZpWklzY0xZbWpNY3pnUVYzUzFNSnljMUowaUdMQTM0Y3UzRmNoZmlpSFNBdWdHYWktZzlzSGtxb3paUjJCbncxMlBJNXZJSkd3WUxEd2c?oc=5"
+      },
+      {
+       "headline": "Mosque shooting kills two in Wisconsin",
+       "summary": "Two people, including the suspected shooter, were killed in a shooting at a mosque in Wisconsin.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQU3RyZGx3TmVOaGJpYmdJR25qNnpwamgwSWlNMEQyRUJTWVpzTTZubW1nakdRckhXTTh1Um90OTgtYXhINkpTM1llc2VsNDBaRW9iWVFOVzh4QkpyVm5SZTRzUmp2ZTRmSjYtNmxJUk1FVF9wWGFyUElyVEQ3Z1lTTTdsaDFqak5oazNpOW8teDhPSzJZZXNsU1V2LXZGdE1fUEM0T2t4dzdLUkh3Q1JGWkFSRXNobnNjdFZlRjJmNzA3aVMwMU1CSGM2QTQtRUgtd0tWNNIB1AFBVV95cUxNWmYzdHBzcG5DSnRZWUFWU2JoSU1oVWRZWG1GOHZxR0J0ek9QZ2VxNGJRMEhfYzVZSHRmSzhsb01iMmUtUDZtWDZFcHNjbWludDg4YVpkRWd6Y2NHdklzeTNudFd5d2kxNmFVeGdJVFI5bUpIU2tReE1qQmxMLUtMSGtoTnRvWFptNnBZVlpPQjJlY0g3eXhUblhuTU0xNHJqVjI5Y01qdURRcWRubnBsa3JXWW9tODhncHB5ajFGTmVfX3BERVdxWmI1SGw4dDIwV0FnZg?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-11T18Z",
+     "window_start": "2026-12-11T12:00:00Z",
+     "window_end": "2026-12-11T18:00:00Z",
+     "image": "images/san-francisco/2026-12-11T18Z.webp",
+     "topics": [
+      {
+       "headline": "SF metro cost of living highest in US",
+       "summary": "The San Francisco metro area has been identified as having the highest cost of living in the United States in 2025, with California regions ranking among the most expensive places to live nationally.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbGYwR3B1RzV3d0dhU0RtWHJxc3VMN0tkZmQ5UklFb01WWXRCYXdHUHcwYXFsTTBGS1hnNkd1MU1ORTNhLTBNUWtCN3JCWFlEMDFOYkNWcUdXV0t2cXMzOW5CQ29YTWtpdzdmUnYzeG5vYUJrckxFR1JxcE9URjlBeENmUU8wVlpxNzdXbTRsSQ?oc=5"
+      },
+      {
+       "headline": "Seal pup rescued, holiday lights glow",
+       "summary": "A rescued seal pup, a new organic specialty market opening, and the Glow in the Meadow holiday lights event bring community optimism to the Bay Area.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORmY4dFU5b1RJeEVpTUp1UTNoS1I5b0FfUk1FTFJwQ2pod004Y0RxWkRRNldxc01fdzBqMFlEWUVqWmFkMEdZM0t3Ul9ZQUo1b1hpOTBPUHBZdDhiY0pZTkxnLVVybktCTG9XMTBsb3dDSHh0bVRYUXpubVZvMTE0VVV4TEpTcmtQSmhQbUtjR09saXJXQ3FJUHJpZjJWcU85QlhocGNkYmp5cTJKRWhudEU0ZnE5TGdT0gHoAUFVX3lxTE9MaktIV2NlZmd4TGE0OW40eDNpMlBFQlFDSWJEWmNOS29tZGhBcnRVTWZfTFpGMmg1N0UtbGIwSmVzMHliZ1NxTThXNHVFendmRklfUzNxckk5SFZqVHR4QmxSWXBLbllhX19ZTnpVR0pKVXJWZ3ZoVWthN0hJUlFhLXJ5Z1A2M1FBMDNxOGhRa216WXgtbEZWTUJ1OEZ4X3pSNHAtWlF1LUR3bERCek9GeVZ5eDU1SG1DRjRlZm9UdkxYOXpCV3VyRUlmWTVIWlZnaGVmQ0wyUGdndTlObEw4RjNVQktHaWg?oc=5"
+      },
+      {
+       "headline": "House passes Bay Area Ridge Trail bill",
+       "summary": "The US House passed Rep. Huffman's bill to protect and expand the Bay Area Ridge Trail, a major win for regional conservation.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc3hXNjU4ZnVQYi1nSW1VLUl1VTFOblhfQ0pZcVNuVkFaMGpIZ2dfclJoRWQ1ckNsaWFGSUZtVEI3OUU1T3JGZGVMX0N2WGtGOU0wVHA0cHVydi1lOEQ1eDg3VnI4aXY4VE0tdV81QW9uZkN1TlJZdnhhUW9lMDB3cm9FaHdZbWxNTDhLc2pxQ1ZmSUQ5ZHdZeUpoZ05WZGF3am5LVG5oLXdSbHZ1aEp6aXIwUVl1dWFBNzF4WWxhLTFaSklIMkFhYmhrSXY5anVzMnpLQlM2RQ?oc=5"
+      },
+      {
+       "headline": "US rated obstructed in civic freedoms report",
+       "summary": "A new global ratings report has rated the United States as \"obstructed\" regarding civic freedoms.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZHRPT01PeHBIQlVuZEF0Vk1kcWNyMm5tcGJvSmlsWWhaemRiSnBqeWZxNjEyVnozUHJES2s2ZnQ5QzNSdm1lcm9jdnJNUGZGa3l3cDE4Q3V6SWFGOVZ6ODNRakNCRTNOdERWSVUtQXlEVEpNcTFaUGdCR0owMjlEamV3QnVnT0NTQ2tqOUhROWhDUkpNYmVMU3M0elRNQ2lXdV9Ib3ROYmhGZjZVRXh0TEtvQkxXZVJNQllMNFdhVi1LTTUtZC15d3FQNnhPdWxqZExyMlJB?oc=5"
+      },
+      {
+       "headline": "US envoy: considerable work on Ukraine",
+       "summary": "The US envoy stated that considerable work remains toward resolving the conflict in Ukraine.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVFhPcFlXSjZoSUFGd1lWUjZTRllCWWZoTHFRdjBSMXM0amNlYUQ5aVp4ekg4ME1sLW5DclkzMjBDcDhPekxZMXNORW9fZTdNN2EzUF82UkI2a2RlRW1iMm5uZldmOTVFV1VwUkFod0N1VTJHTU5ISTlBaGVkdktpNjFsRlppcTdxQnpDaXBCdlhmZFE?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tokyo",
+   "name": "Tokyo",
+   "timezone": "Asia/Tokyo",
+   "style": "ukiyo-e",
+   "paintings": [
+    {
+     "slot": "2026-12-12T12Z",
+     "window_start": "2026-12-12T06:00:00Z",
+     "window_end": "2026-12-12T12:00:00Z",
+     "image": "images/tokyo/2026-12-12T12Z.webp",
+     "topics": [
+      {
+       "headline": "Japan unveils $410bn defense spending plan",
+       "summary": "Japan has unveiled a $410 billion defense spending plan amid rising regional tensions, which the U.S. has welcomed.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMTBWZklnWXJ1dXlaOXNQci1SZkpJb20zYm00NVNoaVRHa0VWM1V6Z0hPTnZjRW4tWUU0MzBBX2U3ZC1McVNBcWhvR0VpRnN2UklHS01rbnlaM19FaVYyeXMxS0p6WmEwcjJQSjlXVmwxSHpzQWI3c1ZHWEFhX2tmeHc2U1JfTGI5OUd6UVNVX0xoVEZn?oc=5"
+      },
+      {
+       "headline": "Japan mourns beloved baby monkey Punch",
+       "summary": "Fans across Japan mourn the death of Punch, a baby snow monkey who became an international sensation for cuddling a stuffed orangutan, leaving flowers at the Ichikawa zoo.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb0swWEZtUEJOTWhXclRNV3JUa3BKSDA0ZmxVa045bng3RUV4MnpzZHh2RkFRYmMwdUNPSmtHaW1GaHNES0lHVTNJNTdYYUR3ZDFpa3ZUeXd0TkIzakl0bnFnVTFNdmNfcGlvMkVpYWZjWGlrSVRuT0thNDlmTzBISXBYMUxjQVFQbHZndTNnT283VlczVkNRNFVGaGJaQQ?oc=5"
+      },
+      {
+       "headline": "Tokyo may raise skilled visa salary threshold",
+       "summary": "Tokyo is considering raising the salary requirement for skilled worker visas to ¥85 lakh, making it harder for foreign professionals to work in Japan.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qZ2lKckFwV0xKNldqT3ZqRVBKdGZkaXlEYTdSNmdmT3pYNFItR1RTREdvTU1yUmpxc05JUkxoWnVVbGx4bXVvU1pUWHEyODBxX1Uw?oc=5"
+      },
+      {
+       "headline": "Shinkansen changes seating due to tourist crowds",
+       "summary": "Japan's Shinkansen bullet trains are changing their seating system in response to growing foreign tourist crowds.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd1BFc20ydjZYWjd6V2VrUzVQZEFrNFZwXzVaaFBRcG5NS0pyY2ZwSVRzdlB5Zm5qaS00d0tHRmRSWVROT1l3Y1dlcmNGRHZWMzNNenR0RWJGMkxNRWZGYmFzbkxoRzRUTXBnLU5PVXpkdjZ2WGRmbWNiWGpuY2t5ejkzS3FNVUJlaDBvSjlydUdTOGtwdklkbHh2M3RHMXd3ZHEtNjJsUEg2V3NyN2FpZG9WSUxBSDd1VzZrNHJEMWU4VnNDT1NZ0gHMAUFVX3lxTE9MdXRHN284NHRmaGNRNVVVYk5fQW40UFVwV19fMmw1RnVweUlGaVc5dmVGd3VCeW9uX0R4cjRjZlE4eGcweTdRZXNGTDBWYUR6R2xyR1FLNGs4S1MxSG1wcnhhVFh5WDNvRnNnVGtneXhSWFJndy0yN0FRcHVhaEFqdndTUEMxTElBU2ItOXZaUVhfQ2pSSVlWYWdSMzJtRUdrM0NLN2pZdFFaSExpZXFzd1Izb01XS3ZyZnl0ZEM0b3RnWThFdnZzTVJKYg?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-12T06Z",
+     "window_start": "2026-12-12T00:00:00Z",
+     "window_end": "2026-12-12T06:00:00Z",
+     "image": "images/tokyo/2026-12-12T06Z.webp",
+     "topics": [
+      {
+       "headline": "Punch the monkey dies, Japan mourns",
+       "summary": "Punch, an orphaned macaque who became an internet sensation after being photographed clutching a stuffed toy, has died at a Japanese zoo, drawing tributes from around the world.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOEpkb0V6X1Y0MVlhY0FGRmJ1QnJldkczQUNDcFFBSkZ6R0VwM0xrN0dwTUhFbTlndFFpNFllOTgwQUFpUmw2ZHBNWmd1THhMdjdXRTRvcVkwWDAyczdSTEMzQ3RQMktzaFJyb2dmOF90eWotX2NRQ3d1SkpacVdwaUdPcHN3Ml81TC1tT1NZMDRya0dwSldueXl6bXpNWmUxZTlhRGM0UzNsRF9xTndNdmRyUmxDaUE5S3ZyZEdXLWhGZ0pGMkNHTmxhTG54THR6d1BJUjg1Vk9BcXpSLXFaXzdJaWFSMmp3?oc=5"
+      },
+      {
+       "headline": "Defense spending to rise 50 percent",
+       "summary": "Japan plans to increase its next five-year defense spending by 50 percent to 66.3 trillion yen, targeting 3 percent of GDP by 2031 amid rising regional tensions.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FZ2NaMWVXTFlWbGdMc25pNkpodHNBdlpGMHFXQkwwVWthbWM0RFRaMXMtdE8xcW5CY0VmcVAwa1FPNkx0enpRYWpEWFJSVVU2ckRsVkRLc0pMYi11cC1NckNhelA4aEFrbDNVbUVDeFpjQQ?oc=5"
+      },
+      {
+       "headline": "Drink-spiking scams target Tokyo tourists",
+       "summary": "Kabukicho in Tokyo has become a hotspot for drink-spiking scams specifically targeting foreign visitors, raising safety concerns in the popular nightlife district.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ1VIcWJlTTlZb3loV1J3OGtlOTFKaVJ1VUlqOVI4UzBqQWVaUFEyQ2paT2hJTzNaXzlGZ0diaGdPZkJ6TGU1MUZFdDZRaXhpZEUtV29HSFMzOUZRNUlXeDJNdVlhaUtNaF9MNno4QjM0NF9CbDFKeW1sSlEwTVItNnp1N3VlaWdZSzdMY1M2Qlk0X1FycW1BYXhzWmpieHJGeGxGUV9lUDRfdGhqNHpRX2VjMHBCS2dHU00xdUdTRG1rNTdSdmFQaFZzMkFydGhfaVpQc9IB1AFBVV95cUxOd29GcG90X095ak4za1A4MmVtSzJxOUtjSjY2cXE0T04tMkJxb2k2NFJOTUxVRWRnQjVhTWFxcWFDbGVuZG5EbjhrV0k2aWYxSFJPZFVtVTJ5S0VTeU1FR1d6ZEYzR3M4U3k3aWR5Q3hoR0hacU5ScDZfc2pXN0RfcHBmQXpSY3pORWY1NEU1WHJ6OUFGbzZla19QaE40ckZwNi1lTlUzQ1N2MFV0XzdBMldYUkd2QkJpY3A0U19lTWh0d0JsUzRuYzZnTFV1VDkwZlhOVQ?oc=5"
+      },
+      {
+       "headline": "Retired railcar becomes Tokyo train library",
+       "summary": "Tokyo's only 'train library' fills a retired railcar with books, turning a decommissioned vehicle into a unique community reading space.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tZTEtRWtmdkZEMjZmanUwTEp3Mzk5NGo5STc0UDVGTGpXSU9fMHN3alNONEFBY2dlWjFHN3IyOEkwQ0JNMUZ6WHJUM0I3dGozQ3JMVVNXMFJWZVBUQWtBZ0VxVVpmdUdhM0h4UnR2SkZfc0RmelVOTzhrVQ?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-12T00Z",
+     "window_start": "2026-12-11T18:00:00Z",
+     "window_end": "2026-12-12T00:00:00Z",
+     "image": "images/tokyo/2026-12-12T00Z.webp",
+     "topics": [
+      {
+       "headline": "Japan announces record defense spending increase",
+       "summary": "Japan plans to raise defense spending by 50% to 66.3 trillion yen over five years, reaching over $400 billion.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHdE5kMUpQcWVCX28zOGEzald2RGxXemR2dEdxOHBpZVpBYy1lSVVQQUZKdjV4U0VWOTRmOG96aWRiRVNBbG1KTXlqUlMtWnNQeU5xcGZnVDhLQQ?oc=5"
+      },
+      {
+       "headline": "Punch the monkey dies at Ichikawa Zoo",
+       "summary": "Punch, the Japanese macaque who went viral worldwide after bonding with a stuffed orangutan, has died at 16 months from a parasitic infection.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU0l0UlFhVjAtQ1c5cnlsd21HY0hUOWtscGZHQnFvQ29SU1BTT0RIR3dzMnpSNHpPOXoxN1NVWklFb1BsYUpnUjY3VEpZbXBiak9oeHBxQmhhbFJkVTc3bE9hRTE1bFZhd3NfRGxHMkdxSk1fb1pxNE85TjZpZ2RRWFFhcjhURnNwVm5zaGI1UDAzdi1Jd2I3Tkt2Vm14UnJkTmZ2eURZY3ZHMWhkdU4wUXpZcDJuUFNBYVdURmJ4TmZYa2dUT2NDVHd3dnRkMG9HZDhnbUoxTQ?oc=5"
+      },
+      {
+       "headline": "Food consumption tax cut bill rejected",
+       "summary": "Japan's upper house panel voted down a bill to cut the food consumption tax.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUVJfckNMWW9tS0RKTV9nY0V5QTYwY0w3UEdDcmdUYlZKb3hQaUlQVS1Fa0c0MlMxaDVaSDMyMGtDTTlwLXRPVVdKRTFONGsyRmJ4WV83WWlLTV85ZWFkbGt1eXlKMFZFYm9jY2RZQi1hbEwyczJobTNwSDFzeUZUcTFpakU0Q2JGRnlHWno3MzJXX1c4Y3JXd2dJTEdyVEljc2gwcXpXbUMzVG95aVowVjRIeUY3eDg?oc=5"
+      },
+      {
+       "headline": "Bonsai village attracts growing international visitors",
+       "summary": "A bonsai village in Saitama is experiencing a global boom in international tourism.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZUdnM1RGVVZMMTRkQ3BYZDB4QkdFZDhhTEtxN1BiY1JwVXZHMFAzbDV2d21yZFJ6WmxsajNHTGE0T1dOLW8zNlN0TWtjNUNzQjdfRmJrbWxobDN3NXI4OU9iUEdtbTJtYWJoQUxEWmRRQ1Robmc1VnhKMUpjRzFWVFZIYXNJdFR6YWxkUUFiZTJwSWFJcUNoQkp6SkoxQnBXN2NkZnpnMk5NaE9tUFltRW1tWlJyNUNJeGRJakdlbGI?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-11T18Z",
+     "window_start": "2026-12-11T12:00:00Z",
+     "window_end": "2026-12-11T18:00:00Z",
+     "image": "images/tokyo/2026-12-11T18Z.webp",
+     "topics": [
+      {
+       "headline": "Japan unveils ¥66.3 trillion defense plan",
+       "summary": "Prime Minister Takaichi announced a five-year defense spending plan totaling 66.3 trillion yen, aiming for 3% of GDP on security as the US presses allies to increase their commitments.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUlQbWdHS28wOU9rcnZoenl2TmgzN3c1NUdDaENaY2tKclotaFh0dzVNUS14UjVXeEJFaGRlY1l2V0tBWnI0c3V3cU9XQ3hvRTJCenB5SzNHbld4dk1BTDFEWGdEU0Z3VzFEbjZUUW1FXzNGUEpOTDBqbF94bWE2a1F1Tnpxd0lCYmlRNm5aQ3MzSG1UVG5oUzMxYXZZT1A0LUJUQTA0a0x2bmY1NWRhcmNDSQ?oc=5"
+      },
+      {
+       "headline": "Japan deploys long-range missiles near Russia",
+       "summary": "Japan deployed long-range missiles to an island near Russia, straining relations with Moscow.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QRHV3U0pyamhTR1hQVU0wemFlSHZzNEFwWk5ZWld3NUJEek90YnA0YndhN3lFZUMxZDBUMl9SdlVoWjBlR0QxbXVUWkdmVHU2NVk4NFVYYTNxSmZoS25QMm5LRFhWMHZQZjhTeXVEQUwtSUFTaUhNYQ?oc=5"
+      },
+      {
+       "headline": "ANA unveils Pokémon-themed jet at Tokyo",
+       "summary": "All Nippon Airways revealed a special Pokémon-branded aircraft in Tokyo, delighting fans and travelers alike.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBuVmI1c3BHcjMzek5acFZYbHZ3Vk1HTmtvMUk3emI3UG9IOEJuY1BwMnpaU0hnNHNrbE5nakM1UndQM1hESUxFOENOQzd0OHBiMnpRUV9IR3FuN0daYW1IQi1lbHJta3Y3WGtFSE9HY2t5X01qUGM1VjdGVndkUQ?oc=5"
+      },
+      {
+       "headline": "ANA Pokémon jet charms Tokyo travelers",
+       "summary": "All Nippon Airways unveiled a colorful Pokémon-themed jet in Tokyo, bringing joy to passengers and aviation enthusiasts.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBuVmI1c3BHcjMzek5acFZYbHZ3Vk1HTmtvMUk3emI3UG9IOEJuY1BwMnpaU0hnNHNrbE5nakM1UndQM1hESUxFOENOQzd0OHBiMnpRUV9IR3FuN0daYW1IQi1lbHJta3Y3WGtFSE9HY2t5X01qUGM1VjdGVndkUQ?oc=5"
+      },
+      {
+       "headline": "Syrian delegation joins World Bank program in Tokyo",
+       "summary": "A Syrian delegation joined a World Bank recovery program in Tokyo, signaling international cooperation on post-conflict reconstruction.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObHN5cU1XcHRaNTZPWlNwNzBGUC1ReDJGMUNYdlpxQXRVMkFtSF9SLUhJa21OU2lXUnZPS0dQWHgyaUxjN0NGXzVFd2ZXUWtpZ3V6dl9HNU1PLWh4VWlqM1RJQzdvRjJUbzZPYVlEemM2cGtLSW5CTFFnWmx0SHhQdUk1cG96Sjg?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "beijing",
+   "name": "Beijing",
+   "timezone": "Asia/Shanghai",
+   "style": "shan shui",
+   "paintings": [
+    {
+     "slot": "2026-12-12T12Z",
+     "window_start": "2026-12-12T06:00:00Z",
+     "window_end": "2026-12-12T12:00:00Z",
+     "image": "images/beijing/2026-12-12T12Z.webp",
+     "topics": [
+      {
+       "headline": "China, UK urged toward steady partnership",
+       "summary": "China and Britain held diplomatic and military talks as ties thawed ahead of the G20, with both sides urged to advance a steady, long-term partnership.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcXBmRHBrQlZuUTZJTmNpR2JSakxkOHpYY1lNeHpZLWNnbjN2OFhMU0FIN1VIaFEzbHozdGpZbG5jemR6bXdCczhFaVM2bzF6UFh4cW9MZTgxT0ZXQV9KR0tWaXpzSnl2ZkJheU1VREJyVVdUT3Zjdm1BTl9QZHhVUmRnN0RUbFhXeHJYdFZyV2hDRWZxQ0NfVUt2WlRMWTlmZ0hEVkhXa0FBYXZDU3F0T3ZvY3lMM3l6UjFQNGFwWk4wUldLN2kyZm1n0gHKAUFVX3lxTE5yMWYzMjJzTmNXOFl6M0dnbnBRazJMUXBHVF9qbXlZQTZ1UThjZVB6bjBZSmE0RDdPTVZ2UU93U0h3Nk9DQWs2ellOZG4wRTFaZXhsUUlRYUxkY3dQdWRhTHhsSUJWSGlmY29vQU5lUlR3YjNCQVF0QXhZdWZaaXRTNFNFYnJxZzhoal9fWDFQN0NULVRWM2pjdm0wMTlqM0c2dmIyWVltSXJlQXRDUDRkY1ZNazlBRFNJWU1xRmliWUVQUThSaTFtSmc?oc=5"
+      },
+      {
+       "headline": "Beijing launches insurance for autonomous EVs",
+       "summary": "Beijing introduced China's first dedicated insurance policy covering automated electric vehicles.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53eE96VWR1VTFKSHFVYzVYc3N6cnhtanFvMEVyZUt3RnBKc0JhRTFUR2xRZFhvWVV6NWtEd1dvMmlndEozdV9OQnJTZU4xRFlIVVRGMno1WWVPOG1jSGc?oc=5"
+      },
+      {
+       "headline": "China's C919 tops ten million passenger trips",
+       "summary": "China's homegrown C919 aircraft surpassed 10 million passenger trips since entering service.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Eb0swLXBRaE9BR3NFdHI3bWxlc0Myd21vb2I0ZUtMWFFwbTJiWklkRHl2ZUpBR3E5d2M3WTdoU19zZjhuWnZVblMtYlNMUDRYTjJ4WjNVMXRyWDZ4TEM3ZzRXclQyUEFVcVE?oc=5"
+      },
+      {
+       "headline": "Kindergartens converted to nursing homes",
+       "summary": "Falling child enrolment is pushing China to repurpose empty kindergartens into elderly nursing homes.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTndsWHFNYTVjUG5YdHY0UDZReFcxbThHWVhOSmNfMlZoM1hPSUhsRHAyLWN3WkZQdjUtcW9SbGxRbi12WFNDd0hwRUxKTDVvTW10dVNLVDRPYVh5Zk5yZ1AxU0FoQm8zZ1dGOUlVUFhDYVRjN1pqdWhmVEdYYmFNNElYVy1uUE9fUFpnbGhUNVpGZnppbjJKYmJkUmNOOXBBdVprYzFXWDVrYmtFNUtwV2lVRjZDZ2Jwc2NJaDUzNEUzUnNkamJTOUgyRXF2Q0lEQlE4Qk1hcjJfNkRwUkZxSU9PeG9qcTNSZS1GWDZ6emhfLVHSAfMBQVVfeXFMTVFHYTROd2JQTUlvWnpFQ2lzR1MxeEJRZTFic0lUa041NGpONkZ1dUszRW5zT29STTJjTTNQMEtEZ0toU25iNzU5aWZZcElUcGl1LUhnTWI1YWgzMDNsSEdGaWRJOHM4MnNOMWRzcTJIR3ByRGthc3VmY05sUU42cWEtRXJub1dpYnNEMnhGcmJkMGloRmJxZmNqZjA5ZW0wOHdsbkM5QXpnNWtyVEFfWmREX2U3VWRUN0l4dDR2M0FzYzZaRkVybHNFUm03QlM0Q24xU091STR5WUtydmpNSmJpeXFrZ3hiaTBFUUxxR1RzWEs4?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-12T06Z",
+     "window_start": "2026-12-12T00:00:00Z",
+     "window_end": "2026-12-12T06:00:00Z",
+     "image": "images/beijing/2026-12-12T06Z.webp",
+     "topics": [
+      {
+       "headline": "Bayer invests 500M euros in Beijing",
+       "summary": "Bayer plans to invest 500 million euros in expanding its pharmaceutical plant in Beijing.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iS0d1VVJuaGZ1Uk0xVXk5OXNPSVFKQ2FFdTBrbURoX2NDSmdfWXpvUnRVZ21oMlNUa1A5a2FMcDdQVVR1WEI3RTlKY2R5MGZZWnVoc2l4bk5JRWJ4VEV1N2tIdlpUYkpraEV5WnhfTjN0YkFVUEN5NW4xNXdhQQ?oc=5"
+      },
+      {
+       "headline": "Beijing-Shanghai train sets new speed record",
+       "summary": "China's fastest Beijing-Shanghai high-speed train service has been made even faster.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNjdQWloyTjBaS1VhUjI3YTF4WWV3cEpOSUtmR2RQYVdJSGFWWll0Rk1wRkpuUDE0YmpNd3BJM2s5ODJaQW1jRmVWRzYwRURQSERMUDZsVGFuZTJvWlFwZWt4NnJ6UXFnQmdqMkVzUHVYM0tlRFUyX0U0dUtISjZoODlGQnh1eHRVaDVxUmpFT2stMzNUR3k2VzlJRnBHbkFyRXJ6ZzZXVQ?oc=5"
+      },
+      {
+       "headline": "Trump extends China trade truce",
+       "summary": "President Trump announced the United States will extend its trade truce with China ahead of planned G20 engagements.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSml3M0FwUTJDeEo1cjlvcllLT1d0dGFwbkU5VVdBci1ET0ZKUEJBQ2gta2NWRVVySW4ydGtrQXJTMEdYWldST1BKWWhtNEFuQWhVZTY0NzJGYlRNYkpoZ3UtX09EREwtTW1vY3lEb24tbnhIZ2l4ai1HVmxiM0lPSzZneEVqSk9lejJLeXQ5czVmVnoyemhr?oc=5"
+      },
+      {
+       "headline": "C919 aircraft tops 10 million passenger trips",
+       "summary": "China's homegrown C919 passenger aircraft has carried more than 10 million passengers since entering service.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQc1NtajR4YjZWQWlGb2Yta2lqTDZuMHprQ3pQNEFQbldVVUZNaHhvNUxPTUlKS3JGMHZpWkJrNmxTNkJqS0RMS0h3c1dBN3JURG55WHlRMjBPcFB4OWtybkhB?oc=5"
+      },
+      {
+       "headline": "China probes rocky asteroid sample collection",
+       "summary": "China's probe has successfully collected a sample from a rocky asteroid, with scientists now planning the next steps.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONE5YZU53MWF5TmdRVWg0ai1oSEVkWmpFS3NLM2xsXzJwV3NIakNyYktjYkZtQ0pXc0VqcFhfYmNUcmEzYnV4SDlESkNEOE14S3lkQWNiUThIR013d21Ka1JJZ2dBaFdSMFdqOXUtcUljQ0tsSFFScHpYVW16VmZMRVpLYVJqODRRR2haVk5kUkZEU3V1NmlsWGNhY3c2Y0Nva19Mbw?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-12T00Z",
+     "window_start": "2026-12-11T18:00:00Z",
+     "window_end": "2026-12-12T00:00:00Z",
+     "image": "images/beijing/2026-12-12T00Z.webp",
+     "topics": [
+      {
+       "headline": "Trade truce extends ahead of Trump-Xi",
+       "summary": "The US and China are set to extend their trade truce past January 10, with Xi confirmed for a Trump meeting at the G20 summit in Florida.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa2ZqdjdoMi15RTEzd2k4SUdDcmR3Mk1EQjNBeVl0cGw2dGpCa0tPU0Q5Y25pelVsUGFKQ1MweGx4Uy1LSG1DZ1ZKNWJkckR2QnlIRl8zZkdqTmFRYmVyeDVfei1QTHpQQU12dDBMTlMtN0tnZnItXzRLR2o2QktzaGVOUGVQcmpaX1Vxb2hIRU9MNWJCa0dyRHMzSEhZLXBuWjQ1VmRyWQ?oc=5"
+      },
+      {
+       "headline": "Beijing signals aggressive monetary easing",
+       "summary": "China's central bank is expected to pursue more forceful monetary easing to support economic growth amid trade tensions.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOHBqME5SQnhueVVQaDVRZ1drd1RXbUdvaE5WSFhZVmM0U0tDYlBlVFVRVEkwRFJnVEp0WHpMcXVHazB2aUJFWUJYTTNWMzVfc2l0RnRFUmh6eEJrcVBqRTBuNXZRZS1ZcWF3NkRkd05wTndneVB4VE1USjNheVF4ZXlaLUFDVHVNSzB4Yk90MlBJdWlfUlhPU1hsMF9FbnN6YkptbjNQbU9ra0tK?oc=5"
+      },
+      {
+       "headline": "AI chip restrictions fuel Beijing push",
+       "summary": "Facing US export controls on advanced AI chips, Beijing's technology sector is doubling down on domestic innovation under the 'Made in China' banner.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQejBsSVN3V0s2WE5lM2d5ZUNWNFAybkRQb2dmZDg5NHVjV3NPWVBKZkRPRXdmTTRlSTNkclVOOUNuanNZUU5uY2t4dlF0Rnl2X2FoZHFtaXpfN0tjdkhRNklUeUpma0I4c25sWUhVSjdrNHFvSDJhVnltQmpOT28wazZkSW1Xbk1rRmFha1ZLX0tNRGkyU3IwRndPU0RIQThZTkRQVEZlcGZEcnZFdUFtUTBEQkg?oc=5"
+      },
+      {
+       "headline": "China policies target jobs, household income",
+       "summary": "China's 2027 policy framework is becoming clearer, focusing on job creation and raising household incomes for citizens.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbTBXeDktenAxSERPek9hdnpZdWdfUnJkWTZ1QTE4UzlHTlBDNmx5VHBJMDlBaU9PelpGX2hEQS1IbmNwdm9Nd2tud2d3TFZpZ3BnOFgwbEhZUEMtSlUya2VLN2QwZnYxODRWVlNicFozOS1lYTlpek93YkNuOGl1N3NsaGo4TjZFYlhoZVhGWkZ0T0tpVU50OTZHb2lVWHMtOFVfXzY5NGpNV2lHenVQUklmWUtPVlY3MjBnQmhLR3EyZw?oc=5"
+      },
+      {
+       "headline": "Beijing medical students show professional commitment",
+       "summary": "A survey of Beijing medical students reveals moderate levels of professional commitment among the next generation of healthcare workers.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQlF6M1N3SjYxLUpxc3BNOFlhUlY4Mml0VnVneDM5TXJ0OHJYRGJwWmpCa1pTLVgwc3ItTS1NSG0wSnhYZjFZeTJXejRESUgtb3dYSkZwa0dWVFVrTEZqQXRZV2o4SWMwWGVIOVc5Z1VUX1dDT25LTzZHUmZpZERDeUNjM1NkSVZUeVlGUU1QMXgtUG1CdGxjakZjQmw4UGpZX1BB?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-11T18Z",
+     "window_start": "2026-12-11T12:00:00Z",
+     "window_end": "2026-12-11T18:00:00Z",
+     "image": "images/beijing/2026-12-11T18Z.webp",
+     "topics": [
+      {
+       "headline": "Xi confirmed for Trump's Miami G20",
+       "summary": "China confirmed President Xi will attend the US-hosted G20 summit in Miami and meet Trump, while declining to say whether the trade truce will be extended.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UOE9Qakd6R0tkVFlIVnZjZlVTY2otcm5lU01jdXdOUlBsbmczNE03YmhqUHROOUNIeHpWS21nUFRzb1FRQUJRRlJrY0tkd2V3OGtuQVZ0TGQ?oc=5"
+      },
+      {
+       "headline": "Beijing pushes officials to stabilize economy",
+       "summary": "Beijing authorities urged local officials to act quickly to keep the economy and markets stable amid rising trade tensions.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd2hzR1BaMGdWQl8yZzRpWUdJN1dZWFZ1ODhKMWc0ZTl3TUprLXlSMXRjRXBhQUxfQXNpZmtRVkpDMmxRWHFMT1UtbVVGZFZxSmZGYWZBcml1TDllQjZrOHBta3NTWmJ5aDg5dFBSdjFtTFZfNU9oNkd0R1QyQVBEVkZLVk5sTmpfYzFNQjVELVpxd1VhZjJWTDZ6QV91Y2hZSENVaTdoWjdEamQ3MlZnMmZ1WFVuQW52aU82bnVnMjfSAcABQVVfeXFMT2VwSVk0RlFwUERWSks2R3VtVVdUcWg1blh1MVYwSWV1Ykw0YmFfTmV3a25HVWF1c0RBeXlMeWdLWUhaNnlqaDRDM2FKQ29DamhGS3ZLV1habFJyenRhTTBPZFBzdXg5MUtqOUVLaUd0SUlzd1pwcE53RGpRaF94ZG5ycGJwOEtReVRTek5VdmJ4UVhmYVczQURsTDZlRFBrWldrVHBTbUx2OUpPcFFlbzlZRXJtcE1DVmROUW9WUjh6?oc=5"
+      },
+      {
+       "headline": "Beijing regulates emotional bonds with humanoid robots",
+       "summary": "Beijing moved to restrict humanoid robots from forming emotional attachments with users, introducing new regulations on human-robot interaction.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNThLekZVN19DSW5yT2JSM1BnVl85Y3dQTHA3LXpXYUVrTGNCaDd5OU1RdmpyWXhFRWRteUN0Uzd6NWRZUDl4Rmd3VlFVQ2lPTTRGeUxMY3RwT3VkYTl5b0RzdzZ0c0piUlNzSXZVcTFUZUtyTlZPRXVUZWpkLWo1OGEzdlZoTVJyMDQwU2RKZWNxNDhobWhuVVR3SW1MMEEzSnh3SHYzckJSU1Q4akhXQlFMNXRJdjEzU2s4VEttQXJKckFFQ1Jr?oc=5"
+      },
+      {
+       "headline": "Snow and ice spark winter tourism season",
+       "summary": "Snow-covered landmarks, elaborate ice sculptures, and bustling ski resorts across China are ushering in the winter tourism season.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hMTFuTmZ2VU5qbjFLb0N2TzFlLUg4NkNHYWNHVUdTV2RtbDdLR3FqNlEzQzhvTDRMd2NrZlNyelBjU1RocEJxa0VhdmFZZVlEZDJrUnM4eVRheEVwQ0tyZWVn?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paris",
+   "name": "Paris",
+   "timezone": "Europe/Paris",
+   "style": "Impressionism",
+   "paintings": [
+    {
+     "slot": "2026-12-12T12Z",
+     "window_start": "2026-12-12T06:00:00Z",
+     "window_end": "2026-12-12T12:00:00Z",
+     "image": "images/paris/2026-12-12T12Z.webp",
+     "topics": [
+      {
+       "headline": "French budget forced through divided parliament",
+       "summary": "France's Prime Minister used forceful constitutional measures to push the budget bill through a deeply divided parliament.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZjNicGEwbEpjSXRGb18tQXI5a3F3X0JFOHl4SEpZUDlQVmp5bFB2dC1zbzFoZ3FVMUhSVmt3NGZtc0FBVG5WSlB4ZHNLQVJuRl9hWXljelFQNjNoZ21LWXBFcXFHUm5IQXl1VWRkeU9CWUFaNllpajZxamVrQjRxYW5NWVZvR0h3SFBGUTZoZFdDTTFMX2V1ZGFqdmhMR2pNU1U2XzlLN2lLbFVTYU5RYkgtV2htREMx?oc=5"
+      },
+      {
+       "headline": "Cyberattack hits national blood-service cold storage",
+       "summary": "A cyberattack on the French blood establishment's refrigeration systems prompted a Paris prosecutor to open an investigation and task the DGSI and anti-cybercrime office.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNeng3TzFQblBBOWRxajVGN05WU1dlZFlYeE5yUzN0Y2c5RVVFVEplQUltNEtJRVhrYmh1aktpNm9yNE9rY1pYX1dwVVNVRWV0SW14R3FXanJSUEl2emFKRFp2NGpHVlltaTAyWXh6aHpoMlVnUVJWeTdwd0tDeWdWZnFKZmt4c0lQM1BpNEhDZzdVLXdfM2sxQ3ptRXpMbkV5dXdEWmRuMFBjVGZEWUVnOUF4aVUxY2l5VDhfT2FOUFRjeENwVzZkNzhPdGI5R1dFdmlHNHI1Zkh4dVdCOC1BUGoyVjZRWUZMZElhWTJBRWNyRDBKVlBVeHo3MjRaSThDUnNqSk9UZ1hPc2RvNjFrSHpMaVp2cGc4NGtTcWh2VkFkazcxTWpFdVRHRjVEX0RtcmJBdXZjb1VQMXlFSnEzWmJCb1ZxTGpXODZiNmViaWZkQ1FiS0hfRndPYnowTUtFazhPMmRWRQ?oc=5"
+      },
+      {
+       "headline": "Llumière Awards nominations announced",
+       "summary": "Films 'La Gradiva' and 'De Gaulle' lead the nominations for France's Lumière Awards.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVTFlSjJRTGFBbGFCa3BzMmd6ZXZ4WmN6eHFndkZQdUtwa0lzd0s3ZDBhbjF2Zm94cU1SY2w5cVNZZjh0Y0NQWU9RcXE4YkxqUXBPMS1vV3lIQ2w4TGhRTU8yMTVVNmJUeG5qUXdSaVNRRXlPV1RQSGxNc0hiMm45bVhtS3A3NVpsd24tUUtMMkMydEdibzh3SHFIWl9qUUd3S0IxVjdWbVgwUkZs?oc=5"
+      },
+      {
+       "headline": "Lloris retires from international football",
+       "summary": "France's World Cup-winning captain Hugo Lloris announced his retirement from professional football.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOGlVVTRVeUNqdElDa0J4UnRaMFhxaHNuQVRXYmEtM3N0WnZOczVJZnl6bmM1WGhQNS0wZm42RE54QUxoLV9nN1F0bjFzUEl2cXd1Q3VobGI3WHBKbWhpR2RqVUktSnVJQlhsUGtoNU1uN0x5NTJraFZqbFlzblV2bktPWnlvNWdMaDAyOW5WbkJqYkIwcXhxd2hYX3ZLV2pWTEVVdUVLZ05RdGNxenpRZnhjLTk5TlFjUnBOOGh3cGs5WEFhZlVUcW1zUHlwUdIB1AFBVV95cUxPc3JOdlBfSEJtZHlFNGtLVG82bVVOdk95MFhFaVZuLS1zWlpjVkUzNU96eEcxajcyVDl1eDhaTDE0UkVpa0M0X1FhMXRMRTF3SEV2cEFXTlhXb0haRmV2M2twU0RJRHdPWmRSRlFTcktzczBEQy16c3ljd0RRQ0JrN1ZHcnVHdlVyZGhWU2xpMmlhdWg4US0wT3htRGIxbTJJQ19OdWhhUlMyTzM0dEFzd1lUZjNGVlFzM0xUeG1LXzZoUmY3WHoyUUhjWjRCaUtRcjdqUw?oc=5"
+      },
+      {
+       "headline": "Napoleon's historic sword sells for millions",
+       "summary": "A sword once belonging to Napoleon sold at a Paris auction for 3.15 million euros.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLVFPRUsyai1SVWtpMnVJS3VWMkJFNk0xa3h1WjRrY1BiaE9KMkp0UFl5WTRHMnRramVKeFN3MXpDM1NQQjBqZW1reElfYU1jMV9YbVp4cERmRVNLRG1oOWhfclI2aGVxT3VqaUhjYVVVSzFQZmpXTEdsZkFhNXhNeG1acUZTWU5fc0xvWmJfZk1jZXl6eFFvdWFJRUgzVGE0Y3lQWFJuUTlweUNhZHc?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-12T06Z",
+     "window_start": "2026-12-12T00:00:00Z",
+     "window_end": "2026-12-12T06:00:00Z",
+     "image": "images/paris/2026-12-12T06Z.webp",
+     "topics": [
+      {
+       "headline": "Lloris retires after World Cup triumph",
+       "summary": "France and World Cup-winning goalkeeper Hugo Lloris has announced his retirement at age 39 following his season with Los Angeles FC.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNanFaYlV0cmY4N1dhY05Xd2RNTlEtZ05hVUVsejFnb3BnM1Y2UVlUeUp1SENsMDhjNEFrYkZWZHR4b0QwRkZHQkg2NElEcTNNZnY0bXpyY3B5VVZ6a0xaakdvaWFlOEpuTndkLWNPUEtrclNhMWlIcTBQRTB2Y2Z4cmJUTUpwdTFsbG1WMmVCN1lONjB0bEswWm9wUFVudw?oc=5"
+      },
+      {
+       "headline": "Lower House unanimously ends marital duty",
+       "summary": "France's Lower House voted 420-0 to eliminate the legal concept of 'marital duty' from French law.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb2pRem96M2gweTR3UHRiM3VKZUE2WUx1WkxpZWZlMWd3cUtiYzFTcXFEcG5TT2ZpNWJ4bHBXTnU3MUlnTEY1cVcwS00yeWFUWjNxYl9odVVKWVBHc0V0Tk8wWElJdGdYMG9QcWxmbmcxZkNBbWM3LU05ZEhwbnZ5WkFCSjFSQ0tLTy1kZm5Yb2o?oc=5"
+      },
+      {
+       "headline": "Napoleon's sword sells for €3.15 million",
+       "summary": "A historic sword once carried by Napoleon sold at a Paris auction for 3.15 million euros.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLVFPRUsyai1SVWtpMnVJS3VWMkJFNk0xa3h1WjRrY1BiaE9KMkp0UFl5WTRHMnRramVKeFN3MXpDM1NQQjBqZW1reElfYU1jMV9YbVp4cERmRVNLRG1oOWhfclI2aGVxT3VqaUhjYVVVSzFQZmpXTEdsZkFhNXhNeG1acUZTWU5fc0xvWmJfZk1jZXl6eFFvdWFJRUgzVGE0Y3lQWFJuUTlweUNhZHc?oc=5"
+      },
+      {
+       "headline": "Christmas village opens across Paris",
+       "summary": "Paris's Christmas village and ceramics fair open to the public with free admission starting December 14.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWmV4UDVrMUE3S0h1MXh4aVZTZ1phVmxpMTI5T1FNenhsX3pRYmw1R3ZiYVJkTWhnaFFlRGkxc09HNlc2TXBpb2FYSldQNjNuWEN2UTNvVndHWHZJWjMydEZOeFZyWmZLY3lGWU9BTnE4eDNEdTJxV1ZuamtYcV8xOEVieWprX3JfYUgtVW12NnZhMC13Um5ZaFctVjU0eHZBckQzM3dwT3VLYkRYUkltUVFWRndvV1NjNkRNc0JkeWJoeFBqeHIyaQ?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-12T00Z",
+     "window_start": "2026-12-11T18:00:00Z",
+     "window_end": "2026-12-12T00:00:00Z",
+     "image": "images/paris/2026-12-12T00Z.webp",
+     "topics": [
+      {
+       "headline": "No-confidence votes fail against Lecornu government",
+       "summary": "France's National Assembly voted down no-confidence motions as the Lecornu government survived, with the far-right withdrawing its threat to topple the government after a pension tax concession.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZzJVTUpxZ2wxWk13MVNFallVb0JEaDFrUGJJMG9fTmM4VnJfdFRLYzZZd09xS3R0bUI5a3B4WmlzSjdkQk9CMk5uUS1BOU1EMk96dUE0b2xwQVBYa0VMSUlyYzVCWVlsN1pGRDNGUkRyck1sYVdsSERkdm1sZnRrSUVmNmx6aVVFa2JBdzR2OHB2eDFYWEl2MGdOQXN1RS1yRWdIRDFpbDF0eFN4RnkxcjFNQTRCMGtCdlMweVV1ZlFMbTg?oc=5"
+      },
+      {
+       "headline": "Lower House unanimously ends marital duty",
+       "summary": "France's Lower House voted 420-0 to eliminate the legal concept of 'marital duty' from French law.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb2pRem96M2gweTR3UHRiM3VKZUE2WUx1WkxpZWZlMWd3cUtiYzFTcXFEcG5TT2ZpNWJ4bHBXTnU3MUlnTEY1cVcwS00yeWFUWjNxYl9odVVKWVBHc0V0Tk8wWElJdGdYMG9QcWxmbmcxZkNBbWM3LU05ZEhwbnZ5WkFCSjFSQ0tLTy1kZm5Yb2o?oc=5"
+      },
+      {
+       "headline": "Christmas markets expand across Île-de-France",
+       "summary": "Christmas markets across the Île-de-France region are expanding this season, with La Défense opening its village on 12 November and free-admission ceramics events running through the week.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcXVvOGY5a1l2eFlzYm5YQ1lZQjFpc3RQRTVXTkJMbkFkZ1ZJR0tESUI2REhadlIyRDlrWERGajFfS0ZQLWwxa0xpZDRCN1dkYXR5NUF0RmdEd2xLU3llWjlkTFRPR3JLWlQ5bTZpSkdxUVNSYl8zSkM3SFJ3cWpvVm15d1FVU2VpbnR6SXV2TjNELVcxdWsyVFh5c0dRSGJNU0M1N0dITnh6akctRXJRNi1kMEhVcXJQZ3FQUUNvdVY1Y1RtVkVLQXBqQlZFaTMxaDRFSm9B?oc=5"
+      },
+      {
+       "headline": "Hugo Lloris announces retirement from football",
+       "summary": "World Cup-winning France goalkeeper Hugo Lloris announced his retirement following his season with Los Angeles FC.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNanFaYlV0cmY4N1dhY05Xd2RNTlEtZ05hVUVsejFnb3BnM1Y2UVlUeUp1SENsMDhjNEFrYkZWZHR4b0QwRkZHQkg2NElEcTNNZnY0bXpyY3B5VVZ6a0xaakdvaWFlOEpuTndkLWNPUEtrclNhMWlIcTBQRTB2Y2Z4cmJUTUpwdTFsbG1WMmVCN1lONjB0bEswWm9wUFVudw?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-11T18Z",
+     "window_start": "2026-12-11T12:00:00Z",
+     "window_end": "2026-12-11T18:00:00Z",
+     "image": "images/paris/2026-12-11T18Z.webp",
+     "topics": [
+      {
+       "headline": "French PM forces budget through parliament",
+       "summary": "Prime Minister Lecornu forced the contentious taxation portion of the 2027 budget bill through parliament using a constitutional article, surviving two no-confidence votes in a standoff with the far right.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMngxYjlUMTJ6d1llQVExbEVTd0dENTRlRENURllnZFFzdUswRlUxVkR0OWxWMXV0N1ZCRDFRQzFjMnR6RDJYXzdNVFVoWXlpRDdRU3ppb3JEYkhNZEg3RjM2UTZuUk5IVFBrd3BPNGszMVFzQWJLV2VCUksxdjVUSUlIWlhvMWk2ZGx2MHJPNk1VQzVlXzVLV2Y1aE05ZXB6ODlrc2tR?oc=5"
+      },
+      {
+       "headline": "Napoleon's battle sword sells for millions",
+       "summary": "A sword carried by Napoleon into battle on his path to emperor sold at auction in Paris for $3.4 million.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPM2d6d3VGMkhBckdtYnEzSWVIdXRMQ0hyU2xBRi13VHZRZGJMWUhVaEFacE84OThOMUItTDBjSGpmeXlEalYtcUx3dGpiZGpiekZUWVZLaU00Yk1UcFpZSWtsc2dPdGoyTmwzeFRzODhaQ2lpSmN3RjkwdFZEY01aQWt5Mm1TYmFtNjFHZDRhNnVfa3JHSENkN1FHUGNNcEQtNkkxdEw0dXJCQXJWdWs5aU40Szczbi1pUzdXOEJjNzFabU05RlJUenpYMA?oc=5"
+      },
+      {
+       "headline": "France to exhume William the Conqueror",
+       "summary": "France plans to exhume the remains of William the Conqueror to mark the millennium of his birth.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORF8xcHc4al9kRmQtc2VPbWxPdmY5VGlyVU03NTFKa19zRmp0cXFyajVXNVhnczIybjdHd3VmazU3OTA0SVpaZ3NNZjJzVWs2UENQOF94SWw1OE1xTTdTRjd0R2tQNlpOYlZYR09tMnk4TnFoUEVLYng5Z25ERDgtTlVySW9BMzd5bFVDMU9JQVdFMll4TnpkbW1Pd0kyMnA0YUlPeERaMlBGdGhuY2pjYUw5dHBDaldIdm5VdHcySG1uYzZMcG05U0J1c21kMXVLenV4bmNwR2lBdzNZLXc?oc=5"
+      },
+      {
+       "headline": "Same-sex marriage recognized in Japan",
+       "summary": "Same-sex marriage in France has become legal in Japan for the first time.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc0puV2hTMDg3YVR0ZGdvTkxhbXBLQzRmdmpEa044MXZSRzFaYjlwZzAxOHp2X0w0UWYydFdPbkx4SU5MR0g3NndFQmZPUmZkMDR1SnNkSVFDc2dkejVQbC11S2lVcWZoT3RSTFRYVEpEeURrOTc3V3JSQ0NTUmtRc0REZHB5M0lYcnYtTUpzSW1iQzVuam1uOXdCdTBXck9IQUdpQW5lak5YZU1BLUR6THlfeWp4UWRlclFaemdWUDk?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "berlin",
+   "name": "Berlin",
+   "timezone": "Europe/Berlin",
+   "style": "Expressionism",
+   "paintings": [
+    {
+     "slot": "2026-12-12T12Z",
+     "window_start": "2026-12-12T06:00:00Z",
+     "window_end": "2026-12-12T12:00:00Z",
+     "image": "images/berlin/2026-12-12T12Z.webp",
+     "topics": [
+      {
+       "headline": "Ten states move to ban AfD",
+       "summary": "Ten German states are exploring banning the AfD party, which tops national polls at 27%, as premiers shut out its leader from backroom talks and nationwide anti-AfD protests are expected.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcF9CWWN4cFZNWDVWNVN0QzFGSWppbm9iYjhsTzJvOURfWW9ZS1d0T3A1NU9lWkNvV0swNTg3WkpNQ1NOS1VCQlNOWjBLRzU5MTVqREtoamluNmd1djdOZ2dKS3RaUzZrWFUxamRwZklTVktHUXJxUlZhMHdOVjFYamxhMnhqbXNKMXhRVzdlR0pqQUVQRVk4ZWl3akpkRHJPOGMyQXNUTdIBrAFBVV95cUxNRlZxQldXcVNkdDFKUjhuVm1CR3pqaDVkREJxY2lNbzJ5bDB6YWIyaUg5bkprWENISnpoX0VnRkJxcWpVLUFHb0hUalZHX1pLNmVhcjdyWEJOelpBWHdqZjVkbGtKcVBqbEcyMU12cW5HdDE5Y0VfWnVsZm5WV2M3MFpGb0xEekRZMGN6ckd4eHNiVFZ6Qzltb0NaMmJkSVl4WS1qd180cEx6d2lx?oc=5"
+      },
+      {
+       "headline": "Germany returns Nazi-looted drawing to heirs",
+       "summary": "Germany's Federal Government returned a Nazi-looted drawing by Adolf Menzel to the original owners' heirs, acknowledging decades of cultural theft.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV05MMXJuMnVSSTJiMjhEbE40TjVhZGNwY245cEs5akw1V21YeW9jZnFvRVlHbXlXMzZwbm90dkNSU2I1T2FjV185enVkWlBRQXp6SUU4U0ZEQlNtaXZtNjdXeXItLVZ6cW5LdWpLMjB2N0wtQVZXem1HSlJEM0k0cmJUanA0X0lrb1gwOGpvZkgzMllvOVpGUjh1dVJPMERoaHZuU2NPR3c0Yndj?oc=5"
+      },
+      {
+       "headline": "Glass tower honors Polish WWII victims",
+       "summary": "A 12-metre glass tower monument designed by a Polish architect was erected in Berlin to honor Polish victims of World War II.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa3p2aUEtOWhFS1k0a2ZGZVRVd0VYRG5OZU1rbWk3a0VjWWtydWRlWExNTVJlSE1wWEV5ZWpUb09pc2NRaTFCTEJFOFY5WnA5eWdsc1JWYW9iVjlfVlpLdFBlT1VKRjNFRWhFaXo5M2ZjNjd6c0VnYmdsSnBxV05YcDA3SExOQXphUzZ1ZDV4Q0V2a0g4?oc=5"
+      },
+      {
+       "headline": "Germany's first F-35 pilots take flight",
+       "summary": "Germany's first F-35 fighter jet pilots completed their inaugural flight as the country advances its defense modernization.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT3BWSldiREtkVHFiNFhuYTR4bXlyN3BOcWhBa2ZtZWRXUThHb09uTm95SkJRTHlzSjdkZjhneEhvbkVUUXY2VjNrSTBMNHVnY3dma0RwbTlMbXlvUk1RNlZna3pKbkwzdm80MXNfXzdTUkdTMFFva1FZc256bHNRUA?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-12T06Z",
+     "window_start": "2026-12-12T00:00:00Z",
+     "window_end": "2026-12-12T06:00:00Z",
+     "image": "images/berlin/2026-12-12T06Z.webp",
+     "topics": [
+      {
+       "headline": "AfD takes state power for first time",
+       "summary": "Germany's far-right AfD party has taken power in a German state for the first time since World War II, while state premiers exclude AfD leaders from backroom talks as a party ban push advances.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQejhCdEJCaklESE9HaklUVWhfVk5SUmtCamFwNWI4X29xZUhVT0JxLWRrUWFmai1zQ2oyVmhKU244MkJxOC1DZFF5TERqNWl6WHVZZFU5WWpoQTlnT3FtT2w3UGpQdGRuQ3MtclgyVHpXU0hydmtwVWVIQ2I4anVneGxTZWFTVFNFOEJWYl8tUEpiXzhodDVrQWlfSzVVVmJ1WkYyazZJQUtvX1o0NXJ0UW5ObnFZVGs0UmV5NDJVeDF1N2pmNGptRDdfQ0c4NmRZbDNEWHB0U1Q0TEl3azYybzlpdzZUN09FT085c1VZaFZ4YmhaX0llbTRlUVkzbjJhdlgtMA?oc=5"
+      },
+      {
+       "headline": "Man held over Cologne market terror plot",
+       "summary": "A man has been detained on suspicion of plotting a terror attack on the Cologne Christmas market.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbU1Va1NKU180dlY4OEpueGRJUm4zdlczZURzMEpRWVEzNmR4N0dxeHdpeGp3VGZsWWFlX1Ytd2FlWG5TUHc1b2V0QkJXRkdxYUNVR1dtMVk4ckw5eFFiVDc1SU5ESFA0b01YSFA2elZFUUlha3BGSWV4RFMxa3VESzZUUWhwejhyb1J4TEc0ZXNrZEFGc2lWZ9IBmAFBVV95cUxPellfRXR0Ry1DamkxQ2dVWXRpRm5talQ0QVhabXNZTmVwN1g2Y0t1WXFtYzRMeWw4OUMySjBDaEpxSGNtWTYtc2VVX2VwWm1xakZMNGs5WlFWOHFHNHl1ZW4zRmNLcG8zV3lqNXdLSGVTVS1sc3hBanVKMlF1b1BoeDZJMEVpY2lVYmNuaUcwUjh5RzdrWGtjcw?oc=5"
+      },
+      {
+       "headline": "Berlin to honor Polish WWII victims",
+       "summary": "Berlin plans a glass tower monument designed by a Polish architect to honor Polish World War II victims.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV3lDUG43RXU0aW5fMVU2ZERtWWc3ZklGbHVrbXRJUXlNaWVWZEJKaV9XazMzdEV3WmlGaUg0MFEyV0ZHTHVhQVNLcXhYM21IMjNqU0NlOVhTRC1xQ0thSUxIak1Jdlc4bnlGMlhlY3NJVnVDbGw0ZDZEdzNyTDFWOG9fSGlrQTRUaWY0?oc=5"
+      },
+      {
+       "headline": "Snow blankets Berlin landmarks in white",
+       "summary": "Snowfall has covered Berlin's landmarks in white as cold temperatures sweep the capital, with slippery roads forecast for the surrounding region.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaGM5YnhDTVNRc2EzSDgzUmdQNkVQU0IyMlpkM2lmSDBqanVSWFJBUkRYN3ZJTWlKczA3YzJ0bEtudzdmcGhNWjEycGxYc1pkc3Q0ellWSFNkUXZBZThZZWtrYXRlVl82WVI3ajRGODVZZEhJckpUQWV6bnQtVkt6RHpyQjA5VExYb08xenFqQ1BDRHE4TVoxTG1ZMXc0UWZKVEhvUGRINjhCajkzNHFQZ3lBbU5uZVVtWmlOS2UzcG1adw?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-12T00Z",
+     "window_start": "2026-12-11T18:00:00Z",
+     "window_end": "2026-12-12T00:00:00Z",
+     "image": "images/berlin/2026-12-12T00Z.webp",
+     "topics": [
+      {
+       "headline": "AfD shakes Berlin political establishment",
+       "summary": "Far-right AfD premier Ulrich Siegmund's election success disrupts Berlin's political landscape, prompting debate over possible CDU cooperation and the party's impact on history education and economic policy.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeV9GOGlmdWRKb2xINEJXY2pzSmFzbTJmdkdkY21PaXNqWk0wdk4zNjNoaG1jLVhfOGRGR1JBMGI1NXlHTXdiODBqQUQ2VGt2LTBzdVlwQnF5YW5BZDJDdEwxekpHT1l4TFdIRDVESnZBcDl4cEFZR1hCTFZWeEpFWmFCaUZ5T1FCU2dXc1E0UmpNMkM4cEhJMtIBmAFBVV95cUxOblZsZWxVQXFTcnJ1d3N5Wmg2SC03V1BtdXhBOGlWTGNjUHVMS21oQng2b0kyc2JXYk92bExNaVdoN1lmUHVDUUl0R01FM2dOcDVMYi11eTFZX2FTNFFGSHdZbmhvMUF3SldNTXhNUW51SWVrREhRdnRTX3VqTHZYLUFEQWJHSWRsaHVhbGJEMVY0a0U0LWkyMQ?oc=5"
+      },
+      {
+       "headline": "Snowfall blankets Berlin landmarks in white",
+       "summary": "Cold temperatures brought snowfall to Berlin on Friday, covering the capital and its landmarks in white, with slippery roads forecast for the surrounding region.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaGM5YnhDTVNRc2EzSDgzUmdQNkVQU0IyMlpkM2lmSDBqanVSWFJBUkRYN3ZJTWlKczA3YzJ0bEtudzdmcGhNWjEycGxYc1pkc3Q0ellWSFNkUXZBZThZZWtrYXRlVl82WVI3ajRGODVZZEhJckpUQWV6bnQtVkt6RHpyQjA5VExYb08xenFqQ1BDRHE4TVoxTG1ZMXc0UWZKVEhvUGRINjhCajkzNHFQZ3lBbU5uZVVtWmlOS2UzcG1adw?oc=5"
+      },
+      {
+       "headline": "Germany passes care reform, fuel price cap",
+       "summary": "Germany's lower house passed care reform legislation and a fuel price cap, marking significant domestic policy moves.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcjMyc3VQVTRVRzh2WXRqSWNrQ2dzc1dxZkUzZjhTR2VjNi1NQlVrLUxjU284a1hGVmlnWXVrcmhjYklfRmpabHRjQy1Ub1lHVnhJN183b0o4dFhBb0h4SjVBSWo3YzhGTVNEZUV6Q2hDaUZEdlZ2R2pEd1VNbVBiWWdGc2RGV2N6VEZiRzJTUll0bmNrc29LMDdrNDBSdmdYUGd5UUJaVUVhdw?oc=5"
+      },
+      {
+       "headline": "Germany enshrines Jewish life protection in constitution",
+       "summary": "Germany added constitutional protection for Jewish life amid rising antisemitism, while the country's antisemitism commissioner reported some Jews considering emigrating.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcmVkb0E5ZnFIWjZ5UDlQT0Zsd0VDb0J6eklYamJlNVZxS00xSHktQVZQRTlRN1piQ2tEemt5b0lCYjdvbzlNTEE0Wl9QY2hMby1qS0FTSWpMZXdjVWhLYy05U3ZDN1VlLTk3QkpydmJjOVFkVTFSc2pnWlV5azRXRDFjRFpNN0Zpd1NObmVjRng5UHBSVll4X05DUzZQV3VTc29mdmZSVjBXRGlWOWdWT1RMdzJlenha?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-11T18Z",
+     "window_start": "2026-12-11T12:00:00Z",
+     "window_end": "2026-12-11T18:00:00Z",
+     "image": "images/berlin/2026-12-11T18Z.webp",
+     "topics": [
+      {
+       "headline": "Bundestag passes care reform, fuel cap",
+       "summary": "Germany's lower house approved a care reform and a fuel price cap in a session held in Berlin.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQb3BETFdtbDlGQ1JGTENmRHJOeUdMR3RRTUNZYzh0NkdsX0FCSjRNRnJSSk5HUVJqSTVmQk0wWXI2UFpHblJJLUNtQXZkNW5UdUdOanRvQkYwYlh6dnlhUGVnSHVkSjFpMVB5UkRiUlRNaElaQlRjM3U0U2lkaDItSzlmTFZRc1BtTmE0OGdiLUdFTkl6aEZQSlFzYVdBdDdpSEtfZHYtVEdUQTdmay1lSzNzZVNoUE96cUw1aUJBT2QtUE0?oc=5"
+      },
+      {
+       "headline": "Parliament approves €3 billion military purchases",
+       "summary": "Germany's Bundestag approved €3 billion in military purchases, mostly Patriot missiles, to strengthen national defense.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb05RVGg0aDJPRjFqTGtuY0xGRHMxdF9WS0F5cDNuRE5OZXdVb25scHNsWGd0cjZFZDdSRlhoZW02T21jOFNjWExQMllaNXJ3MmQ5TkhCbVVOZTJXUlkxNjNnSmxUUGtxb1VYak05cW92RVkxS3ZyajdsVngtanBWZ1hmdWgyVHNBV2ZLLTVhZ3NfRTBkSHN3R1M1TVIzMEtEeWRZdUZzUWFFcF84aUtxT29lTUZxRFUzUEd0NTNFUU1vSC1COF9IX3Vmc2xDOFlpeTg0?oc=5"
+      },
+      {
+       "headline": "Apple opens Berlin Developer Center",
+       "summary": "Apple opened a new Developer Center in Berlin and expanded its engineering operations in Munich.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSlVYalExSmhFZlVPTWtjendZU2pxN2RWTWRaM2dxR3YyZUNxOTFnSE8wZmdjUGVaSnNDS180WDk0ZGJ4MGxfX0NmUXA4VnNnT2ZBUDRFdk9WOG1TSUFWSzNRb0N2VW9faVhQZGNNQ2wtRTQ5eEd5alk5cE1jczFMbzU1Z3dLZVJ1bVkyQmZkUk9LWEtpcnp6Sm1VUy1vUHRQRHFPa1A3bEZPVmpnY1NuMUlENHlhdkE?oc=5"
+      },
+      {
+       "headline": "Berlin welcomes first snowflakes of season",
+       "summary": "Berlin experienced its first snowfall of the winter season.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BVVljSzFRbHhreHdObWc5aG9yRno2ODZ4VVhlRjhYV2wyUzlxd0Y3amtuYV9ra28xTllN?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rome",
+   "name": "Rome",
+   "timezone": "Europe/Rome",
+   "style": "fresco",
+   "paintings": [
+    {
+     "slot": "2026-12-12T12Z",
+     "window_start": "2026-12-12T06:00:00Z",
+     "window_end": "2026-12-12T12:00:00Z",
+     "image": "images/rome/2026-12-12T12Z.webp",
+     "topics": [
+      {
+       "headline": "MrBeast filming at Colosseum sparks backlash",
+       "summary": "Rome and Italy's Culture Ministry clash over MrBeast's decision to film his Beast Games finale inside the Colosseum.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU2ZWdG53dlpsd1p1WC1ESk1TVVM1bElqWmJQRFREeV9mNTB1RFZ3SS1zYWNuejJLdDI3dDkteFUwOVdVOWRJS3VxS1pSYlJUTVplLURUR0tpSXlvRUtyNjJJbDNFQXJ6Y0pPS1VCR09oYmI5WGw3LWprLW9LRWE1RWgtQ1Nmd2t5Nklod0FCUkFyeXNLYlhPUVlSYUZicWU2NS1pZUprRlUyb2xDYV9lVFlkQlRvOFNudzZ2X2dYTXVaaFpnLWNfTG53RHhuN2lsMjhwS2ZR?oc=5"
+      },
+      {
+       "headline": "Nobel laureates convene in Rome on AI",
+       "summary": "Rome hosts the 20th World Summit of Nobel Peace Laureates, addressing the challenges and opportunities of the age of artificial intelligence.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRklWb29JMkhWUFUtcGFCR2NZVW1USGVHa3BlMmNOMVVRcXo2U0pGZUJnNkY5cFRBU2w0SmxXZUZyWFpkclJpYnU5VTN2c1Q3Zzg3X1FvQkFFeG9EaDNaam4zdTVuODQwcVpxMS1md2l1NEp5U1l1cFFNbEJOdUFvZHo1ejM1dmpVM1Z3NUstYWNzTWFSeFZqWFF0VkgtSG9pbDg3RWhR?oc=5"
+      },
+      {
+       "headline": "Italy wins Davis Cup over Spain",
+       "summary": "Italy clinches a Davis Cup final victory over Spain, led by Matteo Berrettini's teammate Lorenzo Musetti, according to captain Nicola Ferrer.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzTDc1UE9jNjliM0JwSGZRbHVzM29Qa1phTVdQcWlnaGh1M0hLYkFrZ0V3dTI5WHIzQW02d05haExRZEtqdklhQmxqazV6YlE?oc=5"
+      },
+      {
+       "headline": "Italy's 2027 pension indexation tightened",
+       "summary": "Italy's 2027 pension tightening of indexation could cut high payouts by up to 112 euros per month.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYV1g2Wi1EYVZQczRFODMyRDFlekJBR0huV1pRN0FtOHZWbjZEZFhRQjdUVENIdjJtU1JWQ0F4SjczSXB2TWhvbmF2LXFVZHFxQWxNQmozWjNlQmVlel9jQzJTUHVQRmFrTndHYUR6T1h1MWNRMXc?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-12T06Z",
+     "window_start": "2026-12-12T00:00:00Z",
+     "window_end": "2026-12-12T06:00:00Z",
+     "image": "images/rome/2026-12-12T06Z.webp",
+     "topics": [
+      {
+       "headline": "Rome hosts Nobel Peace Laureates summit",
+       "summary": "The 20th World Summit of Nobel Peace Laureates convened in Rome to discuss peace in the age of artificial intelligence.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRklWb29JMkhWUFUtcGFCR2NZVW1USGVHa3BlMmNOMVVRcXo2U0pGZUJnNkY5cFRBU2w0SmxXZUZyWFpkclJpYnU5VTN2c1Q3Zzg3X1FvQkFFeG9EaDNaam4zdTVuODQwcVpxMS1md2l1NEp5U1l1cFFNbEJOdUFvZHo1ejM1dmpVM1Z3NUstYWNzTWFSeFZqWFF0VkgtSG9pbDg3RWhR?oc=5"
+      },
+      {
+       "headline": "Ancient Gladiator School reopens free to public",
+       "summary": "Rome reopened its ancient Gladiator School with free entry as part of a broader push to boost cultural tourism.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT05rWGNhNzIyRllDRFpkT0pLN0xJQTFCVUNpMG5ITDJXZlhHTDYyMlJORDI3ZUU5cnVSRlFSX0NqcmdrSkdyeG9OdkVoN0M1MWxLV0Y1S0dPNUhsT2ZuLVl2TTBnckhISDk2dEE3R2wxN1U1cURKWUNpckttNkd3VXcwN0poQ0tzSTVLZ1ZoYTBpNmJnYTRoY0NPMU5Tb3ZDRHcyckxB?oc=5"
+      },
+      {
+       "headline": "Meloni calls Libya involvement a red line",
+       "summary": "Italian Prime Minister Meloni declared Libya's involvement in conflict a red line for Italy and discussed a conversation with Zelenskyy.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWE1kUG9ub1RiaXZuLV9icWswQUdkYXJlSXFCTlZPWXFIYXVsQVJOaWlCd0dhU18zdHVTRUw0N2x1Rkd4YWw3YUpSeDhqZWxlX2txU1lhQnZ5RUo2Q1hLcWZHY2FjNTdxMUVYQkxsZ1FtM05pSGx1SlZCc0RNME1nYVBXbUNfdGc0MHk4NzctZWlqeUhhOGdLNkgzNVNiaGF1UHpHc1FQb1J4SHdEV19KWFlCYnUtYUcxV2RRbjZNMWM4bUV0VTlId3diWWZqd9IB0wFBVV95cUxOMW9WNWg2a1BPSjc5RDk4ZlhKYWpGTFNvTnhxT2JOeE9PUmR0NXNwNVpMMHRKQi1uYUM0c2U0cHB4d0UyT0xVQ3BXbm5kbEpYbFVZMmlnYnI4MTU1WFBSMlpjSHlaY1dsOG5yTTRyejVVX1owdFpUYjJQcnVTNmF5elVpNlJsREU2UnFwWFZqMTVORHpJRnN1TGxvWXVLNEZ6XzJCeFl2RE1sV1lpTnJlaXMtR1d4R0lQLWxqNFhETEFOUGFHZHMyeGZ4cFhpQUZXYnY4?oc=5"
+      },
+      {
+       "headline": "NASA, Italy sign lunar habitation agreement",
+       "summary": "NASA and Italy signed an agreement to develop a lunar habitation module for a future Moon Base.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYnM2b0QtVGREM0x6S1dWQjZzU19xNVBKZ29sS2NsQldYX0xwd1B0SGhSX0lUaVJZNnB3c2kwNkRfd2NXMHp2b3dSc3JQV2NlMnJ1RlBvbEh6UmsyODdRWUxUUWUzOXYzbDhZM083UnBQRHJhT25MUHp5QlZ1bVNOckVMTzhUQUtQeFE?oc=5"
+      },
+      {
+       "headline": "Sanremo 2027 lineup of 25 artists revealed",
+       "summary": "Italy's public broadcaster RAI unveiled the 25 competing acts for the Sanremo Music Festival 2027.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOUJzSUdmeW8yZWMwTURPODA0VndqaU8takxOTnZTNkxndFNJR0lNNnd4TGJMQnVsWnpZNVFUWmRiWEY4TERlZnNGU0ZKZWo2S09DVEVKNmdEUWhqeTlXMWZVbTBIRGR2REJxVEM2SjF2Yk5hSWRBVXhEZTNPLUpYdnJzcGY1eHVaNlB0bnpjdFFTTjQ?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-12T00Z",
+     "window_start": "2026-12-11T18:00:00Z",
+     "window_end": "2026-12-12T00:00:00Z",
+     "image": "images/rome/2026-12-12T00Z.webp",
+     "topics": [
+      {
+       "headline": "Derby della Capitale divides the city",
+       "summary": "Lazio and Roma face off in a historic Serie A derby with both clubs sitting at the top of the table for the first time.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqRlNkclhwRjlzRkczM1RFNi14dC15QzJ6UzFTMWxqME1SdW5YcDQ5X09JT0NGODZjR2hUZ2w5TFFnQVowbTNiUFJ5SFhNZG8?oc=5"
+      },
+      {
+       "headline": "Looted Iranian artifacts returned in Rome",
+       "summary": "Historical artifacts originally taken from Iran have been formally returned to the country through Rome.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU1RnNnhsNlBrSHM4Zm5rRk84ZGJnZlJmWWEzTTU3OFUxVHh4Ry1VVE55eXIwNWpZemNHcDhIbVFhWG1NeGE3WEZBMkRDRnAweXoySjN5UGtUVnJ0ZU93eE1fOWdrbGNQdmg3WnQzejMyZUREMUFKeXd5ckhmOXRtZFI3eTRFOEViQUhrQzBTTQ?oc=5"
+      },
+      {
+       "headline": "Italy to help build Moon habitat",
+       "summary": "NASA and Italy have signed an agreement to develop a lunar habitation module for a future Moon Base.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYnM2b0QtVGREM0x6S1dWQjZzU19xNVBKZ29sS2NsQldYX0xwd1B0SGhSX0lUaVJZNnB3c2kwNkRfd2NXMHp2b3dSc3JQV2NlMnJ1RlBvbEh6UmsyODdRWUxUUWUzOXYzbDhZM083UnBQRHJhT25MUHp5QlZ1bVNOckVMTzhUQUtQeFE?oc=5"
+      },
+      {
+       "headline": "Opposition fractures over Ukraine policy",
+       "summary": "Italy's anti-Meloni alliance is at risk of splitting over disagreements on aid to Ukraine, with Meloni calling Libya's involvement a red line.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaHZkX3lGM2hiUXYwLUtDeEpjaUM2bEp5TGlmUVdPNmw4QXVIVDd3eDNRRmliX21iNk1HdEtfaFpKVlRfMzlNZ0tIand3VzlscUw0QXoxVnNzTUFyUmJuWjl6QWdJWUg4ZVp2UFhJOWliYTllQU5kUVRRc3B0NHhSdnIzUzZKeHNQZ3RjeE9mSUZPSkc2VTI3bDI3QmtpQ2tKUGZpRHBFTUR2Q2k3a0hHYVZDMWlqMWVr0gG-AUFVX3lxTE5NTUcwMnRWT3pPSzU5dm12dEswOFB2R1FvcFdSSzNJNlNfLUd6YWltVzVOUVpuT0dxdkJGNlBhUjVibFhTX2duLTkwem1ETExnbGpsUmNHVUpROXZOMWlxYV9kSS1UbDdtb2FrXzJXbUFOVkc4MFpxUnZNMWVNbEp2dW5mOXR1bmJIOWpMVEtkMXdBdkduNGRsczFkQ2NXLVNNdmZGNFgyc2REMUx4RFp4VzFPeWhZWHg3WlZmX1E?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-11T18Z",
+     "window_start": "2026-12-11T12:00:00Z",
+     "window_end": "2026-12-11T18:00:00Z",
+     "image": "images/rome/2026-12-11T18Z.webp",
+     "topics": [
+      {
+       "headline": "MrBeast vs Rome over Colosseum filming",
+       "summary": "Rome City Hall is in a standoff with YouTuber MrBeast over permission to film his 'Beast Games' finale at the Colosseum, drawing international attention.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObzFvTlZsMnNucFR6Y3BYYXcwYmdJLTFqVlloSkRMUmx4dERkVFZIN3BZREFjR3V1ejhkc0RSNlVaRXVELUFJRDd5WEhlQy1yRUlIbmxhdC1saVBGZVR4ekVwY01KdnVtOTFFYU1nRW9iRG1HVzlITDNYWTYyOE9BTkJnOVFuWU9RQlE?oc=5"
+      },
+      {
+       "headline": "Fascist chants stir debate across Italy",
+       "summary": "Soccer chants referencing Mussolini for a dictator's great-grandson have reignited a national debate over Italy's unresolved fascist legacy.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPczhzRnpxYUNrUmYzb0p3QWFOYmNEVFhGcEJEQlo1Tnc3b2FrdjY2cGpXYTFUQ3p3bmpIQXB4ck9YR3ZETlB4MmNXOGY0bmxwaGhuczI4Q2JaMXlFOFhPbU5MR3pRNTdTMG5hNWFfQlZsTWcybE1jNlBjbG5PY2VzR3JFaG9tNjJRemRvQmJUX3VNVHNZU1dIbFNYOXJwdi1BNWQweGh4eTZ6LTlvcDFrWTFDTGhiY3I3X0Fla1EyYUFaQTVrTnV4MzNlZXRmY0tOaHF4RENaNEY0UlpiTXYxVVRiWXlBUzFlLXE5NjhuX2d4OEV4dXo4OVBWZlNDbTV4eDJCNEc5YlZUbFM3enhuMGNOcWlXQW1mV3FtVw?oc=5"
+      },
+      {
+       "headline": "Ukraine policy splits Italy's coalition",
+       "summary": "Disagreements over support for Ukraine are dividing Italy's opposition parties and threatening the unity of Prime Minister Meloni's ruling coalition.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTVYtaGZ2eHM2QVlWWXdqd3cwYnh3ZGlVSjlZRFUyeUpRV05wc2dRVXlTekVrRVJDelRyS0FUMHd0M1BCbXFmRGUwRUVMaE15YzdqdGt3eERTZFJkNUhCUkZwdFVsU1NNT1pnUnRxTzFLUklmMTJ4dXJFMnVWNm1oRUc1VGljYWNlS05zT1ZIS3hoTUZ2QWIzNHZxWlRIR1Bqc3RsM1dxVTQzX01fZFFRblN6R2R1eHZMUmlrMVlzWVZyQ2xoY3hDZtIBxwFBVV95cUxPcWhtMkZhWjZHejA2WnpuSXRDUm1lTFpVOTI4bWpFTGVoNTJvUTBDOFNNQ052ZWduYnNWZUdXdVFGaExHSEFBQzRaWFk4MjhxSXlRRUN4WUlpUnU4TjJsQ1V6OU1qSWNqc3FQcjFGRTZheUREYjZuM1lZcXpnYTd0R3d0c1F2OXFPdnhLem9YNVgybWw3dUl3MFlTdWF0bncxbnV5VmNRcXQ2bzd6MF9oeWJod2t0U1VNb2tvakV4aU1KYWVYdHlB?oc=5"
+      },
+      {
+       "headline": "Rome unveils week of art and archaeology",
+       "summary": "Rome is hosting a week-long program of art exhibitions and archaeological events from December 11 to 17, celebrating the city's cultural heritage.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYkxTemJ4OFRCTGFRUzgxTUFxWG5Vc21yZVJMcUx2RjREM0NDcFNZdGVaaWU2c01VcVZKWVU5SjVmSEdhVDRFQXFQTnFic2hwb2RFVlNHYzU5Y0tKZ0VfMldFQXFBMkxWOU1JSE5oWDhGNXBoVEpOc1hWN0tadW84Z1JWMUVIbXN6VHo1TTlITG5HeHowTV9GLWtheHpHWkVLaGp6MENn?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "toronto",
+   "name": "Toronto",
+   "timezone": "America/Toronto",
+   "style": "Group of Seven",
+   "paintings": [
+    {
+     "slot": "2026-12-12T12Z",
+     "window_start": "2026-12-12T06:00:00Z",
+     "window_end": "2026-12-12T12:00:00Z",
+     "image": "images/toronto/2026-12-12T12Z.webp",
+     "topics": [
+      {
+       "headline": "Modi addresses packed Toronto diaspora rally",
+       "summary": "Prime Minister Modi addressed thousands at Rogers Centre, praising Canada's new momentum and thanking PM Carney for his visionary leadership during a two-day visit.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbGZpTEFpaFNEaUFjUUtiemJBUVl4YU4yN29rTDI3c3BqT0UxbUc2bGtFUU1TTXJFZkhITmtIblhxZmoyZFBucWE5ampTcGJ5VXN4S09jdXU0dkhGVFhSbHB2X1I4MUo0RFNKdTU1cjE5ZWp0R0FBQkZ1ZzVyd1dUT3Y0bDBnTU9XcEt5VXNaVnRRYXROQjAwYnF0VjNKS0pLNmlyQ1pqSGhtRmd5eDdKYTNHMWZoNDlrc2pIbEREaXVGNDcxamxtdkN1MWRZZ0tPR1E?oc=5"
+      },
+      {
+       "headline": "India-Canada trade deal in final shape",
+       "summary": "India and Canada announced a trade deal targeting $70 billion in bilateral trade by 2030, with a final CEPA document expected imminently.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQ0NOUEYxTnluT2FCTnVvSEU5NXZWaVhQeDJOODNBSUJyWmNyMG9RdTZTTmhkRmphN1F3UEpQSVF3QmtFdVFUejQ4Sm1HYldBb3U0aUdWVHZINUF1YWljQzR6OE9GaUFreERyTTMzbm1FbDlrQ1g1eUxpYmozWVhTX202b3dqN3l3MnQ2U1ZHbjI1NlREQlhRUU5DTndRVzIyNERkbXlzRVdHWi12WlRRMk0wd3NQa1hKQWlXMzFOeVE4ZkZnTUtmdVdWOFRfdjRjR2VZeTh3UVcyd3Bj0gHiAUFVX3lxTFBpa0pvV3c4ZUxnMWFPRHRtNlpRY1BEUkZmZ3d3YTFRZkdYWnlIRXd5RXlJWXhPSTZJczBWbGh5QVZjUE5XbDE0SUkwREgwT0xEeUpNOVktV01PR0oyTjdydHRjSmEtRWR4a3RTVU1aa3Jaa2t1MU9YZ2VmWUZFVVlZdGxaUWFSZlczZzcxeklZcE5qNTJva0QtbHBiMkU4MmFCbzJVcEp5Zmx0SVZrX2V2em00RF9tS3VsLXVicXNDVVN4cGpCVF9MZVlobV9WXzRoeXlWS3lXRElVbDhWdzNUS0E?oc=5"
+      },
+      {
+       "headline": "Sikh protesters oppose Modi's Toronto visit",
+       "summary": "Sikh protesters gathered outside Modi's Toronto rally to denounce the visit amid ongoing tensions in India-Canada relations.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcldvQmNBYjdOMG5QNXdzZUJYcElKNTU0QVE3N3ptbDdjcXZXbVVTTkhmVGFnNV9SbW9xTF9OYWZRY0U4cnhONFpNdkxBaEVLUFpkUElxaDJEek9iLU1JRDgxeEFfX3JHVGx1SGxTOGNlS0tlYnoyVmE1UnAwUmtybE4zdFpsdEN6dEk3N0N0cm1UTHJLdnFQXzNPbmp6clFmNjVVZ9IBqgFBVV95cUxNNjF3VWxoYnd2UnJVYU03OF9JZHVmenZZbEU0Zm9xanlyajQ2dExhNW14bmxDb01YbHlpUzZLbmJBYk5YLXNhYjI2R2lvbU0yMnNZSzJwNFhRcXFPSTFEd0lNM2lGY2ZCbFBMS0F0U245TzR4RFFBdHpVVTBqbWpiOHg5VWFmNFVQdHlvd3Q5S2pTZDFxckZzNDkzTVhlVUhXeTJHbzlkNFJfdw?oc=5"
+      },
+      {
+       "headline": "Young swimmers shatter records at Ontario Juniors",
+       "summary": "Records tumbled on the opening day of the Ontario Junior International swimming competition in Toronto as young swimmers delivered standout performances.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMGhvRkxrS1htQU9uZHk2aVR4cTlnV3Y4cWRUcDBiTDNjUnRXWlRoMGRBRE00b3dYbkRidHhKd3liOFlQZWlKajRIcEZFMjNzdHpmMHRHYThLYm9QNEdUVzh3SUpXQUxTb01yVmpWN2tmZVBldGU0WkNvRzlVVHFyUG9oN1BiRkQyZDlrMG11MDZJSEF3SlZUaVlVakNyR0h5LTd1LTdlSm5TQ0ZQMVBnOURjQ0xLazBpR2NJQkxkejVUVnNyTGtjbG9wOA?oc=5"
+      },
+      {
+       "headline": "Canada to establish foreign intelligence agency",
+       "summary": "Canada announced plans to set up a foreign spy agency as geopolitical tensions with the United States deepen.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNmIzS0Z1Uko0QkdnZ1V0QzZhYUhOaF85LVJjOXFqV0tSNWJHZFpiMUFzWkd0aFMwdlhleXMtc3dJV2tQQVBuNU42Yy1id1R0bGd6NnRpQkp0cHNDb2FtZjkzNmJqWm9udjFyWnNXY2ttcG9uS3dvaXZVdVJHaDdMNE5JbVNiV0hKUjd6NEJXYnZ4TTdkNVRKOEZvQTJOaXREUlNmZ3NwQ0h6R0ZucXl5bmxMZ1FRc0dIYkw3ZlA4SkkxQdIBxwFBVV95cUxQd05PMzlYcEF4LWl2UVZWMGRuN1Q4Q01wcElPVnBmaWp3U1pwcW90b1EtaU5KZnhFVDRnaU9rVFg0SmlCcF82VXluWS1xdVhIWWJMRE9rRkJVX0kyeDhxdjYya2c5Q2J2OU1RQUNjRHUyTWxrQ3lJZFF5OFNrVkgtUGNQOThNN0QwWDNKeVpQMEdUVzlZWXZPR1FkMU1HU2pZQmxuemtlWUJMcHA0UWZRbE1YcFJmRV9CUDBjTlVON3RwOUo3OW9V?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-12T06Z",
+     "window_start": "2026-12-12T00:00:00Z",
+     "window_end": "2026-12-12T06:00:00Z",
+     "image": "images/toronto/2026-12-12T06Z.webp",
+     "topics": [
+      {
+       "headline": "Modi rallies 30,000 in Toronto",
+       "summary": "Indian Prime Minister Modi addressed a crowd of roughly 30,000 at a Toronto stadium rally, declaring a new era of friendship between India and Canada during his first official visit in over a decade.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LVnJkeVJ4LTk0aHpjZjRyY21Kc01NS0M3MEgwVjVZQmVTRlE4X2t1VVVoQlFvZWRUa0djanhNOTRKckhZMGNwOE5XaXRlRExXRGVucXYzeUZyUjQ2WmJfT2J2QUc4WVdCMllmQlZHR0JkUQ?oc=5"
+      },
+      {
+       "headline": "India-Canada target $70 billion trade",
+       "summary": "India and Canada set a bilateral trade goal of USD 70 billion by 2030, with Canadian investment in India reportedly jumping tenfold to nearly $5 billion as a trade pact nears completion.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNLVhpazJWbU1oVnNpMjBSbjUyYTNfOUVSbGg5c0U1YUdSUFRNVTExck5ZUmUwY0c4Z3hCYjN2NUZWMVpLdnVTRjVORWpTSzZIazhpS0d2VEJrYWNLbDNsZnVGNlJVSnhtQUl5eExzcnRYSjlQZldWWHJVc1EtUTh3cWp4cC05VzZ1ZlNmSFFJR0dsbXkwNndKQjRFUV9IYjlEWnJKWVFwMndKTWt0LVRldVRnc1RwVUNrSnpzd2FSZ3RodXc3dTJjZjNXQ2RzTWo3cE1VbFNsQU5GR2hnWnpwOTBCejBIaXdmeC10V21NR2pOaWvSAfgBQVVfeXFMUFVYN0dpMW9lR2RXcTUtcUhYVTcwX3pzQUZiY1VBTjQwazVZQXozcFZQd3N3NTRRVzVFOUZNYVlEM0NNSm1nZW1qbG8ycTJ0Q2V4ZlgyQ1pGTXZFVTlNWlY4d2tRaUk2REFQb0UyYWs4RUZ5U0lsajBMYXJtZnJLRWZDMVY0OVh2bE8tSklBSzRhZ1BxRHgwNGZkRlBIWVhNWk91ZGQxanNoSElreVdJX0YxaHpqaTdOZjFRNlR2SHlDTTJpcU9TZkVQYkV4TlJJaThfNU5EZXVDeTlUYXhGSHNEZ05sYTRuWEhUcEhZQmV1QjFsWTF0Q2Q?oc=5"
+      },
+      {
+       "headline": "Stellantis reverses sale of Toronto-area plant",
+       "summary": "Stellantis reversed the sale of an idled automotive plant near Toronto, keeping the facility in its ownership.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcG5yTDhRTl9JZGRGdFJ0WHdUUTFxY0tEd1RabkhxTjVsd2x4dDJhVkwzaEhtUVZWTVd2NG1abXZMdzJGNzlvSzZMZVhNZFEtendmdy1lOEdQeFp2RFFXVUNVOUU4LVdnTF85c0xrV0RGYkRHeDhNWnBvNzdlNDh4eURLOWdyV0tzQ0xVLUhxYlpDaXlKR2Q1N1Z3WEV0TTRRbmFCMw?oc=5"
+      },
+      {
+       "headline": "Canada launches first foreign spy agency",
+       "summary": "Canada is launching its first foreign intelligence agency, marking a significant shift in its national security apparatus.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxQUxrM3U0QjBKemYzcmpTQVRtYWRDTGhnaUJpa0VqVW1aLXA2b3hPZjlPSXBEWkxxd3ZZeDdpZExWNHZfTkJheFZIanppRTE4dDE5ZXFNdDl6NEFrekHSAVxBVV95cUxOX0h5YlhGMWNMRGhPeTN2eURJYkRfUUFjY3JGUW5WcGRiT2VoVFRyMTROSENNQldpNTVteFdSeGNoaFdoa3Rqel9yNTA5QUoxcmlyR0tQOHBqOTlYNQ?oc=5"
+      },
+      {
+       "headline": "AI hackathon bridges India-Canada ties",
+       "summary": "India's External Affairs Minister attended a Canada-India AI Hackathon in Toronto, highlighting technology collaboration between the two nations.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX2hWdUdYM1RucFVrSHlKUDJRWnI2a3MtSFk5M1JxQXpZa2k0YkRYdFVhb3BObkE3dUlIb2k4aFpiV0ctcmZTcEhWWXlSSGpBSGM4WlE2YkpNLUUwajAxMHl1OFVydFRTRXJSeVVUeGx4Ulhod2dsN2lxRU1MY1NvbG1oRkpQQkg2eWh5ZF9yWFZXbDlqUmhwVjR2NDRUanFBdzktSXFKOU9nS2M4WDZibTFFbWxoaEV5?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-12T00Z",
+     "window_start": "2026-12-11T18:00:00Z",
+     "window_end": "2026-12-12T00:00:00Z",
+     "image": "images/toronto/2026-12-12T00Z.webp",
+     "topics": [
+      {
+       "headline": "Modi visits Toronto seeking trade deal",
+       "summary": "Indian Prime Minister Modi arrived in Toronto for a rally at Rogers Centre and bilateral trade talks, the first such visit since 2015, drawing thousands of supporters and Sikh protesters outside.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQOWQzZC15TEYzTUk0Y01aQmRpOE1ib09YaUUzcVpPUVFZM0lkVHhvYXlnS1E2WXFfazhpaWg2bGstaDFrcW1LdzMtZ3c4ODdVQjRIMnRlNXo2NDZaeHZZcHdYRHlCVEF5TmNnbEt3Sm92NHJsaTJiWno5R1A3THNLdVQxZWJjc1dUbWNESVZUc1RoSGVCeWt5MzUyYm4xVENBMnRJam5nOW90enZUd2hPUEZoQnZQeWI2eG1DMEQ0OVdod1pLaTFvWGtxQlFIam9Ha3JKYldOeXprcVJYOEdveUFEWF8wbGJ6akNBRHlUY0kzWFpPWDgwWDhvOA?oc=5"
+      },
+      {
+       "headline": "Toronto pauses hyperscale data centre development",
+       "summary": "Toronto has paused new hyperscale data centre projects through an interim control by-law, prompting a public dispute with Ontario's provincial government.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcElGWlNlY1FCRHpaUU1JN2s1SFJYNEV1dXJZb0Ftemw4UURnTUwyNF9OYjdJak1jVHRuSEJTb3p2aDdoeU5DYWlrdEVmWkEyWXN2Zy0wSWt2QUhDWVBDaWZTTDB3M09Sd1otcVJ4RVk5OV9meFdEY1UyakVFQUVOVW00TjVSM0p0UHpVWHg0LVAzcGlvcTZsSlZBeXJUQQ?oc=5"
+      },
+      {
+       "headline": "Stellantis deal envisions Canadian EV assembly",
+       "summary": "A $477 million Stellantis deal envisions Canada assembling European electric vehicles, though taxpayers question whether the cost is justified.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV3p0U3Y5d1h0dE90ZVZrVl9fdDNSa3hrQ25HcTZLUmJpcThUTlF2Wm1xQWRCTmNYOWhkMDJxSldSU0U1T0llMWNSRV9HYUdGNkFhcnF0Mm1POTY5Y2dsWDJFdV9rS3Y1U01LSXQxSktKTlpNMThTZE5RcjM4TFFQeUtMbUhEZVI0Zmdjd19Hb2hWNVNpVEhhVmF4dW5pR0NJVFlPaVUySFQ1N1dNZHBacmJnd01ZTFZpR21F?oc=5"
+      },
+      {
+       "headline": "Canada expands critical minerals alliance",
+       "summary": "Canada has expanded its critical minerals alliance as part of a broader foreign policy strategy aimed at reducing reliance on the United States.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOamdTZmtJVWVvQzRWQXRBUlRVOU92Y3pGVU10eUVyamNLMXhhM0p0ZWZtOGEzdThzSjdGWnlmZjFWQy1VaTVJMDl1dmpOUVFzbmk1d3FtRXBLTzRIMXBlb3h4MllyTnQ4T3ljdnVRQTNVeE5pNy1uOUdNZlI0QmFyUFBLUW1GMzBvMHdOTUk2VGE5MFlVdUY3aTZXYlpERER4c3JhRkViMEJEVlpMeFFV?oc=5"
+      },
+      {
+       "headline": "Ontario towns shine in winter tourism",
+       "summary": "Several Ontario towns are being highlighted as magical winter destinations, offering a hopeful seasonal story for travellers.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTTlhTElRNGFCVmowTmk2MXR4dmV1NjI1RUVIbGx0c0I3MWpFdF95UTVmN0EySVFYdllKcGJFS1lZeE1sNmNkNjlEZWdMaDBiTEdXSGdpWWxHX2cxMWZVek9NMmFTZFdpc09HZWtGRnBSWWtpNkZHTm9ZZ1ZOcU1uZF9xZGpjLTZBUEcwbFFnaWcxMUwwUGNFMjIwcUd0WjBDU0o4MWNNQUZLZWZ0M240ZHNiTTlSRHVDcVA5ck5ONG1OMmVQVzRYQ1RXNmpDWlJyY2czbV9SQjJVTXJD?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-11T18Z",
+     "window_start": "2026-12-11T12:00:00Z",
+     "window_end": "2026-12-11T18:00:00Z",
+     "image": "images/toronto/2026-12-11T18Z.webp",
+     "topics": [
+      {
+       "headline": "Modi visits Toronto; India-Canada sign trade pacts",
+       "summary": "Indian Prime Minister Modi arrived in Toronto for bilateral talks with Canada, where agreements on skilled workers, students and trade were signed amid protests and allegations overshadowing the visit.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeC1OaFBVU0R2V2ZFMi1jczg4ejZTanBJVU9sUE5EbkZkM1RmVDlnUndCNGZ3WnZYNmRXa3poQnZxMFFRRExMdnVyeWZDSVlRWTc5SkV5dnZoUFZyeHVBbi12cDE0bXJSLVJvR2kzRmxFemQwWjR0cUtUblF1OVJFNDRuNWEtUmNwdkRMQUdJNmJKVU15WUZXTVNVRmkyMDdHRnBmYmRKQWNQdHplbTYwMzNaVkstSmt0RW5wLUl3RGVzQ29BRngwSGY0eGlxYl9FMjdMVDRPcVl5cENuM3FubGpLMFZyUdIB6wFBVV95cUxNeUVydlNBdmJCbTJNYXp4ODNDVVg3bGM0VDNER296ZGJLR2FNSC1FT0F4LXZ5TW5SeTFIakJZX1JKRHJMUXEydzNqSTdBWWpyMjVoX1JXVjdYMVlkTzAwd3JiWi1OdFlxVDZvbnlMSkY2Q3JENk5jQ2Y0UW5JSTdLQV8xcEhJNUJGeDZtekRFa3FHWDlubk9iLU15TWhrOXlLRUNUbkZTWkUxUXMzQXNuMHFqUlZJTFV0TUdMeDRxMzl4ZHJlYmZ5OGFkN1hNeTdMYkJyX1V1Sm9qN21ld3JmVjVTaFcwY1VwRjZ3?oc=5"
+      },
+      {
+       "headline": "Stellantis reverses sale of Brampton plant",
+       "summary": "Stellantis reversed the planned sale of its idled Brampton auto plant through a new deal with Canadian and Ontario governments, a decision hailed as an early Christmas gift by the regional mayor.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOUZvVkd3c05ZeXVLclZIVExyYWdZeWpHZ01jRDZ4eFBfaXRQMjZmY2pMbU45ZFVBNDVEclo4NU8wUGVyWC1TYmF5SExDa1NPcGtRRlhjT0NKU1dZUHRkUDJIRnZpZm1TVExaMFdVOEVBNGJKSkFGaHMxVDFhRTUwWEk0SGtuWERkUmRDbkZ0cHNzclQ4cElOaGUzVUQzc0JsOEE?oc=5"
+      },
+      {
+       "headline": "Canada launches first overseas intelligence agency",
+       "summary": "Canada is creating a new overseas intelligence service to fill a G7 gap as its relationship with the United States frays.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRVJPQTlDY0kzTi10U05QRmFKVGtCa0s1WGxReWZYb3BfVFBfY0R5XzFaQkg0cmdyOUJKUy1uM1RQSnhoRzQyU0hZNUREVThBenpPZEVmd2pWbUdXSHY2cDdmX2VDUEVfU2RGMEN2cXhtclplZHc1d3FTVU1kdWd4bXJGVWROYUhpaFk3S2JQczRTa2dQRzVSeF85ci0xS19FMmwySmhXWjVXNnPSAb8BQVVfeXFMUGthcUFvTEJmc184SDhGV2R4Ni0xSzZrTGoyUEdLa0M1dExhVGVjOGZ4MGJDS0hlbktiOWktRzhCMFZ6Mlo2RUhleUNDOGNTVjk3YV9WaFlRS21xN2NKbHkxejhETml5QmpWX21sRXgxMjdwb3YtMmxEZTQxdFl1RXpYWGN3ZUtrcTR5dndyaDZGYXJrWVktM05uOXExRDA3bU9RVkF5VnFlZHlxMlFFNE9naGVHS003djA2M21rUHc?oc=5"
+      },
+      {
+       "headline": "Northlander passenger train returns to northern Ontario",
+       "summary": "The provincially funded Northlander passenger train service has returned to the rails in northern Ontario after a period of suspension.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRDFqeTE0S0VWZGt5cEhPZWNXanlraURMOXZxcndtNlluaUwyZnAwSm5YZmxFNUNNd0QzbnNWZGZGV2dnQmhkbFprNm9qbUpuUDU1dUJzMFlmcTlwV0dRZXoxcXlFWUx0X2FjbGlQaHRVcWhOb2k0Q3VER3hUbnludTBrWWJXLU9jWFhZT1NranpYQQ?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moscow",
+   "name": "Moscow",
+   "timezone": "Europe/Moscow",
+   "style": "Constructivism",
+   "paintings": [
+    {
+     "slot": "2026-12-12T12Z",
+     "window_start": "2026-12-12T06:00:00Z",
+     "window_end": "2026-12-12T12:00:00Z",
+     "image": "images/moscow/2026-12-12T12Z.webp",
+     "topics": [
+      {
+       "headline": "Holiday ceasefire agreed for Ukraine war",
+       "summary": "Putin agreed to a ceasefire over the New Year and Orthodox Christmas holiday period, confirmed by both Moscow and Kyiv.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hVmlyeGptNktQdUFDZnBFazRkNFpLcHZDUVdKblh5dElPZVplM2tTYTQ2OUhmWlpVTGVWaUg0dWZJY09NWXhNNXZSbUxrRGV2VnVXN25EMkRpeEtydTQtMUdDUTlhZlBnbmRtUFZR?oc=5"
+      },
+      {
+       "headline": "Moscow downed 600 drones aimed at city",
+       "summary": "Russia reported downing 892 drones as more than 600 flew toward Moscow, with chemical and power plants struck across the country in a mass Ukrainian attack.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcVUwdW9IUDY4bThwSzh0SGE0WlAwWndwd2NMcVRqY1JGS0N1dEhsRUxteHNxWDQwTVZzMDlUemV3QUZyWkg5aHlBWHJBd04tQnU4YUhBT1ViQmxIVUk1QU5CdnM4Zl9qZWxKSEVsdVFLUGIyM3V4RkVyUWhEdHhadjBUaVlwODJDQlNLaA?oc=5"
+      },
+      {
+       "headline": "EU agrees 22nd sanctions package on Russia",
+       "summary": "The EU agreed on its 22nd package of sanctions against Russia, targeting athletes and shipping among other sectors.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRXhETHYzYTIxLTBQem81Q0ZUYXFKWlVhYy01Vk9fbzlxVjRNMzNZdWU4SkJ5OVRvOGUzVUp3TU0wQXlQTTZST2VuUXp0ZVQxb05GeHd5dVBaX29IUE1Vd3JPZFFRWjB5SzlCNE1HbDA5UGh5WHMtWjk1bUU1cEl5a1lVRUVlRVlvTlNRU3NfOFVYdVFZaU5ta0k3dGlyMFYyQ3NldHV4Wm5mWE0?oc=5"
+      },
+      {
+       "headline": "US to release detained Russian journalist",
+       "summary": "The United States announced it will release a Russian TV journalist who had been detained, as Putin confirmed the development.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDdTVUUlh1SnppbzRDRDZZeGdMVTJLTjB0WDhPWWJrMWVrN1oycGdYVEVSelp1akdlUlVXSW1RY25SX2haQ2hvVnQyY2RtaGM5bTlJenpVOHhNZm84ZkVvX2NTdVFTVG1sNzlUanRUOUJLWXPSAXhBVV95cUxPbHQ1YWxySG9zbXFwdmhzUWtWYjZRQ1Z1X3NFZkxqOXc5NTJ3NlJpTGpreWNKLWFKV0FFWWJGcnpmREdob3gtNlFFeUZkTHUtT3B1bGg0d0txWVRVbE9obVduMUFYWG1oYUlMQ01Jb0R1elBRMHJMdjQ?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-12T06Z",
+     "window_start": "2026-12-12T00:00:00Z",
+     "window_end": "2026-12-12T06:00:00Z",
+     "image": "images/moscow/2026-12-12T06Z.webp",
+     "topics": [
+      {
+       "headline": "Russia and Ukraine agree holiday ceasefire",
+       "summary": "Putin agreed to temporary ceasefires over New Year and Orthodox Christmas following a Trump-mediated phone call with Moscow.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBnT1F6NlF5Nko1QnZqSkxEd1RGZFBBcWJLVFpXbG5oNUE3R1c2M0laZ3R3UkNBNHpLZ2N2S1BSQS1pZGVEM0FJbmlDMTM0QmZ6VC1IdXNjbVdrZDgtMjJTU0ZKWm00WEYtLWV6WUEwVDFRNUthZVB1WUd6c3VXZjhiTm9ELV81d1VKamtXalRLSk4yNHB0WERyaUh1dkhCb2VzZ3B6TVIzNWJNVXdGWQ?oc=5"
+      },
+      {
+       "headline": "Moscow Oblast deepens Vietnam cooperation",
+       "summary": "Vietnamese National Assembly Chairman Tran Thanh Man praised Moscow Oblast's role in strengthening Vietnam-Russia relations during talks in Moscow aimed at advancing bilateral cooperation through 2029.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTmgyb1kzNHh0QVVUblRDNGpJY09iY1dHZzVNODkxY292cEVlMGUtYWxTejlrUGtQcXVQY3czaGFWVTBwZXBndkUtYTlBSjVyM3JoMVQxVnZTbGRKLVlYYmJWUVY1X3pZZzNzdHRGWDE0M3NwOEktME9tcktvM2ZfZ0ZLX3lpNmpSSHFrRkdrVGhRaWpsNDVmMDNvQ0I1LTJXZEI2LVRDdmVFdDBTaUEzUktOU2IwcnJ2SXJuaWg1OFhfRnpDbHdr?oc=5"
+      },
+      {
+       "headline": "Dissident detained at Moscow memorial gathering",
+       "summary": "Russian dissident Aleksandr Podrabinek was detained in Moscow after a commemoration of political prisoners held in Pushkin Square.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObmRFcVozQTdfNUJJYUU4d2hkd1p1U1EzeGRjZ0NtMFNHUGt4TkVFZTZYNkJNOVQ4Rk4yXzZvQUVWNDV3THk1ZkYxaDU2ZFhGT2c4bmtIaUxGcURQS3N5UEFDZkxmMWcxTEZyUml3bk9mZjFqSHRILU02b1NpQXNOS2JUU004Vld2UV9NWkR3ejl0ZDJ6d08zc1Z6SjA0bmY5Q1p0eFY4WVBEaXp1WUwzbDMzaWs2TlBU?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-12T00Z",
+     "window_start": "2026-12-11T18:00:00Z",
+     "window_end": "2026-12-12T00:00:00Z",
+     "image": "images/moscow/2026-12-12T00Z.webp",
+     "topics": [
+      {
+       "headline": "Putin agrees to holiday ceasefire in Ukraine",
+       "summary": "Putin agreed to a holiday ceasefire in Ukraine following a Trump-Putin call, with both sides signaling support for Christmas and New Year truces.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBnT1F6NlF5Nko1QnZqSkxEd1RGZFBBcWJLVFpXbG5oNUE3R1c2M0laZ3R3UkNBNHpLZ2N2S1BSQS1pZGVEM0FJbmlDMTM0QmZ6VC1IdXNjbVdrZDgtMjJTU0ZKWm00WEYtLWV6WUEwVDFRNUthZVB1WUd6c3VXZjhiTm9ELV81d1VKamtXalRLSk4yNHB0WERyaUh1dkhCb2VzZ3B6TVIzNWJNVXdGWQ?oc=5"
+      },
+      {
+       "headline": "EU agrees 22nd sanctions package against Russia",
+       "summary": "EU member states approved the 22nd package of sanctions targeting Russia over its war in Ukraine.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVklYLW1mNG4yNlZPV0lHLURHX0ZTVHlDOHZrVlo3MXcwcXlOTnVSSkwxT0JuSEExMjkzU1JLaXdGUGVhdUVLNXU0ZzZmQlJnQ0d6UHhQd1VZX00zYlJzNU1fend3ZXJmejNUeFlNRkZWSGUyclMtTVY0Q2RHZ2k0ZlB5RUJEcnM?oc=5"
+      },
+      {
+       "headline": "Dissident detained at Moscow prisoner commemoration",
+       "summary": "Russian dissident Aleksandr Podrabinek was detained in Moscow after a commemoration of political prisoners held in Pushkin Square.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObmRFcVozQTdfNUJJYUU4d2hkd1p1U1EzeGRjZ0NtMFNHUGt4TkVFZTZYNkJNOVQ4Rk4yXzZvQUVWNDV3THk1ZkYxaDU2ZFhGT2c4bmtIaUxGcURQS3N5UEFDZkxmMWcxTEZyUml3bk9mZjFqSHRILU02b1NpQXNOS2JUU004Vld2UV9NWkR3ejl0ZDJ6d08zc1Z6SjA0bmY5Q1p0eFY4WVBEaXp1WUwzbDMzaWs2TlBU?oc=5"
+      },
+      {
+       "headline": "Moscow talks advance Vietnam-Russia cooperation",
+       "summary": "Vietnam's National Assembly Chairman Tran Thanh Man met in Moscow to strengthen bilateral cooperation through 2029.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTmgyb1kzNHh0QVVUblRDNGpJY09iY1dHZzVNODkxY292cEVlMGUtYWxTejlrUGtQcXVQY3czaGFWVTBwZXBndkUtYTlBSjVyM3JoMVQxVnZTbGRKLVlYYmJWUVY1X3pZZzNzdHRGWDE0M3NwOEktME9tcktvM2ZfZ0ZLX3lpNmpSSHFrRkdrVGhRaWpsNDVmMDNvQ0I1LTJXZEI2LVRDdmVFdDBTaUEzUktOU2IwcnJ2SXJuaWg1OFhfRnpDbHdr?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-11T18Z",
+     "window_start": "2026-12-11T12:00:00Z",
+     "window_end": "2026-12-11T18:00:00Z",
+     "image": "images/moscow/2026-12-11T18Z.webp",
+     "topics": [
+      {
+       "headline": "Moscow airports halted by drone raid",
+       "summary": "Three Moscow airports suspended operations after a drone alert disrupted flights during the afternoon.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNTZKT0p2MzFzSnJjWE91SVFLMno5V1ltdkd4X1RNZGY2N2lfNjgzRk16NEp5dmdHOU9fT2tQdU1kMjNXc1BkYVJFNEZLa0M3QlRrMW1XWS11MGtiYWJpNUVVNUlqUVQ4eXpJaVU0VkgzeDNqSkRGaVlRMzJwNC1NdWowZE1xWF9Fcm9RWWZn0gGMAUFVX3lxTE9WUHhmRUExNHUzellmY2FUU0ZfMUh6b0pMdE1kSnFvZFRjVVhBLTJOR21YWGtLUVVYU2Z4d0xjbWk1QzZrS0xNNGx2ZXBBXzV4LUQtSXFWOWQ5dm9Sb0pWNjN0RTdFZjItUm9zbmF0Rk80dlNKRlZLLUhvZ0Mzbkg0NzBMMlBDOGQ4V0di?oc=5"
+      },
+      {
+       "headline": "Bolshoi chief granted historic Moscow building",
+       "summary": "Bolshoi Theatre director Valery Gergiev received a Moscow university's historic building as a permanent venue after requesting it from Putin.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPZFQ4NFVZUk9PNl9EemxsUktGUmhzSl9BMlVEV0wzNFRLY0xLeTE5aUxoMkw4TmRFTXZldHEwU1VocnBwczgxQW9QYi1IMVdUMkxRdFhWNVAxb0s1SEc0dUJ5QjRxWVhyUFNyY3Y2Z1VXVE5oZlFkSUxheWRQcEN6cnNoMXhvN1ZyUHI3R1BLRUgtR2tVOS12Znl4aEdTS25hUm95TEhUMF9BTlJxNXNKaUZqUFR0TDhuTldtR3FTbzJoRFQ3WkxXUVdNNlNZcTFWc0h0d3JPQlBEX1dxUmtZMmZyN2ZNOW10WFM4T1BwU0VKRDhzblFzMGxoZlBGUkwyRTlSOE1leEFacXZKcGkwWFFDaV9yX3pNV1FEdXlZZ0t5VmczMWFpa3NycHB1c0VGUFJhWEU0aHZINVRfX3Bz0gHEAkFVX3lxTE5YdkoxOEFvUDZsLWk5Q0ZMcmloc25DbFhVVGhkT0dMQ1BrelpVaWc2Z3o3WjgySkFBbjBaWUdDdFN1bXVEOFpZWlRnRUVVNG03VlZRLTd6OFFaMVFBU2dMOXlpQWxiSThfLUVzWTlqX3JPQjZYci13bzZIajRsY2l1YmE1azYyVUhlSi03UkV0andFLUh4SEdWM01sTjJ1a1E3TTgwLWpxTF9HTElYVkdpektqd1ZPOHczU0tObkY2NWpnSjJpMUZweHNvNEhubUlBbVE3TGFqalBqbkJNS0pRU3I1Q0kxbUwxdWtjc2tMV0RMdGhfUWhfblNkRWlablVHUkFBY09kTDVPRVNnc1V2bzkxSGktckpDNjYtTXBkd3FjX1p2N0ZZM0hpVFlEVTA1dEVHTHhmTU5TRnFWeHg4ZU94OA?oc=5"
+      },
+      {
+       "headline": "EU agrees 22nd sanctions package on Russia",
+       "summary": "EU ambassadors reached agreement on a 22nd sanctions package targeting Russian banks, soldiers and athletes, alongside a 36-month extension of existing sanctions.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ2FSb2g0Qkd3bjRYMjFERGlIMU1rY0dpc0s2VldDVlBWUFFWLXZpVFJpT2U3Q0IxeXZqYWxETnJlOUdrVFljeUFXaVFyd3lzWkRpaHptZm1BT09teGE3VG5tUU0yS1hlMFRFN0hScTF6MERjWXY5MFNxOTZxYVBtbFRkNW1JMUI5NUxpVVFaM1luX2VPUGVPNmJXRGZKNlFHZmNGakdzUzlRejA?oc=5"
+      },
+      {
+       "headline": "Japan deploys missiles near Russia",
+       "summary": "Japan's deployment of long-range hypersonic missiles near Russia's borders sparked protests from Moscow and drew objections from Beijing.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4yTjVOSU8zMGp0b1AyOW5scVVpNC1CdnVzcERYM1hiUS04QUR6czhkRXRlRmptUXR1N0dXdW9aSmd4OXpHWjI3MFhGRQ?oc=5"
+      },
+      {
+       "headline": "Russia oil output plunges on refinery strikes",
+       "summary": "Russian oil production fell sharply as refinery output dropped to post-Soviet lows following Ukrainian strikes on energy infrastructure.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mexico-city",
+   "name": "Mexico City",
+   "timezone": "America/Mexico_City",
+   "style": "muralism",
+   "paintings": [
+    {
+     "slot": "2026-12-12T12Z",
+     "window_start": "2026-12-12T06:00:00Z",
+     "window_end": "2026-12-12T12:00:00Z",
+     "image": "images/mexico-city/2026-12-12T12Z.webp",
+     "topics": [
+      {
+       "headline": "US declares Mexico's trade practices actionable",
+       "summary": "The United States formally called Mexico's manufacturing practices unreasonable and actionable under Section 301 of the Trade Act, setting the stage for potential tariffs.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORHM0TWxCVFpIRU5jeHVySGE0ZjlnaFppWHRhRTVoYk1hbkNZWjhVZk5STm9mY1IxdEVhVklsNFdJdGVTbTRVVVMwZXJlM1h0c3hzS3ZJNHdGUDI1REdvNm1UdXZiVUphdVdRWDFtZFRfb2swSnQ3WXliWlB0cFJBZkdPY0ZUWDNSOG5GTDhvY2x5OGRK0gGaAUFVX3lxTE1VanFkV3dYMXlBUHB0Nmd5MnhITHVvd01GMEE1WDQyREpOWjRHQTA2UTh3SFNxN2xITWNqbzg2YS1jQjJSREtla2xpbHhwTk00cW9UUEd0OGNlTWRoaktuY1RIMWlELW9HcjllR0pKN25EX2F4ajZNUi1KRDFRblJ3eG5iTzcxajFRaHI3aXlkdTFkNU0yakdwX2c?oc=5"
+      },
+      {
+       "headline": "Mexico marks 20 years of drug war",
+       "summary": "Mexico held a remembrance ceremony marking two decades since the war on drugs began, with critics calling the campaign a failure and tolls still mounting.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOa3ZwckNLZXFQbjZxZTVpWmRTT0RsVmZGQXVWSXlYUEJZaGRUeGVtckRFQ3A0LUIyWmZucGFqSEpGUnBqci1WWVNndUZ1Wi0yTXVIckZiS2FJaFIxT3ZGbjNqTkJiaEdCVkV3a3c3V3ZlWXRWY2tsNHpyQlMtS3JjNHhmNVNxT21VUzAwc21OYjYwZy1YQWd3WE1aMWcxLVVpRDdaVnYwNTVudDhBRnlkSllpMWJ5RFpDODBPSVZ0V2dqVjNkWVlCMTFhNmsxV2JfdWZFSUZRMDZRMG9TeTRQR25wNWZHMTQ?oc=5"
+      },
+      {
+       "headline": "Millions converge for Guadalupe feast day",
+       "summary": "Millions of pilgrims are expected at Mexico City's Basilica of Guadalupe for the Virgin's feast day, with 25,000 public workers and police mobilized to serve them.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSUtsc1d5OVJLTnluNjA0Z3JzeUlMb2JvMExpUHFwSTNkOTBiLUFvOTJJbWNIMHM3MDZpNndwd0FpZXI3WU55bzkyUjRfZlN5VEcwbjJvZWV6ZTcyOHMtQjkyOF9jVm4xbVRnc1FVc3RCLWx0Uk1CV1ZWZU11dzdSUzBYS0RETzkyVkhQN2llNEhCSW5LREdzTmxrZDRraWtCQU5rUTV4Qk12d0RZcVdfRQ?oc=5"
+      },
+      {
+       "headline": "Basilica of Guadalupe marks 50 years",
+       "summary": "The Basilica of Our Lady of Guadalupe celebrated a milestone anniversary, drawing renewed devotion as the Jubilee Year approaches.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmVEN01pRkVWTUlUTzZhaGlkeFZ5NXk4VTc0VEFEMlJVQTYzSVpVa3k3LUpRbEF0YTAzRmZYQ3ZYaTg2OUtZaTI0OVc5NzYtdm9zN01nMl9KNWZYdlYtY3ZRUEpneml6dkZ2YmlfWW5TZTVfMVY3MDg5amdpMEN4WTA2eUJSUlRw?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-12T06Z",
+     "window_start": "2026-12-12T00:00:00Z",
+     "window_end": "2026-12-12T06:00:00Z",
+     "image": "images/mexico-city/2026-12-12T06Z.webp",
+     "topics": [
+      {
+       "headline": "Guadalupe pilgrims flood Mexico City",
+       "summary": "Mexico City mobilizes 25,000 public workers and police as millions of pilgrims converge on the Basilica of Guadalupe for the Virgin's feast day.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNckEweXVvVTBldGEtRVk0OUhFS015WEdCempjeHNXekNMT2VaeXlNdnNzUnJqZzNmd19kNzlvclAyd2FNQWJKeEtyQUlqNGloUEh6T2lVOWViMXJUQmd2c2lFN2pSLTJqSzAwX0d0SUYxSmpMNlh1N1d1ODFBdU52UjJSaTJtT205QkN5V05MOW1KZ0RkVHd0UUhFSjhrNi1QclZFbGFxaEhISFlOanlJa1I2aHE0QkE?oc=5"
+      },
+      {
+       "headline": "Vivienne Westwood debuts in Mexico City",
+       "summary": "Vivienne Westwood staged its first Latin American runway show in Mexico City, bringing high fashion to the capital.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeDVsRnJfVDVocWloLTZuUkY3aG5PQ1E3SjRyUGp0RUZJMy1BWURqWk1JNTQ4bnoySkJwcE5WTzF2TDNPdFBLbFBkc1VxalNTNTF6bVhzLVg2cG9BdV9ha3JGa1RQWXVLMUN3azFPTzlycmo5bXBSLUx2WXZiM0tXMTZ6UldKNXBWb3hQVld3?oc=5"
+      },
+      {
+       "headline": "Mexico bans fracking in key basin",
+       "summary": "President Sheinbaum announced Mexico will ban oil and gas fracking in a key basin, a landmark environmental policy decision.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUk02bHJpWk1fZjVQQU5DdF9vd2h4WVdFNUZGUTBncF9Yc2R5WS1waDcyVHVOdWxCODFHVWE2S3pIRU5HME9sSHZlNFZWeURveTJXYkRXYWZwTGFQUW90M3JCZTdMX3RWVVRxZ2hMVVdiTzNrV1JERVU5bUFBNnl2ZXdUcE5UM3FBckotUnJOVFRWcXpnQmc?oc=5"
+      },
+      {
+       "headline": "US and Mexico revive Colorado River",
+       "summary": "The United States and Mexico announced a joint effort to revive the Colorado River basin through cooperative water management.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZDEwQlNSTWNOZTBqVkk0MmhaakxEUk9Rb0NvRlJ2RjlUcUVfZW9ybnFwNXV1YWNvbVNYb2t4eWdGUUFGVWota1N3Y0MwR0lDTzJlNjhuZE9sTXJwQkc0ZDJlYUh4YlFTc0dKYkI3YnI5V0FoZHBlZ3pnYlUtTW1odGNPaFh1WTJ3ZU84?oc=5"
+      },
+      {
+       "headline": "UNESCO backs community tourism guide in Mexico",
+       "summary": "UNESCO supported Mexico's launch of its first National Guide to Community Tourism Experiences, promoting locally led travel.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS1ZSeXZKamZ2aDBTSjRud24ySkdUVmxlaVFPemRxZldXLVZSUm1taXB0ZXl3ZG1jS1VHVnlhaE1wbklsNW9hWlVEdER6Q2xTdVVZaktVQkxEWEJPaloyMUlDb180NjBlLVo2Uk56bENJemxnSVZEQlhZUnFKdkJHSDYxeG5QdzAzRUdjQjJFVmpXc3drbHZoUXNWSWJWNi1jVDdwdDFLcWp6YnpkeEFFLVA1cmt4ZjEwM1M1QXpGNVl1NmhSZGc?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-12T00Z",
+     "window_start": "2026-12-11T18:00:00Z",
+     "window_end": "2026-12-12T00:00:00Z",
+     "image": "images/mexico-city/2026-12-12T00Z.webp",
+     "topics": [
+      {
+       "headline": "Millions honor Virgin of Guadalupe",
+       "summary": "Millions of pilgrims and thousands of security workers gathered in Mexico City for the Day of the Virgin of Guadalupe.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSUtsc1d5OVJLTnluNjA0Z3JzeUlMb2JvMExpUHFwSTNkOTBiLUFvOTJJbWNIMHM3MDZpNndwd0FpZXI3WU55bzkyUjRfZlN5VEcwbjJvZWV6ZTcyOHMtQjkyOF9jVm4xbVRnc1FVc3RCLWx0Uk1CV1ZWZU11dzdSUzBYS0RETzkyVkhQN2llNEhCSW5LREdzTmxrZDRraWtCQU5rUTV4Qk12d0RZcVdfRQ?oc=5"
+      },
+      {
+       "headline": "Mexico marks 20 years of drug war",
+       "summary": "Mexico reaches the twentieth anniversary of its war on drug cartels amid ongoing U.S. pressure, while President Sheinbaum rejects claims that cartels control parts of the country.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONkNiSzJ6djVtUEQwODNtWGoxeFlmeklIdUVtY056dERmbHh6NVpaU2d5aWo3VnhSWVplWkpWTkt3dzk3dzZCNktWQ2NmZWpNUVptMnBmNHdDWUFSWHZyQXFzcjNuZjZtSDJVY0JMLWcyUy1NeVBsQ25GVzhCM09GOU5WcWFBVFd3bEJSdWlIMFpLQzJwcVhoTlpuRTXSAaIBQVVfeXFMTUNjajhYYXh5NXE4eFNWN0dCcUFTWUYteEt3QXQ3U2dhYUJVVFhrWHNMUURYSnFaOU9OU3NYVzFmMWdyX3FrQkFRaUk1SVYzQ3A2N2p0Y2VTZ21kRTJtRHdacDRWS0lJcnJ4Yy0weE13T0lGT0JGUFZLWkZhZUFqZEVVR05wSTNhN0g0Z3NOd05VOHNoUkhaMlZIU2Y3UXFzSkVB?oc=5"
+      },
+      {
+       "headline": "Record formal employment reported nationwide",
+       "summary": "Mexico announced a record total of formal jobs and a new boost for community tourism in Friday's morning briefing.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNmVDNks4NHdCWEh4U1BTV0pPdzQ5YlozM0FIMTlsS2I4TXpMU3JSRkxWbDlCejBLNkg2cGFwX3IwTlpkMW1IMnR2ZzhWd3VNTjdoQ2ZEcjFBcXBlRURHSEJENHBrZ1dCVDV4TllwS2pEelI0Mm96UExNR3hwMTNtSmlPZjV5NXQxR2lHaTEzM1BWZW9XOWxWNy11c3pyQ2hoRHd2TFpweXB1WkQtZ1hJNFNkYmQtTjA?oc=5"
+      },
+      {
+       "headline": "New art spaces, Metro upgrades announced",
+       "summary": "Mexico City unveiled new art spaces, pricier flights, and Metro system upgrades in its latest local development news.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTEV2REl2Tl9OWDNBdWR3eFpoMzdKUEljVXV3NlJoSHk5Mm80RGZ3X1lUT3p2c0VkMldZTXJKdV95cmV3THIzN1ExMEFjVW9Oa2UtMGV0MGhKeklrTmJTb3F0SmE5TFktcUZoZ1NHNEJ6a3JVR0F3WTNwQ2xuLTI1aQ?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-11T18Z",
+     "window_start": "2026-12-11T12:00:00Z",
+     "window_end": "2026-12-11T18:00:00Z",
+     "image": "images/mexico-city/2026-12-11T18Z.webp",
+     "topics": [
+      {
+       "headline": "War on drugs legacy at twenty years",
+       "summary": "Two decades after Mexico's war on drugs began, cartel fragmentation from six groups to fifty-eight continues to leave a deep legacy of bloodshed across the country.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdndSc2N4eXhrVnA3X3F3YTlxSXowSmVvQXFQa2NQTnMzZTZhUksxZWR6QlNCN2I4S1Z2OWNUNlkzcko1UWEtUkpGOGc5VG94STBrYkx6UnQ2QVd3ZlFBb1dkNTZmZXFVNTUwZ2Y0X1JROFpYVDVfVDZEV0NsRjBaNFBVQlo5STBqc3NKUkIzWTBpU0NnSzA0UG9JTmdFNHdackl1Q21GRFljcGg2TWZUYWthNXo1VnFaeUE?oc=5"
+      },
+      {
+       "headline": "US-Mexico trade hits record $103.7B",
+       "summary": "Bilateral trade between the United States and Mexico surged 33% to a record $103.7 billion in October, underscoring deepening economic ties.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVkpKZUJtWW5XcHFkTWFjbk1oX1FCUEpXUnBnSXFsZ0NIdWdVYU1fZUdnSVJPQXlLQ01rMFpxQTFRc3RaU0NnS0JaYnp1QzJ5YmxvUk82Y1pqcnh0c1F2ektYMUNaWVpKU1JGSi1tQ3ZPVHFvcWptOTZTdl9QV2xYcmN2QkNSOU95Z0FqTlpHcHg?oc=5"
+      },
+      {
+       "headline": "Street bread tradition kept alive by women",
+       "summary": "Women in Mexico City are preserving the tradition of pan de canasta, the traditional street bread that is fading from the city's daily life.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TejZuMjBJQXZGajJBamo0Tjkxcm9ldVVtQnl3a0xzWWpLajVuaGRPcWdxZnhIOEJKbzRkSnk2cmFYNG1XOENVY2JKSk5sRnoxNGpXVGdHVnJsZUdDWmpZRU9lTEYwNUZFSGNlR0VsMWozTjVibU1qSzln?oc=5"
+      },
+      {
+       "headline": "Pilgrimages surge at Guadalupe shrine",
+       "summary": "Pilgrimages are in full swing at the Virgin of Guadalupe's shrine in Mexico City as devotees gather in large numbers for prayer and devotion.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa2lBVnJXWmxhaEIybEFrbGQ0bkp6bm5WVDY4bUVnTjhWVFJ6eTBObmdpQjFWVjBOQjRNMkpRQUhTQ19qWVBUVkFFMFREMGRqb05QaVhhZlkyY3l3VW13TXAxdU5hZVU3ektkdkFqQ19UMFZaNVRnMWZPLWtUWDN6MWZEampxSHRWeE13QmpZUXdfN2liS0dGblNpT2hja1haR2hSNEgxTnM3d0FOR290WmlwR1c5cy1RYTRV?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mumbai",
+   "name": "Mumbai",
+   "timezone": "Asia/Kolkata",
+   "style": "Mughal miniature",
+   "paintings": [
+    {
+     "slot": "2026-12-12T12Z",
+     "window_start": "2026-12-12T06:00:00Z",
+     "window_end": "2026-12-12T12:00:00Z",
+     "image": "images/mumbai/2026-12-12T12Z.webp",
+     "topics": [
+      {
+       "headline": "Dombivli shooting kills two men",
+       "summary": "Two men were shot dead in Dombivli after a Mumbai security guard allegedly opened fire following a confrontation over molesting a woman.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUnZRU29rZjJGY2hwVTlpaURmVDgyMG5kTzV1a0ktVERCQXNCUnlTR1R4UHdRbGZoTi1Vbl96R1h4R0I0RUhtSHAyXzh1TWlqd05JMm1LOWdydWtZYXo1Q3NRLVRyN1JTV1VoRGh1bndmMnY5cXVHcDRmcFA2bTA0YmdnUTNHcW10UmJlZl9LdGRsSm5MZlZTWENJbElBdHNHU01UNV9wX1ZGQ0YxejFZQ0ZMemc2eTdXYnY5dHRaN1ktdjI2d0ZXT1lFcUxGUmU5bXVpNzd3UW5zMGhnck1mRVdlV2V0azVzYXfSAe8BQVVfeXFMUDlCNDl0VkpMUWtYZmJzMWFJZHpwdlJOcXo1cEdkMzdDZlBLZkkxNjA2N0RNUUxDaHJnR2JEUF8zX2J1MkxmZDA1SWpwRWJ6UWNpVWFZck1GVjVjaUZlY0praUFJbmdqbTE3dkY4dnhXaV9DREhvTF94RE1GRGhPbjhWdXp4d3NDRjMtZldydVZGVXVVYUtnNnBmdFUtU1JlY0hObUl2NFZLeWxTMVBFQlN4YUt4RjdCd1pOTl90T3kyVFhacDVVT2pVQmMxNDdHZy0ybjBOTTlDM1FWOE8tZFVpUFdsYTljZExCYnozSzA?oc=5"
+      },
+      {
+       "headline": "MMDA approves Rs 1 lakh crore roads",
+       "summary": "Mumbai Metropolitan Region approved a Rs 1 lakh crore road connectivity push including a Patal Lok tunnel network, Uttan-Virar corridor, and Gaimukh-Bhayandar link under a PPP model.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNbWxGZndJNU53NEw5OFFEM09sc2l4dE9NU1pkMmlCSGJyZ01aay1NZWU2UUFCN05FWWFtblVqZHhuLTBHR3lZbWw2R3hHSHN0X3NOOEJDXy1hcWJRMHM1M2FWQjF0bnlkaXh3b0FHMHh5MVMzX1Q2WFFsbGl2Unp5cE9hMjVYMEdmTmM0NXctNXBxSXR4TjV2RmZvSWxFaFRBd1dNYzdFd0Q5ZWJYVy15MW5xYlBrdzlZcm5RVUg4c25OMFAxRGZ5dFV4TElaNEk1TW9hMTZCOEpNUjFyRzk2NnZlZGhLbjBMaDQweDc2dDVZRmNLbThxMkZUTnRaZEl3eFdZZjctX05ld3VWMTB4elFCSXo3Tkh6dHJJaEhQUUI4V1p4VVhqVllCa2h5ZlBmU3dFRVRFZ2M1YzIxdl9pLWJYUGM0cjFBcmdTMG5LTTFfSklRMHEzeVBrSWdCak1WOTIwdEc4WFI5UUFSS1HSAfYCQVVfeXFMTVdSU05PVC1CYUowaDNOMGN1amFOaHh0aHZLQUZ3Vk1rRWtBM1N4UnFaME9SVjE2aHVEaVhGN2Y5YkFGRlFRX3F0S0tZWEpoc3FJUkd3UjA4am5HeWMxWmN0MFEtZDJFa1g2ZnFFV0Q3UENZblBSMWE2WVpBbnhacGpkZllIaGRRTDh4ai1hQWROekxtR0lhVkRtNmFEMUd5UmllNVdpNlRQdE9XV1AyTGVWb1d6WThfU1VoczVnbnpTTWZPU1dYT3ZSNUNWVW9PZ05OaFpVempvMng2empBMklxRzNMRVFDVVdQTko3aEhEOWZqS3RwXzFLTU53VVdlOWdFbmRwa0xOd21makdPcFVZbzlOajVHRkNFRVJxTU11cVBtUXEtdmVGRXBFVVVmTURCZUwyX2JkbGJRVlBBV1dEaDJsS041elc3dURNTV93ZjVpQjdieTREbGlaWThpcm94NGQ2T2NteWFndzk4TEFDTHo3d3c?oc=5"
+      },
+      {
+       "headline": "India builds first indigenous AK-203 rifle",
+       "summary": "India manufactured its first fully indigenous AK-203 assault rifle at the IRRPL factory in Amethi, marking a milestone in defence self-reliance.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcXdza3ItY0tzTWdRMFBMTk5sTEdsTE5EQ09rVC1fNkVXMktRT0JZODQxNUpHM2pyc0YtZVlteU9oYXlYTlZsajlfaXBJY1NRMmtzODdZaHJrRmNPeUQ1MzZ2MkVRM3ZEZnQ5bmxJTUlnNmdOU0RUZjVEM2dGYzZ2X0R6X2tXT096TktCalFtUy1LTWU5LUplRFEyUQ?oc=5"
+      },
+      {
+       "headline": "Modi rallies in Toronto amid protests",
+       "summary": "Prime Minister Modi held a rally in Toronto as Sikh protesters opposed the visit during a broader India-Canada diplomatic rapprochement.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTDJ6YVJGSExQLUNiYm5jMUZwNzBvWFZvVjV1VGg0eGEtNFk1Tk13V190dHZXVEVldGZjZUs0UGFvSTlJQVpLRVFNY29zUGdsNTJISmN4OUdPNkVBZ0Y3M1c5aHFoalVaYkVldDdiUDBZdmd6T29QdFd2bWVGZ0htVmxaWUlXRmdxSmNOaFdkeHk?oc=5"
+      },
+      {
+       "headline": "Geminid meteor shower peaks tomorrow",
+       "summary": "The Geminid meteor shower peaks on December 13, promising up to 120 shooting stars per hour visible from Mumbai and other Indian cities.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQUNRaEFKV2I3S2JPXzRma1BjVnhyZm9JR2gzb19UbnVjNXloal83d0MyaTh1eXVFNnBETlJsVEJVWXRrNDRvSWZyYks2cWhEMzlFNldwR2d3cG5ES0xyTE8xNHktYWtuNTllQ2I5aEcteTRwaldzZDRWLVpfaFdkOW9sdlNWUnZwOWowbTlnQmdaME5xV2ktT3lJTWVQcUVJWU5TWlFoZ2c1ZFI0cVVNSXA5S0lTUUhuN2JJdzR6djJ4VnlZRzZKOWluTm16cEVUN1ByR0dHeUxVSFZtVnl4S0RUYVZpOUZiYmFXNUpISUlYRFl3bW1aY2UxWTZKVjNYcElYNDk4bkFaVnpWOGxN?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-12T06Z",
+     "window_start": "2026-12-12T00:00:00Z",
+     "window_end": "2026-12-12T06:00:00Z",
+     "image": "images/mumbai/2026-12-12T06Z.webp",
+     "topics": [
+      {
+       "headline": "Modi targets $70 billion Canada trade",
+       "summary": "Prime Minister Modi visited Canada for the first time in a decade, setting a bilateral trade target of $70 billion by 2030 and rallying thousands at a stadium in Toronto.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOczEwa2l4R0thZ3hZRXdmREpIM3I1ZGFJRVZQRWxvdi1uRzA5anhvOEFnSHRzZjQzWTNTeHdIM1hjWGdBUXhiTlZpLTg0V3RpRHJmMWNmQnZCb25hT1RoOThjVm96RXV6TjJ1UkluRWN5b2d3ZzZoVFRDR3JvY2RseF9Xbi1xUk1HaUpBY1UyN28yU19RZFg5aDl6SmxxTks4ckF3U3ZqZlhQQVhFRkFtR1ZhYldlSGM2ZURBdUJ5bkxPZWJ6Vy1v?oc=5"
+      },
+      {
+       "headline": "Dombivli firing kills two, injures several",
+       "summary": "Two people were killed and several injured in an early-morning shooting outside a residential society in Dombivli, which police suspect stemmed from a personal dispute.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOb25Pc3Z3Z0JyQlVNb2pTQ2Y4TU5BaUdPUXkwSVFyZ3hYV0hnT3RFX2dEWDc4X2FidDdMazc5MDN6aUl1X1RmQmU4M200N1F3bzJjc0xyTGg0b19HY1RaVnJiaEI3UkZQc1QzTEFqQkktRExrdWpzSE1fN1F1ZVQyUUx1c3JjcmJDczB5bG5RRk5PRWdiY2szRWxTdGxSNTdfczgxMXpndE9pNHhyT1RBNi1KSjNuQ1RIcGlmbHZvdTRIMWtsSERDUUo3cFpfQjFTRmxCcDZneGpRTTA1a0VtNmpFX0ZLX21lQ2txdFY3RmRjazN4TWJSX3A1MNIBgAJBVV95cUxOWVZ2S3dzWUpaYnZhajJiSGFzblg4TmJOaEViSV9jakNsQWo2VFNMNUIxOFEwamFRdVZyVF9oVWFZa0gyUWQ5bjBGSDYzV2VJTjBBNlJtaDh3NElmbUMxV0F1YW1YVFBObmJhOWpxMG5vQ1MzdkNSMHl4eTYyeVVDb3lPZ2RFNy0wcVU4bGhQZmFlVzB1Mi1SU29rYzAySWlkaVhaZ040TlFnOXVIRFpXOTM4ZFhDUEJZZTN6WDFnMUJjbGVQNXpYM0tIS0Y1X3ItNWRmRmtJSGFJd2JKbWlCQmpjNXJ4OTNZa1dRaVdRTWdZQUdsQkFzZEpoODZDcFBj?oc=5"
+      },
+      {
+       "headline": "Pod taxis flagged for air pollution",
+       "summary": "Mumbai's BMC has flagged its Pod Taxis, introduced to ease traffic congestion, for contributing to air pollution in the city.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOTRMbXVwOTh4UkpBa0diemhvdE1kR0YyajFmclowMDBhVFBITkktUlBpRkw1MG81b2ViZ2R0a1hqWjBJOFJsSnRJLVZDZmo4TzZsTXYzMXphckpzSTFJYkFOT1FNRUtFT01RNHdLdEFfeUlhTFdNcWNlWS1iQzdwZkttenExVGZlaTdiYjVYMlFSUWF0d3QxcEk2M0xYRHJ5bU0yWFNUYmFaamZ0RXlVaEd1SDRmdlNxdzhTdE85d01GZUwxOWZKT9IBzwFBVV95cUxPaE1XS1ZSUFhxYUpkTTlRdGZmWTZYeWNXYUZ6Zkczdk5OQWgxTVVoMC0yUXlGblY2cXJ1U09jZzl0R3E3REJiTk1DN1JNTFlUbmhmaUN6ejFsLTBuQU4wX0ZuRG0yd1BCUTFMWlF6S29sdFdNV0tjM1lUSGxjaENlYUt4a2RGMzlfa0J1MS15Q1hUVm1jRTYtQzVRdEZacDJDR1pPZVJUQk1pcEloMkJmMm4zUnJKdmkxYURfcHgxUG9zTjZicUpXdHQ3SEsyUHc?oc=5"
+      },
+      {
+       "headline": "New mayfly species discovered on Cauvery",
+       "summary": "Researchers identified a previously unknown burrowing mayfly species on India's River Cauvery, marking the first such discovery for the country.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUGI0S295b0dCTkJta0pxRGlHanQyZ3k3d0ZnSXRELWJUQ013cjBmZGNnN0xISW5Pd0lYUHE4Ui01Tk5sZ0ltZnJIZHhQTlE5U3l1UUhTQU5zWUNCOWc2eU4wdndWZ19NLXJsRHdjbW5GeXZxV21VWWNycVNWa0JIQzBhcTFISEtGbVZTRjg4Tmg4OGVWR2JnYWRSSWJfcE4wWGJlVg?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-12T00Z",
+     "window_start": "2026-12-11T18:00:00Z",
+     "window_end": "2026-12-12T00:00:00Z",
+     "image": "images/mumbai/2026-12-12T00Z.webp",
+     "topics": [
+      {
+       "headline": "Modi arrives in Canada for trade talks",
+       "summary": "India's Prime Minister Narendra Modi arrived in Canada to pursue a free trade agreement two years after diplomatic expulsions strained bilateral ties.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRHJNS0VWQ3NSY1BBYS10NHp2NER2UjVueEVUWTU3dDlZdkNIV0o4T3BKT2hBY0I5UGFYdTBoN1F5cDdCd1VUOXVlTEFqQXVVY3pfLWFXUjdJRkJoTGhCREFocEZjYV9ZdEZabUZPeHpvVHo5dm1QZjdnVWFROWNXQUNLMVlYVmpWWEg1a2VTdXM5a1BY?oc=5"
+      },
+      {
+       "headline": "India opens markets, competition question remains",
+       "summary": "India is opening its economy for business but faces questions about whether it is equally opening to competition.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZF9ZcFE4bWRtU1k3aktnSkVmbVFWM0ltclhQNHdGUHhmR01hY3ZNQl94OFJjWGRNelJwLW1DaUJSOGRKZ1owTFRWZTMxa0RxczFQTUs0ZERlU1l0YjY1cUp1MzExZV9KY1VOLUJ3TkxHSk04Z1BQNGQ2X2s3SVcyRkJiSEdSZ1pZb3c?oc=5"
+      },
+      {
+       "headline": "Mumbai's road politics and neglect",
+       "summary": "Investigation reveals the politics behind Mumbai's deteriorating roads and persistent potholes across the city.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdW9YaXFiMmRqRWxVT1FGbURWSndhcTJuUWRrX0pTck80ODRqTEhtSVRhY0tkc1Y1V1p2RVBITGdRV3hBMlZpQnlCT2E5aUxWaDRRS0hoLXFUZ0pXWV9lZ0dLSmpVRzhLV2RMa2Ytc0ZnMm9DOW03S3FDOFMyYUdVd3pZaWJDVE5sTTNLSF9oVWM2WGtPYUlHTDNBRWV4Nm1rOENJSzBiYkI2MWc4MTFoTlNIVjRfTmpaT1HSAb8BQVVfeXFMUGVob01ZRVZocWxPZjhDTGdDWUdRMUpLakZqekNkX082SnJ4WUFMV210UlEzMjUzNWgwUUdXVEwzNFhuWkRpM20tdTVyWDI3ZkdSQVdIbDNxdEQ4c085V0ZRU3Q5dGJ5b1BWU1NEb1I0cUsyMmRJMkFycUptWW9SSEtFbm5acllQSnZYbE9obnc3UmZfUjZ4OVREWm9iUktLLVh4OG1mN1BlN1piNEk0SVpWTXhtWE1DUmRKVm1OT0E?oc=5"
+      },
+      {
+       "headline": "Swadesh celebrates Indian craft in Mumbai",
+       "summary": "Nita Ambani welcomed Angelina Jolie to Mumbai's Swadesh for a celebration of Indian artisan craft.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNV3FmZlJuSm82eE9GUi1HRElXQjdRLUNLRUVlU091UHFscWVZLUh5NVktb2U5Z0hMZk9jQUlrZnVsX1dpWEg1X1pJNFFsNEMtTEdWNVFHRUhTU216REJnRGYwYTVsSHRPTTc4UGRVa1ZrOHh5cEdpRHNmRmMwUjNWa3dMdHByNFFnMXhGNkVEdHNHYk5KOVFIMjhVdEUxQjJpWjNrWnVxQlBqZmw5ZzhPSE9GR3N1WnNlWUlHWnoxa0liT0tTN1VuN1RjWURGQVNONEsxak1hdlJVYWZuQW9pT3c2c19JdTQ2TV9RWNIB8gFBVV95cUxQa3JybUhPX3RGaVlsZS1kc1lYWjlxMVRLZkFPQXJNMjFRenlSVEk3RHVPLVZMUmN1X29oVExtMGVXZUNOS0pEY1NSYW5ZaEIyRDBfVWx0dHFmTHZ4MVpaT09wT3FsY3B6Umc4d19QMWdFUFBQLTBqMjkxdkdJeU9UdTNuSWJMc2FhWXlzcFJaRWR3aWktVDZya1FMZW9IRmJWcDV3b3BRRkhveWU1ZUx5QTRqaFpqSG52aXN0WHoxaHFOYUxHTGhTWUZ1ZVBEUHV6dHV0dzBwYVBGUTNBZGRHMi1zQTJjSFJlbDFtZW1CMzYyQQ?oc=5"
+      }
+     ]
+    },
+    {
+     "slot": "2026-12-11T18Z",
+     "window_start": "2026-12-11T12:00:00Z",
+     "window_end": "2026-12-11T18:00:00Z",
+     "image": "images/mumbai/2026-12-11T18Z.webp",
+     "topics": [
+      {
+       "headline": "Mumbai approves BEST bus turnaround plan",
+       "summary": "The Maharashtra Cabinet approved a BEST turnaround plan including 5,000 self-owned e-buses and redevelopment of 23 depots.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa21YS1NTbmYxU3pRR1N6Q3I3YWxkS3FyX1Ytcm16WDRMdDZlWHU5SFBRd2NrSDhGcXJhck54eWo4b2t3bjRpR0QtOEFYcjdSUlhjNHctQzJwc292QU1KVGtJOXRoNnl3T2ZQVF81aXlSekl2aU1BeVBqaVlVbmdEWF8yOHNNbnVZYUFibjJad0RvZWc4OUJoN3JET2xzX1NyMzBDa2pxWW9obUc0VXNNVlNtQ284NWJRenlZUXpyYnVuMTk4WEpqc2JLZUZNU0ZLUXpvcERhMNIB3AFBVV95cUxPVkxGZ0x2NzNjVUlCY05FWDN0T0VHQlVtbVVlWnVtaWN0TzFyQVR4ZmROQTNqQVFOUkRkTU85T3ktdzV6NWZCLUx3eERzV1IwSWdDaU1Kbk1aMWstbjNjZjh6ejRaSFdpRUN6RzVzOURxOXZWUWlMVWQ0X3FwZHhVNHdKcFZ2cHpjV2NrVlVBM3BZbWNCdGtYZTlOZWk3YW9oTjBURzFRQ09YLUJZYmFxSTFHejFXWTBvajlqLTlzc2hqdl9YUjllWnBaYzVKWVF6ZTdIUnBtcGJ3S01G?oc=5"
+      },
+      {
+       "headline": "Ten arrested in ₹20-crore gold robbery",
+       "summary": "Navi Mumbai police arrested 10 people in a ₹20-crore gold dacoity case in Turbhe, recovering over 12 kg of gold worth ₹14.71 crore.",
+       "scope": "local",
+       "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZGRENWNxLV9GNkpycTlnMG9yTWR2N1I0b3JLQjZ3MzlGM09TaFZSRlktX2ZNZXJCcXNHRHhYdlREZWR3Y0xFSzlNZlAwdUtITzBHQlk4S3BtVERxUGJwdEJmb0dPWmJBd09WaV9JY2N4dFFheHE1eTVPRkkzWTZNVjNLT0RGd0tKck10bWY5M3I5aVFZQmZPckVHd3hSaHlJS3pXTW5oV0UxVUU4NGxOeURPMDdKb3lmYl80WVhmUWVjUTDSAcoBQVVfeXFMUFVuWGkwM21LY0o1dlNlWmVoNWhDQWloVnN5aThWbWRVNGh1MWtqUTVybVVCY2JMOV9XMDE5WFpQd1ZEVnloc1ZLcjFQOHBFQWtjazR1eVNwWFFRRXlOWW9UZUIzNktNaUZ0RDgxd3MxcVdNZlI3aGkyc3BTUDhsNGNBV09abVpQVGp0MWE1RnJoY2dUdU9fWWZrVG5Bb0YyNUlJaHRxUUlLNS1XeHBlUFFmRUdZZDZZQkhYNXpUWGNZZ1p6R2RuYm1Fdw?oc=5"
+      },
+      {
+       "headline": "India ratifies High Seas Treaty",
+       "summary": "India ratified the High Seas Treaty weeks before the first global meeting convened to discuss implementation.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOenY5Z3pDZlNZQWt3NDkxaW44aldaVGZ2b0JJMl90SUo4RG1oMGZYbXBkZ1ZDSno5R0R0cjlGREJQYzd4aE0zOFZRSEZjYjN4WFNRYThDdkJpdlAyVjlJZ09jZ3JhODBlYnpybm1ycmVxdG9kSlJ6TE1EbUJCRWY2aVFCdVM5SWJaWEViZXJrSGlrdVNJenp1QzMzdGRfdHk0ZTRLcWo2RTM?oc=5"
+      },
+      {
+       "headline": "India joins global battery recycling race",
+       "summary": "India is entering the global competition to secure feedstock for battery recycling as electric vehicle demand grows.",
+       "scope": "national",
+       "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaENaY0VaYmRZdXhGTFh0MEZiNXR6WF9QSWVYdkdxOFZOZ3hxMWNsR1BNWHFFMFhfaUh6NUd0T0xIRklLTGFpS1YzTW1zU1ZtSmtvSTg3Rk5LeHFqbE9vVjhvR09aWXV3eEM4WUZmUjJOMkVnb0U4MjZrX3NuVEhOeElxRnBBVmx4T2x1MmxXNkRsR0V3d2VaUmtGZw?oc=5"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "subjects": [
+  {
+   "id": "ai",
+   "name": "AI",
+   "style": "Futurism",
+   "hours": [
+    6,
+    18
+   ],
+   "painting": {
+    "slot": "2026-12-12T06Z",
+    "window_start": "2026-12-11T18:00:00Z",
+    "window_end": "2026-12-12T06:00:00Z",
+    "image": "images/ai/2026-12-12T06Z.webp",
+    "topics": [
+     {
+      "headline": "Trump orders federal AI cybersecurity review",
+      "summary": "President Trump directed federal agencies to rapidly address cybersecurity gaps after AI-powered attacks breached approximately 80 US government websites, ordering a nationwide review of federal cyber defenses.",
+      "scope": "topic",
+      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONTFJNHJVMm1LcjJ5QlZjc191UDU2WEJYWGlPRGpuSXByM203bEQwblJlbmxpVFdFM3ExR1FINDhDbHJRNHFVTTZ0cjZVZ28zNG8zUFpFQXgwaW5feTVpaFJzZGNTYlZiT2hQOGtyWFB0bnczb3JSUUtORHZkYlJJR0ZBaEZqRW5iRUI5S3M1TjRUWDAwODJURl9BUTVSV0szQ05tbjVpSVh2VE1hUXlyMEowdThOQW9telMyMnJWaVlqNGZZc21OVGF3TXJQZ2Y5bGZwTWR2RGFqazRfWlpsYjFQMldYY3puaVFoVTdLN20?oc=5"
+     },
+     {
+      "headline": "OpenAI launches GPT-6.3 Astra flagship model",
+      "summary": "OpenAI released GPT-6.3 Astra, a new flagship model featuring native audio and video generation capabilities, as financial disclosures reveal the company's heavy reliance on new model launches.",
+      "scope": "topic",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbGtkSkxuUEZOdmQtTUphakJxMjQtc3d1SXRKeWtHMEREODg0TWNOUFl2NklWTDRIejdDblRrZGdSTFpnYllMTzRKQ2swV3hndXlDYjBFdEZLb3NhY0JqeVBwNmh1UzRNNWpuTHotdmdjemowcHA0eV9VbURPUWFKdXFXLV8xMTFRWUlHZ2xxaGVPb0J1Q2J3NlN1ZVRsbVFWSnNWUHBEYXhadEE?oc=5"
+     },
+     {
+      "headline": "Kaiser nurses strike over AI safety concerns",
+      "summary": "Nurses at 22 Kaiser Permanente hospitals across California announced a two-day strike over what they describe as unsafe AI deployment in patient care.",
+      "scope": "topic",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUDN2UFRZMjFNcmJ1WE15ZGwzMFZqR3NrNGRRRnhiLXlIQkF2WUxyRkxjWldOV2djeHFSdlRCV245aU1TMVIzT0R1NlVOWnlKbXJybmlESjJnR1dNbVEtanhJZllxZ29sUHJibks2cWRlTFVlcTJwT2prWG5pTFp6MHRCSmd0anN3Rmd2NnJNV2EzZjBraGFTTDlnN1ZoX1F1aGVQeHFVek9CR2VSWm80NWJSQTQ4ZWowUUo1aWg3NzR5U0lCOUE?oc=5"
+     },
+     {
+      "headline": "Bipartisan AI safeguards stalled in Congress",
+      "summary": "Bipartisan efforts to pass AI safety legislation are blocked in Congress even as Microsoft's co-founder warns of weekly AI-driven cyberattacks by 2027 and calls for tighter regulation.",
+      "scope": "topic",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVdPeERNcTdlOXU2eGdhWVZUMmdhZWVwaGF0SlBJaEN5U3VTQm1MY0pmTTQzak50Y0VOUm9NYjVLaTBTbEpLbF9uQ2UySXFNaGtBMXNnZ0FINV8tRzBycWI0dmhXa2M2QXU5WHoxQlphYm9wTy1MMmpIbDBTbFVKRktR?oc=5"
+     },
+     {
+      "headline": "AI locates missing man in rescue operation",
+      "summary": "Russell County Search and Rescue successfully used AI technology to locate a missing person, demonstrating a practical life-saving application of artificial intelligence.",
+      "scope": "topic",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcHRweC1FY3g5XzhMbzBBdmVNSUNRc1JyaE02MGppNUFoeVM3N0pmYUF4V3gtTjN1X2tCVnVXYWpRZ09fZGZFSTItODEyN3BLbEVqZlBoWDZPQnREa21XOGw5cWtfWlBha3F0TVRxUWQ1Y2xvWnFVd2pacEx5MkVsNTI3Zk9yYUZRTE11cjdYQzIzb1pIeDZIbEVqQ0lqUWNTWEVxMFh5S291MzQ?oc=5"
+     }
+    ],
+    "date": "2026-12-12"
+   }
+  },
+  {
+   "id": "health",
+   "name": "Health science",
+   "style": "Haeckel",
+   "hours": [
+    18
+   ],
+   "painting": {
+    "slot": "2026-12-11T18Z",
+    "window_start": "2026-12-10T18:00:00Z",
+    "window_end": "2026-12-11T18:00:00Z",
+    "image": "images/health/2026-12-11T18Z.webp",
+    "topics": [
+     {
+      "headline": "ALS drug shows late-stage trial success",
+      "summary": "New data from a late-stage trial highlights the success of Otsuka's ALS drug candidate.",
+      "scope": "topic",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRFlpSWJPLXFwU09OOFpwOV9IdEJLZm1MRzFabzRJYjJuLXVTOHExLWVwcXlOVGNzOVIySFFNX0lfWUU2c3lTeThvN0YxLUF1ZGhIQlBNNlNCbWdDMFdrMWdhOGpuRTFJY0ZEaXlhWm44R2hETDNub09jcWQ2VWhZQ3VEczlDRm5tQTBwMGRNT3BaTkhXd3FNQW9tbVV2RW9vR202aWFTU295anNuUVE?oc=5"
+     },
+     {
+      "headline": "Some breast cancer patients can stop treatment",
+      "summary": "A cancer trial found that some breast cancer patients may be able to safely stop their treatment.",
+      "scope": "topic",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TekxpblkySjdIMG9qUzdDZUVZRGJBZ2x4c1c1ZXBDYzJUTzRTNDB4UkhOcHRjYzZWVUFnZkRUSGVZZEt2TnJwOUVWREFPSTROR1AxWFZidjFDTi1XenlGdURfbmFnNUg1cDkyRw?oc=5"
+     },
+     {
+      "headline": "Five minutes daily activity halves dementia risk",
+      "summary": "A study finds that just five minutes of daily physical activity may be linked to a 50% lower risk of dementia.",
+      "scope": "topic",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE41ZkFxVVNkVHFSSmFlaXVQWEpxbjlLZkhHSmFwWEdlNHpwOURDSmR3S1gwcVFrUDNyUXlwdFVhVzVBTXRpYVpEcUpNWVkxVG05?oc=5"
+     },
+     {
+      "headline": "Climate health risks growing per 400 studies",
+      "summary": "A review of 400 studies finds that health risks from climate change are growing.",
+      "scope": "topic",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZUM4YVBkUWJfcWFCY0YtTVkxZUtLOUFSX05DcGpVdnZFV3Q1VnNnTVhTU2VubG5fLWZHeUh6UHVuc3NMZ3ZMWHZfX20waWg2dXVGYVBxaGV2SW1kQnZIMzhLVEhZVklCZW45V25EMTFfVnkxeURVa3J1d3IwQ0hLMFBQdExSaEFCdVBlZUhrRU40VmwxR0ZhZS1YWdIBoAFBVV95cUxOWUFMZXh1S3B2NktiSFFvTWhNYmdDdEFUNlJISnc4NHROZFFEb0wyWTdUdkRrS2ZidThuUThMazBYWERURmRkUlUxMDZuR0xDeGFDdlk2N2pFcXZEVUNjV0dkZGNDbUg5aUh1TVo2QklpWjU1VFBYaktoQzk4ZjRHVkNPN1dyWkNtekpXNTdoWWFNc3FzaTFMR0hiRTYzektm?oc=5"
+     },
+     {
+      "headline": "AI reconstructs what people watch, hear",
+      "summary": "Meta's brain-reading AI can reconstruct what people are watching and hearing from MRI scans.",
+      "scope": "topic",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZlRWaURlTzluVWduNnZiWFpveHdUeGRkUE9yYnlvNi1SeHEwYUtGZ1lIM2FRejNTY0lrM3d6akNlZVp5c0lacGc3eUV2QURwZzF3aDNHeEFSa0dUSlVHeEF0ZEdfRmFHWmU3Y3ZxNzJaUWxPamxhUzd3eDE2UWExeTRNSFZ5ek9FWTRtN2dad1FXQktYY2hFWjJQNmlpOWxVNzFWaUhQNzVBSEhZOURRcGNCcWZIZ3kyOVptMHQ3NTF1UXZxQV9mX21fVFgwY3lDS0dj0gHaAUFVX3lxTFBLVFZNTlk0UFBja3oxbGVXWFczX1V0SG1jMnQwRWdVWVVtM2NFU3I2dVMxcTVfTGlGNkNxUmlyZnBmZGJtWFk3ZGttNzYxUzB5S3liM1p4N21vcHA2YzhybGZ2OVVPbGhaVEppa1BqN253ckp4R3NJT3luTE9GZEpJUDE4OWRBNmdaUUJ0UjgwNFZHbFY3d1ZiN04tNXZBNEdNVEx1SXF5NFltS0YwemVkbHlQOEpOd2g2TUZQaG9aNTZOS24tLVgxY3FJN1otQlJ3TVZvY2FjNWt3?oc=5"
+     }
+    ],
+    "date": "2026-12-11"
+   }
+  }
+ ]
+}

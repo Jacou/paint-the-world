@@ -1,0 +1,732 @@
+{
+ "date": "2026-12-09",
+ "subjects": [
+  {
+   "id": "ai",
+   "name": "AI",
+   "style": "Futurism",
+   "slot": "06:00",
+   "image": "archive/2026-12-09/ai-06Z.webp",
+   "headlines": [
+    "Microsoft warns AI slipping beyond control",
+    "CIA shares secret intelligence with AI companies",
+    "Australia hit by AI-fuelled cyberattacks",
+    "OpenAI solves Poincaré conjecture",
+    "AI finds 5,000 missing people in BRICS"
+   ]
+  },
+  {
+   "id": "ai",
+   "name": "AI",
+   "style": "Futurism",
+   "slot": "18:00",
+   "image": "archive/2026-12-09/ai-18Z.webp",
+   "headlines": [
+    "Microsoft Urges Urgent AI Regulation",
+    "California Proposes Safety Auditors for AI",
+    "MIT Sensor Detects Antidepressants from Breath",
+    "UK Probes Meta's WhatsApp AI Agent Block",
+    "Zimbabwe Launches National AI Institute"
+   ]
+  },
+  {
+   "id": "health",
+   "name": "Health science",
+   "style": "Haeckel",
+   "slot": "18:00",
+   "image": "archive/2026-12-09/health-18Z.webp",
+   "headlines": [
+    "Sacituzumab tirumotecan outperforms chemotherapy",
+    "Once-monthly obesity drug shows early promise",
+    "Pediatricians urge early measles vaccination",
+    "mRNA vaccine linked to lung cancer survival",
+    "Device reduces urgency urinary incontinence significantly"
+   ]
+  }
+ ],
+ "cities": [
+  {
+   "id": "london",
+   "name": "London",
+   "style": "Turner",
+   "paintings": [
+    {
+     "slot": "00:00",
+     "window_start": "2026-12-08T18:00:00Z",
+     "window_end": "2026-12-09T00:00:00Z",
+     "image": "archive/2026-12-09/london-00Z.webp",
+     "headlines": [
+      "UK bans social media for under-16s",
+      "Parliament approved for £3 billion repair",
+      "Banksy honours Michael Caine in mural",
+      "Rowley clashes with Khan over police racism",
+      "London to Alps on direct Eurostar trains"
+     ]
+    },
+    {
+     "slot": "06:00",
+     "window_start": "2026-12-09T00:00:00Z",
+     "window_end": "2026-12-09T06:00:00Z",
+     "image": "archive/2026-12-09/london-06Z.webp",
+     "headlines": [
+      "Westminster restoration approved after decades",
+      "Venezuela gold dispute at Bank of England",
+      "UK bans social media under 16",
+      "Banksy mural honours Michael Caine",
+      "Racial attack on Underground under investigation"
+     ]
+    },
+    {
+     "slot": "12:00",
+     "window_start": "2026-12-09T06:00:00Z",
+     "window_end": "2026-12-09T12:00:00Z",
+     "image": "archive/2026-12-09/london-12Z.webp",
+     "headlines": [
+      "Iran 'highly likely' behind July cyberattack",
+      "Man charged with spying on Foreign Office",
+      "Roman Space Telescope images on Piccadilly",
+      "£6bn affordable homes funding announced"
+     ]
+    },
+    {
+     "slot": "18:00",
+     "window_start": "2026-12-09T12:00:00Z",
+     "window_end": "2026-12-09T18:00:00Z",
+     "image": "archive/2026-12-09/london-18Z.webp",
+     "headlines": [
+      "Man charged with spying for Iran",
+      "Six London NHS trusts worst for corridor care",
+      "Andrew Tate faces four new charges",
+      "UK probes Meta over WhatsApp AI curbs",
+      "Wood Green school named among England's top 50"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "new-york",
+   "name": "New York",
+   "style": "Hopper",
+   "paintings": [
+    {
+     "slot": "00:00",
+     "window_start": "2026-12-08T18:00:00Z",
+     "window_end": "2026-12-09T00:00:00Z",
+     "image": "archive/2026-12-09/new-york-00Z.webp",
+     "headlines": [
+      "Deadly subway attack rattles Asian communities",
+      "Ocasio-Cortez announces Senate run for 2028",
+      "Stocks rally ahead of Fed decision",
+      "Nvidia AI chips diverted to China",
+      "Acoustic fundraiser lifts Soho loft scene"
+     ]
+    },
+    {
+     "slot": "06:00",
+     "window_start": "2026-12-09T00:00:00Z",
+     "window_end": "2026-12-09T06:00:00Z",
+     "image": "archive/2026-12-09/new-york-06Z.webp",
+     "headlines": [
+      "Single-payer plan would cut $45B",
+      "Studio Museum in Harlem voted",
+      "Senate releases bill to avert shutdown",
+      "AI slipping beyond control, warns executive"
+     ]
+    },
+    {
+     "slot": "12:00",
+     "window_start": "2026-12-09T06:00:00Z",
+     "window_end": "2026-12-09T12:00:00Z",
+     "image": "archive/2026-12-09/new-york-12Z.webp",
+     "headlines": [
+      "Mamdani plans $8 billion tax hike",
+      "9/11 Memorial Mass held in NYC",
+      "Supreme Court to hear rapid deportation challenge",
+      "Trump pressures Fed ahead of rate hike",
+      "AOC announces 2028 Senate run"
+     ]
+    },
+    {
+     "slot": "18:00",
+     "window_start": "2026-12-09T12:00:00Z",
+     "window_end": "2026-12-09T18:00:00Z",
+     "image": "archive/2026-12-09/new-york-18Z.webp",
+     "headlines": [
+      "Empire State Building lit for holiday music",
+      "New playground opens at Bear Mountain",
+      "Measles surge prompts early infant vaccination advice",
+      "Half of US workers lack living wage"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "san-francisco",
+   "name": "San Francisco",
+   "style": "Diebenkorn",
+   "paintings": [
+    {
+     "slot": "00:00",
+     "window_start": "2026-12-08T18:00:00Z",
+     "window_end": "2026-12-09T00:00:00Z",
+     "image": "archive/2026-12-09/san-francisco-00Z.webp",
+     "headlines": [
+      "San Francisco seeks 49ers return",
+      "El Niño emergency extended in San Francisco",
+      "US stocks advance ahead of Fed decision",
+      "Federal kratom ban takes effect nationwide",
+      "Sheriff's Department hosts Shop with a Deputy"
+     ]
+    },
+    {
+     "slot": "06:00",
+     "window_start": "2026-12-09T00:00:00Z",
+     "window_end": "2026-12-09T06:00:00Z",
+     "image": "archive/2026-12-09/san-francisco-06Z.webp",
+     "headlines": [
+      "Stonestown Mall shooting injures one",
+      "Union Square revival brings life back",
+      "Senate releases bill to avert shutdown",
+      "Pelosi urges sweeping change in Congress farewell"
+     ]
+    },
+    {
+     "slot": "12:00",
+     "window_start": "2026-12-09T06:00:00Z",
+     "window_end": "2026-12-09T12:00:00Z",
+     "image": "archive/2026-12-09/san-francisco-12Z.webp",
+     "headlines": [
+      "Boat capsizes off San Francisco coast",
+      "Shooting outside Stonestown mall injures one",
+      "Supreme Court to hear third-country deportation challenge",
+      "Trump urges Fed rate cut before hike",
+      "Holiday blood drive set for San Bruno"
+     ]
+    },
+    {
+     "slot": "18:00",
+     "window_start": "2026-12-09T12:00:00Z",
+     "window_end": "2026-12-09T18:00:00Z",
+     "image": "archive/2026-12-09/san-francisco-18Z.webp",
+     "headlines": [
+      "Monster waves batter Bay Area beaches",
+      "Boat capsizes off San Francisco coast",
+      "Measles spread prompts early infant vaccination",
+      "California to require AI job-replacement notices",
+      "Holiday giveaways bring warmth to veterans"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tokyo",
+   "name": "Tokyo",
+   "style": "ukiyo-e",
+   "paintings": [
+    {
+     "slot": "00:00",
+     "window_start": "2026-12-08T18:00:00Z",
+     "window_end": "2026-12-09T00:00:00Z",
+     "image": "archive/2026-12-09/tokyo-00Z.webp",
+     "headlines": [
+      "Tokyo shatters 88-year rainfall record",
+      "Asian Games huts house quake evacuees",
+      "Japan recognizes same-sex marriage in landmark ruling",
+      "Russia protests Japan missile deployment",
+      "JAL launches Tokyo–Phoenix nonstop route"
+     ]
+    },
+    {
+     "slot": "06:00",
+     "window_start": "2026-12-09T00:00:00Z",
+     "window_end": "2026-12-09T06:00:00Z",
+     "image": "archive/2026-12-09/tokyo-06Z.webp",
+     "headlines": [
+      "Phoenix-Tokyo nonstop flight launches 2027",
+      "Hagoita paddles honor 2026 newsmakers",
+      "Russia rejects detained journalist's appeal",
+      "Hamaoka nuclear restart review frozen"
+     ]
+    },
+    {
+     "slot": "12:00",
+     "window_start": "2026-12-09T06:00:00Z",
+     "window_end": "2026-12-09T12:00:00Z",
+     "image": "archive/2026-12-09/tokyo-12Z.webp",
+     "headlines": [
+      "Massive airline outage hits Japan's carriers",
+      "Man jailed 15 years for LDP HQ attack",
+      "Weak yen pressures Tokyo's economy",
+      "Fukushima evacuation order to be lifted"
+     ]
+    },
+    {
+     "slot": "18:00",
+     "window_start": "2026-12-09T12:00:00Z",
+     "window_end": "2026-12-09T18:00:00Z",
+     "image": "archive/2026-12-09/tokyo-18Z.webp",
+     "headlines": [
+      "System failures cancel over 100 flights",
+      "Fatal pushing prompts station safety demands",
+      "Supreme Court to hear marriage equality cases",
+      "JR East launches Tokyo–Aomori overnight express",
+      "Kyoto doll maker displays new battledore"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "beijing",
+   "name": "Beijing",
+   "style": "shan shui",
+   "paintings": [
+    {
+     "slot": "00:00",
+     "window_start": "2026-12-08T18:00:00Z",
+     "window_end": "2026-12-09T00:00:00Z",
+     "image": "archive/2026-12-09/beijing-00Z.webp",
+     "headlines": [
+      "Polish PM urges China on Ukraine",
+      "China and Russia deepen security ties",
+      "US indicts CEO for Nvidia chip smuggling",
+      "Tianwen-2 captures quasi-moon sample"
+     ]
+    },
+    {
+     "slot": "06:00",
+     "window_start": "2026-12-09T00:00:00Z",
+     "window_end": "2026-12-09T06:00:00Z",
+     "image": "archive/2026-12-09/beijing-06Z.webp",
+     "headlines": [
+      "Xi meets Polish PM in Beijing",
+      "Belt and Road Media Summit in Beijing",
+      "Producer price inflation eases in November",
+      "US charges CEO over Nvidia chip smuggling",
+      "Embroidery brings new income to county"
+     ]
+    },
+    {
+     "slot": "12:00",
+     "window_start": "2026-12-09T06:00:00Z",
+     "window_end": "2026-12-09T12:00:00Z",
+     "image": "archive/2026-12-09/beijing-12Z.webp",
+     "headlines": [
+      "Trilateral security talks convene in Beijing",
+      "Beijing airport passes 70 million passengers",
+      "China pledges duty to uphold global order",
+      "China's medical insurance covers 1.3 billion"
+     ]
+    },
+    {
+     "slot": "18:00",
+     "window_start": "2026-12-09T12:00:00Z",
+     "window_end": "2026-12-09T18:00:00Z",
+     "image": "archive/2026-12-09/beijing-18Z.webp",
+     "headlines": [
+      "Beijing-Shanghai trains hit 350 km/h",
+      "World swimming championships light up Beijing",
+      "EU rolls out trade defenses aimed at China",
+      "US indicts Chinese national over Nvidia chips"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paris",
+   "name": "Paris",
+   "style": "Impressionism",
+   "paintings": [
+    {
+     "slot": "00:00",
+     "window_start": "2026-12-08T18:00:00Z",
+     "window_end": "2026-12-09T00:00:00Z",
+     "image": "archive/2026-12-09/paris-00Z.webp",
+     "headlines": [
+      "France rams social security bill through parliament",
+      "Macron announces eight new nuclear reactors",
+      "Metro Line 7bis to replace entire train fleet",
+      "Paris celebrates French patisserie tradition"
+     ]
+    },
+    {
+     "slot": "06:00",
+     "window_start": "2026-12-09T00:00:00Z",
+     "window_end": "2026-12-09T06:00:00Z",
+     "image": "archive/2026-12-09/paris-06Z.webp",
+     "headlines": [
+      "Macron approves eight new nuclear reactors",
+      "PM forces social security budget through parliament",
+      "Student protesters risk losing academic year",
+      "Notre-Dame's new stained glass divides France",
+      "PSG draws with Aston Villa in Champions League"
+     ]
+    },
+    {
+     "slot": "12:00",
+     "window_start": "2026-12-09T06:00:00Z",
+     "window_end": "2026-12-09T12:00:00Z",
+     "image": "archive/2026-12-09/paris-12Z.webp",
+     "headlines": [
+      "France slashes growth forecast, seeks savings",
+      "France confirms plans for new nuclear reactors",
+      "BAPS temple consecrated in Paris",
+      "Chinese food-tasting event celebrates Paris culture"
+     ]
+    },
+    {
+     "slot": "18:00",
+     "window_start": "2026-12-09T12:00:00Z",
+     "window_end": "2026-12-09T18:00:00Z",
+     "image": "archive/2026-12-09/paris-18Z.webp",
+     "headlines": [
+      "France plans eight new nuclear reactors",
+      "France pledges €2 billion for education",
+      "Macron weighs rescheduling 2027 presidential election",
+      "Budget vote at Senate amid censure suspense",
+      "New white diamond road signs introduced"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "berlin",
+   "name": "Berlin",
+   "style": "Expressionism",
+   "paintings": [
+    {
+     "slot": "00:00",
+     "window_start": "2026-12-08T18:00:00Z",
+     "window_end": "2026-12-09T00:00:00Z",
+     "image": "archive/2026-12-09/berlin-00Z.webp",
+     "headlines": [
+      "Apple opens first European Developer Center",
+      "German series 'Berlin ER' returns",
+      "Afd forms first far-right state government",
+      "Thousands protest AfD election victory"
+     ]
+    },
+    {
+     "slot": "06:00",
+     "window_start": "2026-12-09T00:00:00Z",
+     "window_end": "2026-12-09T06:00:00Z",
+     "image": "archive/2026-12-09/berlin-06Z.webp",
+     "headlines": [
+      "AfD wins first state premiership since WWII",
+      "Apple opens first European Developer Center",
+      "Thousands protest AfD victory in Berlin",
+      "Uranium deal signed with German firm",
+      "Kazakhstan, Germany discuss AI cooperation"
+     ]
+    },
+    {
+     "slot": "12:00",
+     "window_start": "2026-12-09T06:00:00Z",
+     "window_end": "2026-12-09T12:00:00Z",
+     "image": "archive/2026-12-09/berlin-12Z.webp",
+     "headlines": [
+      "Far-right AfD leads German state for first time",
+      "Berlin advances World Expo 2035 bid",
+      "Apple opens first European developer hub in Berlin",
+      "DIW cuts German GDP forecast for 2027–28",
+      "Berlin allocates €11.6 billion for Kyiv"
+     ]
+    },
+    {
+     "slot": "18:00",
+     "window_start": "2026-12-09T12:00:00Z",
+     "window_end": "2026-12-09T18:00:00Z",
+     "image": "archive/2026-12-09/berlin-18Z.webp",
+     "headlines": [
+      "AfD wins first state governorship",
+      "Berlin approves billion-dollar arms exports",
+      "Berlin bids for World Expo 2035",
+      "Renewables to supply 59% of electricity"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rome",
+   "name": "Rome",
+   "style": "fresco",
+   "paintings": [
+    {
+     "slot": "00:00",
+     "window_start": "2026-12-08T18:00:00Z",
+     "window_end": "2026-12-09T00:00:00Z",
+     "image": "archive/2026-12-09/rome-00Z.webp",
+     "headlines": [
+      "Roma and Sporting draw 0-0",
+      "Milan renames landmarks, Rome keeps tradition",
+      "Italy to renew Ukraine arms-enabling law",
+      "New drug offers hope for pancreatic cancer",
+      "Italy wins Davis Cup 2026"
+     ]
+    },
+    {
+     "slot": "06:00",
+     "window_start": "2026-12-09T00:00:00Z",
+     "window_end": "2026-12-09T06:00:00Z",
+     "image": "archive/2026-12-09/rome-06Z.webp",
+     "headlines": [
+      "Protests sweep Italy against austerity, war",
+      "NASA, Italy sign Moon Base habitat agreement",
+      "Rome hosts photography and memory conference",
+      "Turkish coffee bridges Türkiye, Italy in Rome"
+     ]
+    },
+    {
+     "slot": "12:00",
+     "window_start": "2026-12-09T06:00:00Z",
+     "window_end": "2026-12-09T12:00:00Z",
+     "image": "archive/2026-12-09/rome-12Z.webp",
+     "headlines": [
+      "Italy builds lunar habitat with NASA",
+      "Firefighters honor Rome's Immaculata statue",
+      "Rome derby approaches with injury concerns",
+      "Raphael's Lady with a Unicorn exhibited",
+      "Volley S3 unites Rome's children"
+     ]
+    },
+    {
+     "slot": "18:00",
+     "window_start": "2026-12-09T12:00:00Z",
+     "window_end": "2026-12-09T18:00:00Z",
+     "image": "archive/2026-12-09/rome-18Z.webp",
+     "headlines": [
+      "Italy, NASA sign lunar habitat agreement",
+      "Rome derby heats up Serie A matchday",
+      "Coastal town divided over cruise megaproject",
+      "Talent Prize showcases emerging Roman artists"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "toronto",
+   "name": "Toronto",
+   "style": "Group of Seven",
+   "paintings": [
+    {
+     "slot": "00:00",
+     "window_start": "2026-12-08T18:00:00Z",
+     "window_end": "2026-12-09T00:00:00Z",
+     "image": "archive/2026-12-09/toronto-00Z.webp",
+     "headlines": [
+      "Toronto declares mpox outbreak, risk low",
+      "Budget squeeze without Toronto-Ontario fiscal deal",
+      "Canada's unemployment rate drops to 6.4%",
+      "Cybersecurity breaches climb across Canada",
+      "Canada climbs to top in cricket qualifier"
+     ]
+    },
+    {
+     "slot": "06:00",
+     "window_start": "2026-12-09T00:00:00Z",
+     "window_end": "2026-12-09T06:00:00Z",
+     "image": "archive/2026-12-09/toronto-06Z.webp",
+     "headlines": [
+      "40,000 gather for Modi's historic visit",
+      "Toronto faces $1.1 billion revenue shortfall",
+      "India-Canada trade deal nears completion",
+      "Manitoba, Quebec premiers settle differences",
+      "Canada wins explosive lacrosse battle vs USA"
+     ]
+    },
+    {
+     "slot": "12:00",
+     "window_start": "2026-12-09T06:00:00Z",
+     "window_end": "2026-12-09T12:00:00Z",
+     "image": "archive/2026-12-09/toronto-12Z.webp",
+     "headlines": [
+      "Forced real-estate sales spike across Toronto",
+      "Council weighs curbing data-centre power use",
+      "PM Modi visits Canada, Toronto rally planned",
+      "Security officials simulate catastrophic cyberattack"
+     ]
+    },
+    {
+     "slot": "18:00",
+     "window_start": "2026-12-09T12:00:00Z",
+     "window_end": "2026-12-09T18:00:00Z",
+     "image": "archive/2026-12-09/toronto-18Z.webp",
+     "headlines": [
+      "Bank of Canada raises rate to 2.75%",
+      "Toronto budget faces harder year ahead",
+      "Forced real-estate sales spike across Toronto",
+      "Canada unveils first foreign policy plan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moscow",
+   "name": "Moscow",
+   "style": "Constructivism",
+   "paintings": [
+    {
+     "slot": "00:00",
+     "window_start": "2026-12-08T18:00:00Z",
+     "window_end": "2026-12-09T00:00:00Z",
+     "image": "archive/2026-12-09/moscow-00Z.webp",
+     "headlines": [
+      "US-Russia prisoner exchange discussed before Christmas",
+      "Russia protests Japan's hypersonic missile plans",
+      "Western Union exits Russia entirely",
+      "Russian grain exports hit sixty million tons"
+     ]
+    },
+    {
+     "slot": "06:00",
+     "window_start": "2026-12-09T00:00:00Z",
+     "window_end": "2026-12-09T06:00:00Z",
+     "image": "archive/2026-12-09/moscow-06Z.webp",
+     "headlines": [
+      "US jet visits Moscow twice",
+      "Six detained over Moscow terror plot",
+      "China-Russia strategic security talks",
+      "Assad lives in exile in Moscow"
+     ]
+    },
+    {
+     "slot": "12:00",
+     "window_start": "2026-12-09T06:00:00Z",
+     "window_end": "2026-12-09T12:00:00Z",
+     "image": "archive/2026-12-09/moscow-12Z.webp",
+     "headlines": [
+      "Moscow braces for Ukrainian ballistic missiles",
+      "Moscow hosts UAE economic cooperation talks",
+      "Kremlin hopes Ukraine talks resume by 2027",
+      "Russia buys Chinese deep-sea military robots",
+      "Moscow invites visitors to winter fairy tale"
+     ]
+    },
+    {
+     "slot": "18:00",
+     "window_start": "2026-12-09T12:00:00Z",
+     "window_end": "2026-12-09T18:00:00Z",
+     "image": "archive/2026-12-09/moscow-18Z.webp",
+     "headlines": [
+      "Putin vows full takeover of Zaporizhzhia",
+      "Japan journalist's detention extended in Moscow",
+      "Fuel crisis deepens after refinery strikes",
+      "Ukraine strikes drone factory in Taganrog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mexico-city",
+   "name": "Mexico City",
+   "style": "muralism",
+   "paintings": [
+    {
+     "slot": "00:00",
+     "window_start": "2026-12-08T18:00:00Z",
+     "window_end": "2026-12-09T00:00:00Z",
+     "image": "archive/2026-12-09/mexico-city-00Z.webp",
+     "headlines": [
+      "Alstom begins manufacturing 47 trains in Mexico",
+      "Mexico opens infrastructure to private capital",
+      "Morena warns of 2027 election threats",
+      "New York mayor studies Mexico City buses"
+     ]
+    },
+    {
+     "slot": "06:00",
+     "window_start": "2026-12-09T00:00:00Z",
+     "window_end": "2026-12-09T06:00:00Z",
+     "image": "archive/2026-12-09/mexico-city-06Z.webp",
+     "headlines": [
+      "Environmental contingency remains in Valley of Mexico",
+      "Social Security reports record formal employment",
+      "2027 minimum wage rises 10.5 percent",
+      "Cattle exports to US resume at border"
+     ]
+    },
+    {
+     "slot": "12:00",
+     "window_start": "2026-12-09T06:00:00Z",
+     "window_end": "2026-12-09T12:00:00Z",
+     "image": "archive/2026-12-09/mexico-city-12Z.webp",
+     "headlines": [
+      "Mexican writer's abuse story shocks nation",
+      "Pinata Contest exhibition opens in capital",
+      "Record formal employment reported nationwide",
+      "Nexans acquires ViaKable for $4.4 billion"
+     ]
+    },
+    {
+     "slot": "18:00",
+     "window_start": "2026-12-09T12:00:00Z",
+     "window_end": "2026-12-09T18:00:00Z",
+     "image": "archive/2026-12-09/mexico-city-18Z.webp",
+     "headlines": [
+      "G20 trade talks hinge on US deal",
+      "Inflation accelerates ahead of rate decision",
+      "Heritage forum opens in Mexico City",
+      "Free ice rink returns to Miguel Hidalgo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mumbai",
+   "name": "Mumbai",
+   "style": "Mughal miniature",
+   "paintings": [
+    {
+     "slot": "00:00",
+     "window_start": "2026-12-08T18:00:00Z",
+     "window_end": "2026-12-09T00:00:00Z",
+     "image": "archive/2026-12-09/mumbai-00Z.webp",
+     "headlines": [
+      "India's first electric water taxi unveiled",
+      "NIA court declares 26/11 accused absconders",
+      "India touts advanced stage of US trade talks",
+      "India eases Chinese tanker ban as costs soar"
+     ]
+    },
+    {
+     "slot": "06:00",
+     "window_start": "2026-12-09T00:00:00Z",
+     "window_end": "2026-12-09T06:00:00Z",
+     "image": "archive/2026-12-09/mumbai-06Z.webp",
+     "headlines": [
+      "94% back BEST indefinite strike",
+      "Court orders plastic policy by December",
+      "Nipah virus spread under containment",
+      "India-Canada trade deal on table",
+      "IIT alum becomes Mumbai's Collector"
+     ]
+    },
+    {
+     "slot": "12:00",
+     "window_start": "2026-12-09T06:00:00Z",
+     "window_end": "2026-12-09T12:00:00Z",
+     "image": "archive/2026-12-09/mumbai-12Z.webp",
+     "headlines": [
+      "Court rebukes BMC over Mumbai's waste crisis",
+      "Navy commissions indigenously built diving craft",
+      "Air India inducts first Airbus A350-1000",
+      "IIT Bombay alum becomes Mumbai's Collector",
+      "55 colleges join Catholic Night cultural festival"
+     ]
+    },
+    {
+     "slot": "18:00",
+     "window_start": "2026-12-09T12:00:00Z",
+     "window_end": "2026-12-09T18:00:00Z",
+     "image": "archive/2026-12-09/mumbai-18Z.webp",
+     "headlines": [
+      "Electric ferry debuts on Mumbai waters",
+      "Cooper Hospital nurses protest staff shortage",
+      "Pavan Kapoor named Foreign Secretary",
+      "India plans stake sale in SAIL",
+      "Elephant nurses rare twin calves"
+     ]
+    }
+   ]
+  }
+ ]
+}
